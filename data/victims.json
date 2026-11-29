@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T20:51:42.693169+00:00",
+  "last_updated": "2026-11-29T01:54:08.196817+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -20971,6 +20971,22 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-11-28T20:51:42.692994+00:00"
+    },
+    {
+      "id": "3401783f53a6a6a6",
+      "group": "rhysida",
+      "victim": "Gibson Hill, P.C. law firm (Houston, Texas)",
+      "normalized_name": "gibson hill pc law firm houston texas",
+      "date": "2026-11-28T23:22:42.319474Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-11-29T01:54:08.196542+00:00"
     }
   ]
 }

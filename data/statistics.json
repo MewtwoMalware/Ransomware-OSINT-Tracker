@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28T20:51:42.697216+00:00",
-  "total_unique_victims": 1328,
-  "total_recorded_claims": 1328,
+  "last_updated": "2026-11-29T01:54:08.203358+00:00",
+  "total_unique_victims": 1329,
+  "total_recorded_claims": 1329,
   "total_groups": 77,
   "victims_by_group": {
     "n0n": 298,
@@ -11,7 +11,7 @@
     "pixelleaks": 52,
     "vortex": 39,
     "leakeddata": 36,
-    "rhysida": 33,
+    "rhysida": 34,
     "soul": 31,
     "akira": 30,
     "safepay": 30,
@@ -83,12 +83,12 @@
     "secp0": 1
   },
   "victims_by_status": {
-    "claimed": 1328
+    "claimed": 1329
   },
   "victims_by_country": {
-    "Unknown": 1328
+    "Unknown": 1329
   },
   "victims_by_sector": {
-    "Unknown": 1328
+    "Unknown": 1329
   }
 }

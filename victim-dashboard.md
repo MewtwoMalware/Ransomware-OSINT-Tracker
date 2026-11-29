@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-11-28T20:51:42.697216+00:00
+**Last updated:** 2026-11-29T01:54:08.203358+00:00
 
 ## Overview
 
-- **Total unique victims:** 1328
-- **Total recorded claims:** 1328
+- **Total unique victims:** 1329
+- **Total recorded claims:** 1329
 - **Groups represented:** 77
 
 ## Victims by Ransomware Group
@@ -19,7 +19,7 @@
 | 5 | pixelleaks | 52 |
 | 6 | vortex | 39 |
 | 7 | leakeddata | 36 |
-| 8 | rhysida | 33 |
+| 8 | rhysida | 34 |
 | 9 | soul | 31 |
 | 10 | akira | 30 |
 | 11 | safepay | 30 |
@@ -94,19 +94,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1328 |
+| claimed | 1329 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1328 |
+| Unknown | 1329 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1328 |
+| Unknown | 1329 |
 
 ---
 
