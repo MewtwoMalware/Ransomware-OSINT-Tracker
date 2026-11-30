@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-11-30T00:50:02.860081+00:00
+**Last updated:** 2026-11-30T09:32:21.379366+00:00
 
 ## Overview
 
-- **Total unique victims:** 1343
-- **Total recorded claims:** 1343
+- **Total unique victims:** 1351
+- **Total recorded claims:** 1351
 - **Groups represented:** 77
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 298 |
 | 2 | the gentlemen | 118 |
 | 3 | qilin | 88 |
-| 4 | inc ransom | 72 |
+| 4 | inc ransom | 77 |
 | 5 | pixelleaks | 52 |
 | 6 | vortex | 39 |
 | 7 | leakeddata | 36 |
@@ -31,13 +31,13 @@
 | 17 | booba team | 16 |
 | 18 | metaencryptor | 16 |
 | 19 | curious worm | 16 |
-| 20 | hyflock | 15 |
-| 21 | whitearmor | 14 |
+| 20 | whitearmor | 15 |
+| 21 | hyflock | 15 |
 | 22 | pear | 14 |
 | 23 | lockbit5 | 14 |
 | 24 | everest | 14 |
-| 25 | interlock | 13 |
-| 26 | inception | 13 |
+| 25 | inception | 14 |
+| 26 | interlock | 13 |
 | 27 | space bears | 13 |
 | 28 | vexy | 12 |
 | 29 | genesis | 11 |
@@ -57,12 +57,12 @@
 | 43 | anubis | 7 |
 | 44 | iah647 | 7 |
 | 45 | direwolf | 6 |
-| 46 | eclipse | 6 |
-| 47 | obsoft | 6 |
-| 48 | netrunner | 6 |
-| 49 | payoutsking | 5 |
-| 50 | emperador | 5 |
-| 51 | nightspire | 5 |
+| 46 | nightspire | 6 |
+| 47 | eclipse | 6 |
+| 48 | obsoft | 6 |
+| 49 | netrunner | 6 |
+| 50 | payoutsking | 5 |
+| 51 | emperador | 5 |
 | 52 | black x | 5 |
 | 53 | panzer | 5 |
 | 54 | endzone | 5 |
@@ -94,19 +94,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1343 |
+| claimed | 1351 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1343 |
+| Unknown | 1351 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1343 |
+| Unknown | 1351 |
 
 ---
 

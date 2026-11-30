@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-30T00:50:02.860081+00:00",
-  "total_unique_victims": 1343,
-  "total_recorded_claims": 1343,
+  "last_updated": "2026-11-30T09:32:21.379366+00:00",
+  "total_unique_victims": 1351,
+  "total_recorded_claims": 1351,
   "total_groups": 77,
   "victims_by_group": {
     "n0n": 298,
     "the gentlemen": 118,
     "qilin": 88,
-    "inc ransom": 72,
+    "inc ransom": 77,
     "pixelleaks": 52,
     "vortex": 39,
     "leakeddata": 36,
@@ -23,13 +23,13 @@
     "booba team": 16,
     "metaencryptor": 16,
     "curious worm": 16,
+    "whitearmor": 15,
     "hyflock": 15,
-    "whitearmor": 14,
     "pear": 14,
     "lockbit5": 14,
     "everest": 14,
+    "inception": 14,
     "interlock": 13,
-    "inception": 13,
     "space bears": 13,
     "vexy": 12,
     "genesis": 11,
@@ -49,12 +49,12 @@
     "anubis": 7,
     "iah647": 7,
     "direwolf": 6,
+    "nightspire": 6,
     "eclipse": 6,
     "obsoft": 6,
     "netrunner": 6,
     "payoutsking": 5,
     "emperador": 5,
-    "nightspire": 5,
     "black x": 5,
     "panzer": 5,
     "endzone": 5,
@@ -83,12 +83,12 @@
     "secp0": 1
   },
   "victims_by_status": {
-    "claimed": 1343
+    "claimed": 1351
   },
   "victims_by_country": {
-    "Unknown": 1343
+    "Unknown": 1351
   },
   "victims_by_sector": {
-    "Unknown": 1343
+    "Unknown": 1351
   }
 }
