@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T18:36:25.639712+00:00",
+  "last_updated": "2026-11-30T00:50:02.853804+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -21179,6 +21179,38 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-11-29T18:36:25.639516+00:00"
+    },
+    {
+      "id": "43cd4ff4cd93e27e",
+      "group": "qilin",
+      "victim": "Digital Software & Solutions",
+      "normalized_name": "digital software solutions",
+      "date": "2026-11-29T20:17:12.260459Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-11-30T00:50:02.853560+00:00"
+    },
+    {
+      "id": "8bb6627c9c41005b",
+      "group": "qilin",
+      "victim": "High Rise Financial LLC",
+      "normalized_name": "high rise financial",
+      "date": "2026-11-29T20:17:13.234176Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-11-30T00:50:02.853592+00:00"
     }
   ]
 }

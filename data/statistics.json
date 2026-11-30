@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T18:36:25.644827+00:00",
-  "total_unique_victims": 1341,
-  "total_recorded_claims": 1341,
+  "last_updated": "2026-11-30T00:50:02.860081+00:00",
+  "total_unique_victims": 1343,
+  "total_recorded_claims": 1343,
   "total_groups": 77,
   "victims_by_group": {
     "n0n": 298,
     "the gentlemen": 118,
-    "qilin": 86,
+    "qilin": 88,
     "inc ransom": 72,
     "pixelleaks": 52,
     "vortex": 39,
@@ -83,12 +83,12 @@
     "secp0": 1
   },
   "victims_by_status": {
-    "claimed": 1341
+    "claimed": 1343
   },
   "victims_by_country": {
-    "Unknown": 1341
+    "Unknown": 1343
   },
   "victims_by_sector": {
-    "Unknown": 1341
+    "Unknown": 1343
   }
 }

@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-11-29T18:36:25.644827+00:00
+**Last updated:** 2026-11-30T00:50:02.860081+00:00
 
 ## Overview
 
-- **Total unique victims:** 1341
-- **Total recorded claims:** 1341
+- **Total unique victims:** 1343
+- **Total recorded claims:** 1343
 - **Groups represented:** 77
 
 ## Victims by Ransomware Group
@@ -14,7 +14,7 @@
 | ---: | --- | ---: |
 | 1 | n0n | 298 |
 | 2 | the gentlemen | 118 |
-| 3 | qilin | 86 |
+| 3 | qilin | 88 |
 | 4 | inc ransom | 72 |
 | 5 | pixelleaks | 52 |
 | 6 | vortex | 39 |
@@ -94,19 +94,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1341 |
+| claimed | 1343 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1341 |
+| Unknown | 1343 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1341 |
+| Unknown | 1343 |
 
 ---
 
