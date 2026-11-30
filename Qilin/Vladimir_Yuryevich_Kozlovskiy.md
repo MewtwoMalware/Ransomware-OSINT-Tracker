@@ -4,28 +4,56 @@
 
 | Field | Details |
 | ------ | ------ |
-| Known Alias |  |
-| Alternative Aliases |  |
+| Full Name | Vladimir Yuryevich Kozlovskiy |
+| Known Alias | |
+| Alternative Aliases | |
+| Date of Birth | |
+| Place of Birth | Rostov-on-don, Rostovskaya Oblast, Russia |
+| Nationality | |
+| Registered Address | Russia Rostov-on-don, Ul. Turmalinovskaya, dom 40, 344038 |
 | First Observed | |
-| Last Observed |  |
+| Last Observed | |
 | Associated Group | Qilin |
-| Alleged Role |  |
-| Attribution Confidence |  |
+| Alleged Role | |
+| Attribution Confidence | |
 
-## 2. Summary
+## 2. Identification & Official Records
+
+| Field | Details |
+| ------ | ------ |
+| Tax ID (INN) | Restricted – source reference only |
+| Internal Passport Number | 773343572 |
+| External Passport Number |  |
+
+## 3. Contact Information
+
+| Field | Details |
+| ------ | ------ |
+| Phone Number |  |
+| Email Address |  |
+
+## 4. Summary
 
 
 
-## 3. Aliases & Online Activity
+## 5. Aliases & Online Activity
 
 | Alias / Account | Platform | Source |
 | ------ | ------ | ------ |
-|  |  |  |  
+| | | |
 
-## 4. Role Within Qilin
+## 6. Role Within Qilin
 
 | Role | Evidence described from the article |
 |---|---|
+| | |
+
+
+## 7. Sources & References
+
+| Source | Date | Details |
+| ------ | ------ | ------ |
+| `qilinjzaot34gv3ugxaqhiwomeuwqfkf7nblpyp4dr7igpn22ib6kkid.onion` | 8 Nov 2026 | The Gentlemen report on Qilin |
 
 ---
 
