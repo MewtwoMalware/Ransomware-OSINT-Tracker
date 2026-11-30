@@ -21,7 +21,7 @@
 
 | Field | Details |
 | ------ | ------ |
-| Tax ID (INN) | Restricted – source reference only |
+| Tax ID (INN) |  |
 | Internal Passport Number | 756239912 |
 | External Passport Number | 6017064397 |
 
@@ -30,8 +30,8 @@
 
 | Field | Details |
 | ------ | ------ |
-| Phone Number | Restricted – source reference only |
-| Email Address | Restricted – source reference only |
+| Phone Number |  |
+| Email Address |  |
 
 ## 4. Summary
 
