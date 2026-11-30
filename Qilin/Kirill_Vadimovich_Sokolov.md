@@ -51,7 +51,8 @@
 ## 7. Sources & References
 
 | Source | Date | Details |
-| qilinjzaot34gv3ugxaqhiwomeuwqfkf7nblpyp4dr7igpn22ib6kkid.onion | 8 Nov 2026 | The Gentlemen report on Qilin |
+| ------ | ------ | ------ |
+| `qilinjzaot34gv3ugxaqhiwomeuwqfkf7nblpyp4dr7igpn22ib6kkid.onion` | 8 Nov 2026 | The Gentlemen report on Qilin |
 
 ---
 
