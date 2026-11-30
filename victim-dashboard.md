@@ -1,43 +1,43 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-11-30T09:32:21.379366+00:00
+**Last updated:** 2026-11-30T22:55:00.967829+00:00
 
 ## Overview
 
-- **Total unique victims:** 1351
-- **Total recorded claims:** 1351
-- **Groups represented:** 77
+- **Total unique victims:** 1381
+- **Total recorded claims:** 1381
+- **Groups represented:** 79
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 298 |
-| 2 | the gentlemen | 118 |
-| 3 | qilin | 88 |
-| 4 | inc ransom | 77 |
+| 2 | the gentlemen | 120 |
+| 3 | qilin | 94 |
+| 4 | inc ransom | 78 |
 | 5 | pixelleaks | 52 |
 | 6 | vortex | 39 |
-| 7 | leakeddata | 36 |
-| 8 | rhysida | 36 |
-| 9 | soul | 31 |
-| 10 | akira | 30 |
+| 7 | leakeddata | 37 |
+| 8 | rhysida | 37 |
+| 9 | akira | 33 |
+| 10 | soul | 31 |
 | 11 | safepay | 30 |
-| 12 | aurora | 21 |
+| 12 | aurora | 22 |
 | 13 | climax | 21 |
-| 14 | aoqin leaks | 18 |
+| 14 | aoqin leaks | 20 |
 | 15 | brain cipher | 17 |
 | 16 | play | 17 |
-| 17 | booba team | 16 |
-| 18 | metaencryptor | 16 |
-| 19 | curious worm | 16 |
-| 20 | whitearmor | 15 |
-| 21 | hyflock | 15 |
-| 22 | pear | 14 |
-| 23 | lockbit5 | 14 |
-| 24 | everest | 14 |
-| 25 | inception | 14 |
-| 26 | interlock | 13 |
+| 17 | hyflock | 16 |
+| 18 | lockbit5 | 16 |
+| 19 | booba team | 16 |
+| 20 | metaencryptor | 16 |
+| 21 | curious worm | 16 |
+| 22 | interlock | 15 |
+| 23 | whitearmor | 15 |
+| 24 | pear | 14 |
+| 25 | everest | 14 |
+| 26 | inception | 14 |
 | 27 | space bears | 13 |
 | 28 | vexy | 12 |
 | 29 | genesis | 11 |
@@ -54,17 +54,17 @@
 | 40 | silentvault | 8 |
 | 41 | scarlettgroup | 8 |
 | 42 | global secret group | 7 |
-| 43 | anubis | 7 |
-| 44 | iah647 | 7 |
-| 45 | direwolf | 6 |
-| 46 | nightspire | 6 |
-| 47 | eclipse | 6 |
-| 48 | obsoft | 6 |
-| 49 | netrunner | 6 |
-| 50 | payoutsking | 5 |
-| 51 | emperador | 5 |
-| 52 | black x | 5 |
-| 53 | panzer | 5 |
+| 43 | nightspire | 7 |
+| 44 | eclipse | 7 |
+| 45 | anubis | 7 |
+| 46 | black x | 7 |
+| 47 | iah647 | 7 |
+| 48 | direwolf | 6 |
+| 49 | payoutsking | 6 |
+| 50 | panzer | 6 |
+| 51 | obsoft | 6 |
+| 52 | netrunner | 6 |
+| 53 | emperador | 5 |
 | 54 | endzone | 5 |
 | 55 | shiba | 4 |
 | 56 | falcon | 4 |
@@ -89,24 +89,26 @@
 | 75 | crypto24 | 1 |
 | 76 | fulcrumsec | 1 |
 | 77 | secp0 | 1 |
+| 78 | eraleign (apt73) | 1 |
+| 79 | takahashi | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1351 |
+| claimed | 1381 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1351 |
+| Unknown | 1381 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1351 |
+| Unknown | 1381 |
 
 ---
 
