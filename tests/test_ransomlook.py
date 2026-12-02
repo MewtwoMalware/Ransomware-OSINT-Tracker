@@ -155,6 +155,23 @@ class TestRansomLook(unittest.TestCase):
 
         self.assertEqual(imported, [])
 
+    def test_add_source_evidence_prevents_duplicates(self):
+        record = victim_tracker.convert_ransomlook_post({
+            "group_name": "TestGroup",
+            "post_title": "Example Victim",
+            "link": "https://www.ransomlook.io/example-victim"
+        })
+
+        added = victim_tracker.add_source_evidence(
+            record,
+            source_name="RansomLook",
+            source_url="https://www.ransomlook.io/example-victim",
+            source_type="ransomware_tracker"
+        )
+
+        self.assertFalse(added)
+        self.assertEqual(len(record["sources"]), 1)
+        
     def test_import_new_victim(self):
         post = {
             "group_name": "TestGroup",
