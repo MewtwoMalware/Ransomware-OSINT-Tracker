@@ -155,6 +155,38 @@ class TestRansomLook(unittest.TestCase):
 
         self.assertEqual(imported, [])
 
+    def test_existing_victim_receives_new_source_evidence(self):
+        existing_record = {
+            "id": victim_tracker.create_id(
+                "TestGroup",
+                "Example Victim"
+            ),
+            "group": "TestGroup",
+            "victim": "Example Victim",
+            "source": "Manual",
+            "source_url": "",
+            "sources": []
+        }
+
+        post = {
+            "group_name": "TestGroup",
+            "post_title": "Example Victim",
+            "discovered": "2026-11-05",
+            "link": "https://www.ransomlook.io/example-victim"
+        }
+
+        imported = victim_tracker.import_ransomlook_posts(
+            [post],
+            [existing_record]
+        )
+
+        self.assertEqual(imported, [])
+        self.assertEqual(len(existing_record["sources"]), 1)
+        self.assertEqual(
+            existing_record["sources"][0]["source_name"],
+            "RansomLook"
+        )
+
     def test_add_source_evidence_prevents_duplicates(self):
         record = victim_tracker.convert_ransomlook_post({
             "group_name": "TestGroup",
