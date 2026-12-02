@@ -469,8 +469,8 @@ def import_ransomlook_posts(posts, existing_victims, aliases=None):
     if aliases is None:
         aliases = {}
 
-    existing_ids = {
-        record.get("id")
+    existing_records = {
+        record.get("id"): record
         for record in existing_victims
         if isinstance(record, dict)
     }
@@ -497,10 +497,18 @@ def import_ransomlook_posts(posts, existing_victims, aliases=None):
             canonical_victim
         )
 
-        if record["id"] in existing_ids:
+        existing_record = existing_records.get(record["id"])
+
+        if existing_record:
+            add_source_evidence(
+                existing_record,
+                source_name="RansomLook",
+                source_url=record.get("source_url", ""),
+                source_type="ransomware_tracker"
+            )
             continue
 
-        existing_ids.add(record["id"])
+        existing_records[record["id"]] = record
         imported.append(record)
 
     return imported
