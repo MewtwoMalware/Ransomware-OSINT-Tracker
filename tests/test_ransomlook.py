@@ -111,6 +111,12 @@ class TestRansomLook(unittest.TestCase):
             "https://www.ransomlook.io/example-victim"
         )
 
+        self.assertEqual(len(record["sources"]), 1)
+        self.assertEqual(
+            record["sources"][0]["source_name"],
+            "RansomLook"
+        )
+
     def test_convert_invalid_post(self):
         post = {
             "group_name": "",
