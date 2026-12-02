@@ -408,7 +408,7 @@ def convert_ransomlook_post(post):
 
     if not isinstance(discovered, str) or not discovered.strip():
         discovered = timestamp()
-   
+
     source_url = post.get("link", "")
 
     if not isinstance(source_url, str):
@@ -416,7 +416,7 @@ def convert_ransomlook_post(post):
 
     source_url = source_url.strip()
 
-    return {
+    record = {
         "id": create_id(group, victim),
         "group": group,
         "victim": victim,
@@ -428,11 +428,20 @@ def convert_ransomlook_post(post):
         "sector": "Unknown",
         "source": "RansomLook",
         "source_url": source_url,
+        "sources": [],
         "source_title": "",
         "notes": "",
         "added_at": timestamp()
     }
 
+    add_source_evidence(
+        record,
+        source_name="RansomLook",
+        source_url=source_url,
+        source_type="ransomware_tracker"
+    )
+
+    return record
 def convert_ransomlook_historical_post(post):
     """
     Convert a historical RansomLook post.
