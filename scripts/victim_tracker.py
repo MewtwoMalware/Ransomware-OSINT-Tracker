@@ -112,6 +112,47 @@ def timestamp():
         timezone.utc
     ).isoformat()
 
+def add_source_evidence(record, source_name, source_url="",
+                        source_type="unknown", notes=""):
+    """Add source evidence to a victim record without creating duplicates."""
+
+    if not isinstance(record.get("sources"), list):
+        record["sources"] = []
+
+    # Preserve existing source information for older records.
+    if not record["sources"] and record.get("source"):
+        record["sources"].append({
+            "source_name": record["source"],
+            "source_url": record.get("source_url", ""),
+            "source_type": "unknown",
+            "independence": "unknown",
+            "first_seen": record.get("added_at", timestamp()),
+            "notes": ""
+        })
+
+    # Avoid adding the same source evidence twice.
+    for existing in record["sources"]:
+        if source_url and existing.get("source_url") == source_url:
+            return False
+
+        if (
+            not source_url
+            and existing.get("source_name") == source_name
+            and not existing.get("source_url")
+        ):
+            return False
+
+    record["sources"].append({
+        "source_name": source_name,
+        "source_url": source_url,
+        "source_type": source_type,
+        "independence": "unknown",
+        "first_seen": timestamp(),
+        "notes": notes
+    })
+
+    return True
+
 # =========================================================
 # RANSOMLOOK API
 # =========================================================
