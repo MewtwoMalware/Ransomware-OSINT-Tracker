@@ -112,9 +112,24 @@ def timestamp():
         timezone.utc
     ).isoformat()
 
-def add_source_evidence(record, source_name, source_url="",
-                        source_type="unknown", notes=""):
+def add_source_evidence(
+    record,
+    source_name,
+    source_url="",
+    source_type="unknown",
+    independence="unknown",
+    notes=""
+):
     """Add source evidence to a victim record without creating duplicates."""
+
+    valid_independence = {
+        "independent",
+        "secondary",
+        "unknown"
+    }
+
+    if independence not in valid_independence:
+        independence = "unknown"
 
     if not isinstance(record.get("sources"), list):
         record["sources"] = []
@@ -146,7 +161,7 @@ def add_source_evidence(record, source_name, source_url="",
         "source_name": source_name,
         "source_url": source_url,
         "source_type": source_type,
-        "independence": "unknown",
+        "independence": independence,
         "first_seen": timestamp(),
         "notes": notes
     })
