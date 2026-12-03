@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:27:00.366080+00:00",
+  "last_updated": "2026-12-03T11:56:44.349611+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -9994,7 +9994,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-13T22:29:14.465500+00:00"
+      "added_at": "2026-11-13T22:29:14.465500+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-13T22:29:14.465500+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "32a13c8852906c0e",
@@ -12282,7 +12292,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-16T23:14:28.840944+00:00"
+      "added_at": "2026-11-16T23:14:28.840944+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-16T23:14:28.840944+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "41836ae3508a02b9",
@@ -19978,7 +19998,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.472985+00:00"
+      "added_at": "2026-11-26T21:56:39.472985+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.472985+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "981d1e08c0d857d1",
@@ -19994,7 +20024,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473013+00:00"
+      "added_at": "2026-11-26T21:56:39.473013+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473013+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "56b52e703c957055",
@@ -20010,7 +20050,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473040+00:00"
+      "added_at": "2026-11-26T21:56:39.473040+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473040+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "161e3512e5c03513",
@@ -20026,7 +20076,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473067+00:00"
+      "added_at": "2026-11-26T21:56:39.473067+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473067+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "24f9262c7c326a27",
@@ -20042,7 +20102,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473096+00:00"
+      "added_at": "2026-11-26T21:56:39.473096+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473096+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "92c82c6da2f2c07c",
@@ -20058,7 +20128,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473123+00:00"
+      "added_at": "2026-11-26T21:56:39.473123+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473123+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "29fe91b03640dade",
@@ -20074,7 +20154,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473148+00:00"
+      "added_at": "2026-11-26T21:56:39.473148+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473148+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "650a46b800ba3415",
@@ -20090,7 +20180,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473171+00:00"
+      "added_at": "2026-11-26T21:56:39.473171+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473171+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0398109ed173245d",
@@ -20106,7 +20206,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473200+00:00"
+      "added_at": "2026-11-26T21:56:39.473200+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473200+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "044034b6745b0f5c",
@@ -20122,7 +20232,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473241+00:00"
+      "added_at": "2026-11-26T21:56:39.473241+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473241+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f929eb63337485ce",
@@ -20138,7 +20258,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473281+00:00"
+      "added_at": "2026-11-26T21:56:39.473281+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473281+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f44afa067ee1f089",
@@ -20154,7 +20284,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473317+00:00"
+      "added_at": "2026-11-26T21:56:39.473317+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473317+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2591053bdaa456ba",
@@ -20170,7 +20310,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473350+00:00"
+      "added_at": "2026-11-26T21:56:39.473350+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473350+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "9ff8dc779f7e5b53",
@@ -20186,7 +20336,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473393+00:00"
+      "added_at": "2026-11-26T21:56:39.473393+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473393+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7872aa065ba07596",
@@ -20202,7 +20362,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473438+00:00"
+      "added_at": "2026-11-26T21:56:39.473438+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473438+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f766095f191bfe43",
@@ -20218,7 +20388,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473474+00:00"
+      "added_at": "2026-11-26T21:56:39.473474+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473474+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "6d9a1bf8571883d5",
@@ -20234,7 +20414,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473517+00:00"
+      "added_at": "2026-11-26T21:56:39.473517+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473517+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4152d753349a2f82",
@@ -20250,7 +20440,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-26T21:56:39.473542+00:00"
+      "added_at": "2026-11-26T21:56:39.473542+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-26T21:56:39.473542+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8f5d40d92f9a9672",
@@ -20266,7 +20466,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.012843+00:00"
+      "added_at": "2026-11-27T03:59:53.012843+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.012843+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8876d80e339a1fd8",
@@ -20282,7 +20492,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.012889+00:00"
+      "added_at": "2026-11-27T03:59:53.012889+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.012889+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "fa6ccaf2d97d80c5",
@@ -20298,7 +20518,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.012938+00:00"
+      "added_at": "2026-11-27T03:59:53.012938+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.012938+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "66ef2433a6e89132",
@@ -20314,7 +20544,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.012994+00:00"
+      "added_at": "2026-11-27T03:59:53.012994+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.012994+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "e5187c1d4727ab0a",
@@ -20330,7 +20570,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.013049+00:00"
+      "added_at": "2026-11-27T03:59:53.013049+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.013049+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d733e89d207764b0",
@@ -20346,7 +20596,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.013101+00:00"
+      "added_at": "2026-11-27T03:59:53.013101+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.013101+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4845d7bbaf7e9c4f",
@@ -20362,7 +20622,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.013158+00:00"
+      "added_at": "2026-11-27T03:59:53.013158+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.013158+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ebd9b87dcc8d810a",
@@ -20378,7 +20648,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.013205+00:00"
+      "added_at": "2026-11-27T03:59:53.013205+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.013205+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a30caf136c775d1d",
@@ -20394,7 +20674,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T03:59:53.013257+00:00"
+      "added_at": "2026-11-27T03:59:53.013257+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T03:59:53.013257+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0972e50acb13696e",
@@ -20410,7 +20700,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T13:43:46.346361+00:00"
+      "added_at": "2026-11-27T13:43:46.346361+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T13:43:46.346361+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4584d433c5313b11",
@@ -20426,7 +20726,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T13:43:46.346392+00:00"
+      "added_at": "2026-11-27T13:43:46.346392+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T13:43:46.346392+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "757e3ab114acd432",
@@ -20442,7 +20752,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T13:43:46.346425+00:00"
+      "added_at": "2026-11-27T13:43:46.346425+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T13:43:46.346425+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "47210bd2df0400fb",
@@ -20458,7 +20778,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T13:43:46.346453+00:00"
+      "added_at": "2026-11-27T13:43:46.346453+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T13:43:46.346453+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d6385f90200b1b61",
@@ -20474,7 +20804,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T13:43:46.346481+00:00"
+      "added_at": "2026-11-27T13:43:46.346481+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T13:43:46.346481+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8e046ffaa7807986",
@@ -20490,7 +20830,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T13:43:46.346513+00:00"
+      "added_at": "2026-11-27T13:43:46.346513+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T13:43:46.346513+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "140e247cd228be07",
@@ -20506,7 +20856,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129843+00:00"
+      "added_at": "2026-11-27T22:22:30.129843+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129843+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c2f16c11d388476c",
@@ -20522,7 +20882,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129867+00:00"
+      "added_at": "2026-11-27T22:22:30.129867+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129867+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "9f90f1657fcd7ead",
@@ -20538,7 +20908,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129891+00:00"
+      "added_at": "2026-11-27T22:22:30.129891+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129891+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1fbda2233a36124a",
@@ -20554,7 +20934,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129917+00:00"
+      "added_at": "2026-11-27T22:22:30.129917+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129917+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "441af101a9318665",
@@ -20570,7 +20960,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129941+00:00"
+      "added_at": "2026-11-27T22:22:30.129941+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129941+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d38af5dc58378ade",
@@ -20586,7 +20986,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129971+00:00"
+      "added_at": "2026-11-27T22:22:30.129971+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129971+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c8f816c75c84e3ed",
@@ -20602,7 +21012,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.129996+00:00"
+      "added_at": "2026-11-27T22:22:30.129996+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.129996+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "05ab1acb0691f510",
@@ -20618,7 +21038,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.130024+00:00"
+      "added_at": "2026-11-27T22:22:30.130024+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.130024+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b855b13f5d3b181a",
@@ -20634,7 +21064,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.130050+00:00"
+      "added_at": "2026-11-27T22:22:30.130050+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.130050+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "19f43125f5a5716a",
@@ -20650,7 +21090,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.130078+00:00"
+      "added_at": "2026-11-27T22:22:30.130078+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.130078+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "942f78cf82a688af",
@@ -20666,7 +21116,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-27T22:22:30.130108+00:00"
+      "added_at": "2026-11-27T22:22:30.130108+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-27T22:22:30.130108+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3944e09ba90892b5",
@@ -20682,7 +21142,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T04:06:08.589647+00:00"
+      "added_at": "2026-11-28T04:06:08.589647+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T04:06:08.589647+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "e5b926130b506463",
@@ -20698,7 +21168,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T04:06:08.589675+00:00"
+      "added_at": "2026-11-28T04:06:08.589675+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T04:06:08.589675+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "5e3007ee83e75839",
@@ -20714,7 +21194,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T12:59:44.476986+00:00"
+      "added_at": "2026-11-28T12:59:44.476986+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T12:59:44.476986+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "95c0ac5c1b6d894f",
@@ -20730,7 +21220,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T12:59:44.477023+00:00"
+      "added_at": "2026-11-28T12:59:44.477023+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T12:59:44.477023+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "47dfbee3bb6e456b",
@@ -20746,7 +21246,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T12:59:44.477070+00:00"
+      "added_at": "2026-11-28T12:59:44.477070+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T12:59:44.477070+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "19c6217fe5597bc0",
@@ -20762,7 +21272,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T12:59:44.477108+00:00"
+      "added_at": "2026-11-28T12:59:44.477108+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T12:59:44.477108+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1949f97e9306ef94",
@@ -20778,7 +21298,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692668+00:00"
+      "added_at": "2026-11-28T20:51:42.692668+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692668+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cf65cc5ec5f70e32",
@@ -20794,7 +21324,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692690+00:00"
+      "added_at": "2026-11-28T20:51:42.692690+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692690+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b2f08503d172590b",
@@ -20810,7 +21350,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692710+00:00"
+      "added_at": "2026-11-28T20:51:42.692710+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692710+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a6a6867dfd18b475",
@@ -20826,7 +21376,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692730+00:00"
+      "added_at": "2026-11-28T20:51:42.692730+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692730+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "968999c4ad77db3c",
@@ -20842,7 +21402,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692752+00:00"
+      "added_at": "2026-11-28T20:51:42.692752+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692752+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0b3177d3637e6ee8",
@@ -20858,7 +21428,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692771+00:00"
+      "added_at": "2026-11-28T20:51:42.692771+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692771+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f0b9e7a9b2209f17",
@@ -20874,7 +21454,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692880+00:00"
+      "added_at": "2026-11-28T20:51:42.692880+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692880+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0dd2faab4511c3bf",
@@ -20890,7 +21480,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692899+00:00"
+      "added_at": "2026-11-28T20:51:42.692899+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692899+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f09d82c78eb12ad4",
@@ -20906,7 +21506,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692918+00:00"
+      "added_at": "2026-11-28T20:51:42.692918+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692918+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b45410235c945a90",
@@ -20922,7 +21532,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692937+00:00"
+      "added_at": "2026-11-28T20:51:42.692937+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692937+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0db324158b49f444",
@@ -20938,7 +21558,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692957+00:00"
+      "added_at": "2026-11-28T20:51:42.692957+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692957+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "486581b9645d6f36",
@@ -20954,7 +21584,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692976+00:00"
+      "added_at": "2026-11-28T20:51:42.692976+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692976+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b05db323f3ae9d44",
@@ -20970,7 +21610,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-28T20:51:42.692994+00:00"
+      "added_at": "2026-11-28T20:51:42.692994+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-28T20:51:42.692994+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3401783f53a6a6a6",
@@ -20986,7 +21636,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T01:54:08.196542+00:00"
+      "added_at": "2026-11-29T01:54:08.196542+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T01:54:08.196542+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b8810b8665763af1",
@@ -21002,7 +21662,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639278+00:00"
+      "added_at": "2026-11-29T18:36:25.639278+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639278+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0fefda71ec2daa32",
@@ -21018,7 +21688,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639299+00:00"
+      "added_at": "2026-11-29T18:36:25.639299+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639299+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cf8445e752047467",
@@ -21034,7 +21714,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639321+00:00"
+      "added_at": "2026-11-29T18:36:25.639321+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639321+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8844adcc63903d10",
@@ -21050,7 +21740,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639344+00:00"
+      "added_at": "2026-11-29T18:36:25.639344+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639344+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "47b8e51313d8bd46",
@@ -21066,7 +21766,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639368+00:00"
+      "added_at": "2026-11-29T18:36:25.639368+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639368+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8417033673a51a7c",
@@ -21082,7 +21792,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639389+00:00"
+      "added_at": "2026-11-29T18:36:25.639389+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639389+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "58eab5773d44187c",
@@ -21098,7 +21818,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639410+00:00"
+      "added_at": "2026-11-29T18:36:25.639410+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639410+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ab70e65138a7e451",
@@ -21114,7 +21844,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639431+00:00"
+      "added_at": "2026-11-29T18:36:25.639431+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639431+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "81b89f8e34724e7f",
@@ -21130,7 +21870,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639452+00:00"
+      "added_at": "2026-11-29T18:36:25.639452+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639452+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "41c0cc3127436449",
@@ -21146,7 +21896,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639472+00:00"
+      "added_at": "2026-11-29T18:36:25.639472+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639472+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3fa3072c77f9a035",
@@ -21162,7 +21922,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639495+00:00"
+      "added_at": "2026-11-29T18:36:25.639495+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639495+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ceb2d29e71135544",
@@ -21178,7 +21948,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-29T18:36:25.639516+00:00"
+      "added_at": "2026-11-29T18:36:25.639516+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-29T18:36:25.639516+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "43cd4ff4cd93e27e",
@@ -21194,7 +21974,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T00:50:02.853560+00:00"
+      "added_at": "2026-11-30T00:50:02.853560+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T00:50:02.853560+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8bb6627c9c41005b",
@@ -21210,7 +22000,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T00:50:02.853592+00:00"
+      "added_at": "2026-11-30T00:50:02.853592+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T00:50:02.853592+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "40c9fb48e08ed42c",
@@ -21226,7 +22026,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373324+00:00"
+      "added_at": "2026-11-30T09:32:21.373324+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373324+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cdfc112caa41fa7e",
@@ -21242,7 +22052,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373353+00:00"
+      "added_at": "2026-11-30T09:32:21.373353+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373353+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8a988137df86d57b",
@@ -21258,7 +22078,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373380+00:00"
+      "added_at": "2026-11-30T09:32:21.373380+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373380+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "78fed7ce10c964d9",
@@ -21274,7 +22104,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373403+00:00"
+      "added_at": "2026-11-30T09:32:21.373403+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373403+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "dc51417570940f35",
@@ -21290,7 +22130,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373429+00:00"
+      "added_at": "2026-11-30T09:32:21.373429+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373429+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "87c0c27e87a7fea6",
@@ -21306,7 +22156,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373459+00:00"
+      "added_at": "2026-11-30T09:32:21.373459+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373459+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ce715f5b099d7e95",
@@ -21322,7 +22182,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373485+00:00"
+      "added_at": "2026-11-30T09:32:21.373485+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373485+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "5b7556ad387c3ffc",
@@ -21338,7 +22208,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T09:32:21.373509+00:00"
+      "added_at": "2026-11-30T09:32:21.373509+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T09:32:21.373509+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "9a3ea3ad82e68432",
@@ -21354,7 +22234,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961536+00:00"
+      "added_at": "2026-11-30T22:55:00.961536+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961536+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "24d6ca231681a04a",
@@ -21370,7 +22260,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961564+00:00"
+      "added_at": "2026-11-30T22:55:00.961564+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961564+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "45108a67f66a1ec0",
@@ -21386,7 +22286,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961592+00:00"
+      "added_at": "2026-11-30T22:55:00.961592+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961592+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "460632b219de092c",
@@ -21402,7 +22312,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961621+00:00"
+      "added_at": "2026-11-30T22:55:00.961621+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961621+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3d09f9a2e735c8a8",
@@ -21418,7 +22338,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961650+00:00"
+      "added_at": "2026-11-30T22:55:00.961650+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961650+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4a75207e5c6e91d4",
@@ -21434,7 +22364,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961674+00:00"
+      "added_at": "2026-11-30T22:55:00.961674+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961674+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a91ce038c463ce4b",
@@ -21450,7 +22390,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961698+00:00"
+      "added_at": "2026-11-30T22:55:00.961698+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961698+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d437ff65481305c0",
@@ -21466,7 +22416,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961723+00:00"
+      "added_at": "2026-11-30T22:55:00.961723+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961723+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "17ace30ee9c57aae",
@@ -21482,7 +22442,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961749+00:00"
+      "added_at": "2026-11-30T22:55:00.961749+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961749+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "74e9a0d3dc7a5366",
@@ -21498,7 +22468,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961774+00:00"
+      "added_at": "2026-11-30T22:55:00.961774+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961774+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1bdbfec5784ea449",
@@ -21514,7 +22494,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961803+00:00"
+      "added_at": "2026-11-30T22:55:00.961803+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961803+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "5449969dd0684954",
@@ -21530,7 +22520,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961828+00:00"
+      "added_at": "2026-11-30T22:55:00.961828+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961828+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d190d8dace62b3d7",
@@ -21546,7 +22546,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961857+00:00"
+      "added_at": "2026-11-30T22:55:00.961857+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961857+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8ba2c74ce961731f",
@@ -21562,7 +22572,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961886+00:00"
+      "added_at": "2026-11-30T22:55:00.961886+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961886+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1e9961c264312984",
@@ -21578,7 +22598,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961913+00:00"
+      "added_at": "2026-11-30T22:55:00.961913+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961913+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3845c81758276542",
@@ -21594,7 +22624,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961945+00:00"
+      "added_at": "2026-11-30T22:55:00.961945+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961945+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d7d04b95cbb898ab",
@@ -21610,7 +22650,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961971+00:00"
+      "added_at": "2026-11-30T22:55:00.961971+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961971+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "6b27c84627015766",
@@ -21626,7 +22676,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.961996+00:00"
+      "added_at": "2026-11-30T22:55:00.961996+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.961996+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "da4eca5b209a0dcf",
@@ -21642,7 +22702,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962021+00:00"
+      "added_at": "2026-11-30T22:55:00.962021+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962021+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "bfff58458ce37b14",
@@ -21658,7 +22728,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962048+00:00"
+      "added_at": "2026-11-30T22:55:00.962048+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962048+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a9cac241dbc05054",
@@ -21674,7 +22754,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962077+00:00"
+      "added_at": "2026-11-30T22:55:00.962077+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962077+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "351cdaf81ac1e405",
@@ -21690,7 +22780,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962114+00:00"
+      "added_at": "2026-11-30T22:55:00.962114+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962114+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "fda77a4876fba029",
@@ -21706,7 +22806,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962142+00:00"
+      "added_at": "2026-11-30T22:55:00.962142+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962142+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1ab12887133c4894",
@@ -21722,7 +22832,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962166+00:00"
+      "added_at": "2026-11-30T22:55:00.962166+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962166+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "149f7c5fc24bda19",
@@ -21738,7 +22858,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962189+00:00"
+      "added_at": "2026-11-30T22:55:00.962189+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962189+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "aca1a21862e013e8",
@@ -21754,7 +22884,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962216+00:00"
+      "added_at": "2026-11-30T22:55:00.962216+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962216+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f292cdd006974399",
@@ -21770,7 +22910,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962245+00:00"
+      "added_at": "2026-11-30T22:55:00.962245+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962245+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "735ec9d013fc62f2",
@@ -21786,7 +22936,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962272+00:00"
+      "added_at": "2026-11-30T22:55:00.962272+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962272+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2f4409c316c06fb1",
@@ -21802,7 +22962,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962298+00:00"
+      "added_at": "2026-11-30T22:55:00.962298+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962298+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "05f51346b9020f36",
@@ -21818,7 +22988,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-30T22:55:00.962324+00:00"
+      "added_at": "2026-11-30T22:55:00.962324+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-30T22:55:00.962324+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7601d91e494e4953",
@@ -21834,7 +23014,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113399+00:00"
+      "added_at": "2026-12-01T11:33:29.113399+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113399+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ca97ebaabd8cd7df",
@@ -21850,7 +23040,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113435+00:00"
+      "added_at": "2026-12-01T11:33:29.113435+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113435+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "05069eeac7d86e93",
@@ -21866,7 +23066,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113473+00:00"
+      "added_at": "2026-12-01T11:33:29.113473+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113473+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c37bb5a2f98646ff",
@@ -21882,7 +23092,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113509+00:00"
+      "added_at": "2026-12-01T11:33:29.113509+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113509+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "fb40c158de45a22f",
@@ -21898,7 +23118,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113546+00:00"
+      "added_at": "2026-12-01T11:33:29.113546+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113546+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "872456afb48bb52e",
@@ -21914,7 +23144,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113597+00:00"
+      "added_at": "2026-12-01T11:33:29.113597+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113597+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "e9d67514aa789591",
@@ -21930,7 +23170,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113632+00:00"
+      "added_at": "2026-12-01T11:33:29.113632+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113632+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "45cccc8f5231f9f2",
@@ -21946,7 +23196,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113671+00:00"
+      "added_at": "2026-12-01T11:33:29.113671+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113671+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ea1123ebfa6d91b5",
@@ -21962,7 +23222,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113706+00:00"
+      "added_at": "2026-12-01T11:33:29.113706+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113706+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "9710f36be1db3f22",
@@ -21978,7 +23248,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113739+00:00"
+      "added_at": "2026-12-01T11:33:29.113739+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113739+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "910faa4d9c7b207d",
@@ -21994,7 +23274,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113775+00:00"
+      "added_at": "2026-12-01T11:33:29.113775+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113775+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "01fa52501d82d5d2",
@@ -22010,7 +23300,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113812+00:00"
+      "added_at": "2026-12-01T11:33:29.113812+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113812+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "538aa3cb919908d5",
@@ -22026,7 +23326,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-01T11:33:29.113849+00:00"
+      "added_at": "2026-12-01T11:33:29.113849+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-01T11:33:29.113849+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "05c39295037e2a9f",
@@ -22042,7 +23352,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363153+00:00"
+      "added_at": "2026-12-02T09:27:00.363153+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363153+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "dd704644f5673c1b",
@@ -22058,7 +23378,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363176+00:00"
+      "added_at": "2026-12-02T09:27:00.363176+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363176+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "5338f2c455ab887c",
@@ -22074,7 +23404,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363196+00:00"
+      "added_at": "2026-12-02T09:27:00.363196+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363196+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cbcccc563fa57041",
@@ -22090,7 +23430,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363222+00:00"
+      "added_at": "2026-12-02T09:27:00.363222+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363222+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f165c255e43756f7",
@@ -22106,7 +23456,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363242+00:00"
+      "added_at": "2026-12-02T09:27:00.363242+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363242+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "904e25ee4f49b918",
@@ -22122,7 +23482,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363273+00:00"
+      "added_at": "2026-12-02T09:27:00.363273+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363273+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4d59ceba4af04ea6",
@@ -22138,7 +23508,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363312+00:00"
+      "added_at": "2026-12-02T09:27:00.363312+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363312+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "915ba3a55c488659",
@@ -22154,7 +23534,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363330+00:00"
+      "added_at": "2026-12-02T09:27:00.363330+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363330+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "783479a72d3c47c5",
@@ -22170,7 +23560,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363352+00:00"
+      "added_at": "2026-12-02T09:27:00.363352+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363352+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7cd5204ae1fee845",
@@ -22186,7 +23586,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363375+00:00"
+      "added_at": "2026-12-02T09:27:00.363375+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363375+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7d0015cd3880ccad",
@@ -22202,7 +23612,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363393+00:00"
+      "added_at": "2026-12-02T09:27:00.363393+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363393+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "31a397f6f5041802",
@@ -22218,7 +23638,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363410+00:00"
+      "added_at": "2026-12-02T09:27:00.363410+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363410+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8bb558db0b938d28",
@@ -22234,7 +23664,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363431+00:00"
+      "added_at": "2026-12-02T09:27:00.363431+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363431+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8cc762b576eb2b3f",
@@ -22250,7 +23690,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363451+00:00"
+      "added_at": "2026-12-02T09:27:00.363451+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363451+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a218dc6be71002f5",
@@ -22266,7 +23716,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363470+00:00"
+      "added_at": "2026-12-02T09:27:00.363470+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363470+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ad515bf5f74048bf",
@@ -22282,7 +23742,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363490+00:00"
+      "added_at": "2026-12-02T09:27:00.363490+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363490+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "eda0afda7211fb0c",
@@ -22298,7 +23768,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363515+00:00"
+      "added_at": "2026-12-02T09:27:00.363515+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363515+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "240dd400f128f1da",
@@ -22314,7 +23794,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363537+00:00"
+      "added_at": "2026-12-02T09:27:00.363537+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363537+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8d26cb4ee637fff2",
@@ -22330,7 +23820,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363556+00:00"
+      "added_at": "2026-12-02T09:27:00.363556+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363556+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b46df7376033e880",
@@ -22346,7 +23846,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363576+00:00"
+      "added_at": "2026-12-02T09:27:00.363576+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363576+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2a31596a2f8e4779",
@@ -22362,7 +23872,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363601+00:00"
+      "added_at": "2026-12-02T09:27:00.363601+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363601+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "80098e2842a76e7c",
@@ -22378,7 +23898,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363620+00:00"
+      "added_at": "2026-12-02T09:27:00.363620+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363620+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d966c07924c00d5d",
@@ -22394,7 +23924,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363639+00:00"
+      "added_at": "2026-12-02T09:27:00.363639+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363639+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "51ac90bdf14e5a9a",
@@ -22410,7 +23950,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363657+00:00"
+      "added_at": "2026-12-02T09:27:00.363657+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363657+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "9743b084181af36d",
@@ -22426,7 +23976,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363682+00:00"
+      "added_at": "2026-12-02T09:27:00.363682+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363682+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "6a5d62138199ad25",
@@ -22442,7 +24002,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363700+00:00"
+      "added_at": "2026-12-02T09:27:00.363700+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363700+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ec761e947460988a",
@@ -22458,7 +24028,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363719+00:00"
+      "added_at": "2026-12-02T09:27:00.363719+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363719+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f9e0516fd8993500",
@@ -22474,7 +24054,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363742+00:00"
+      "added_at": "2026-12-02T09:27:00.363742+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363742+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "883efd25eff044bf",
@@ -22490,7 +24080,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363766+00:00"
+      "added_at": "2026-12-02T09:27:00.363766+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363766+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "eb9a4bed953b9c4e",
@@ -22506,7 +24106,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363784+00:00"
+      "added_at": "2026-12-02T09:27:00.363784+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363784+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2df3f5dd669dddee",
@@ -22522,7 +24132,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363801+00:00"
+      "added_at": "2026-12-02T09:27:00.363801+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363801+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a5b13d7f719f55c9",
@@ -22538,7 +24158,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363818+00:00"
+      "added_at": "2026-12-02T09:27:00.363818+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363818+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8d684459df5749db",
@@ -22554,7 +24184,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363834+00:00"
+      "added_at": "2026-12-02T09:27:00.363834+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363834+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "89d8377f1498339f",
@@ -22570,7 +24210,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363851+00:00"
+      "added_at": "2026-12-02T09:27:00.363851+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363851+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c58b02feac9a14ef",
@@ -22586,7 +24236,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363867+00:00"
+      "added_at": "2026-12-02T09:27:00.363867+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363867+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "10f6ae95b442d688",
@@ -22602,7 +24262,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363884+00:00"
+      "added_at": "2026-12-02T09:27:00.363884+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363884+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1569c2bb39c28a93",
@@ -22618,7 +24288,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363902+00:00"
+      "added_at": "2026-12-02T09:27:00.363902+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363902+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "26d8ea35c7b4a84b",
@@ -22634,7 +24314,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363920+00:00"
+      "added_at": "2026-12-02T09:27:00.363920+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363920+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3afcdba7ca226980",
@@ -22650,7 +24340,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363937+00:00"
+      "added_at": "2026-12-02T09:27:00.363937+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363937+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "be892850f97aa48e",
@@ -22666,7 +24366,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363956+00:00"
+      "added_at": "2026-12-02T09:27:00.363956+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363956+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8be7d5acbd88d36b",
@@ -22682,7 +24392,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363973+00:00"
+      "added_at": "2026-12-02T09:27:00.363973+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363973+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "5cd21f9cce5f6a17",
@@ -22698,7 +24418,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.363991+00:00"
+      "added_at": "2026-12-02T09:27:00.363991+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.363991+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "46846770d7980f59",
@@ -22714,7 +24444,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364009+00:00"
+      "added_at": "2026-12-02T09:27:00.364009+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364009+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d752401ee1bd8db2",
@@ -22730,7 +24470,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364026+00:00"
+      "added_at": "2026-12-02T09:27:00.364026+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364026+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c238dd0e545eaae7",
@@ -22746,7 +24496,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364044+00:00"
+      "added_at": "2026-12-02T09:27:00.364044+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364044+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "fbe4fc25113a7c2a",
@@ -22762,7 +24522,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364061+00:00"
+      "added_at": "2026-12-02T09:27:00.364061+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364061+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1ba16fa57b241902",
@@ -22778,7 +24548,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364079+00:00"
+      "added_at": "2026-12-02T09:27:00.364079+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364079+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "150baa68a35d3e84",
@@ -22794,7 +24574,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364096+00:00"
+      "added_at": "2026-12-02T09:27:00.364096+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364096+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "dc5265446ce72d5e",
@@ -22810,7 +24600,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364113+00:00"
+      "added_at": "2026-12-02T09:27:00.364113+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364113+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "042c01bf50d12eeb",
@@ -22826,7 +24626,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364134+00:00"
+      "added_at": "2026-12-02T09:27:00.364134+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364134+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "36461903f86cbf4c",
@@ -22842,7 +24652,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364151+00:00"
+      "added_at": "2026-12-02T09:27:00.364151+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364151+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1fb4c2ff470b3dbf",
@@ -22858,7 +24678,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364169+00:00"
+      "added_at": "2026-12-02T09:27:00.364169+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364169+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8a4e64429d4d56d0",
@@ -22874,7 +24704,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364186+00:00"
+      "added_at": "2026-12-02T09:27:00.364186+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364186+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "efcf634d5542a5fb",
@@ -22890,7 +24730,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364204+00:00"
+      "added_at": "2026-12-02T09:27:00.364204+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364204+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f1003d8f77252b46",
@@ -22906,7 +24756,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364222+00:00"
+      "added_at": "2026-12-02T09:27:00.364222+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364222+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d0ef6d35e5aaf935",
@@ -22922,7 +24782,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364239+00:00"
+      "added_at": "2026-12-02T09:27:00.364239+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364239+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2ca0191a8acde902",
@@ -22938,7 +24808,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364256+00:00"
+      "added_at": "2026-12-02T09:27:00.364256+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364256+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "93f9ce61fbda14c0",
@@ -22954,7 +24834,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364287+00:00"
+      "added_at": "2026-12-02T09:27:00.364287+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364287+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "31c717eb7fe2b6c5",
@@ -22970,7 +24860,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364304+00:00"
+      "added_at": "2026-12-02T09:27:00.364304+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364304+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cdd01b50ea9e2bb8",
@@ -22986,7 +24886,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364323+00:00"
+      "added_at": "2026-12-02T09:27:00.364323+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364323+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "50c49da4ba50ba2a",
@@ -23002,7 +24912,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364341+00:00"
+      "added_at": "2026-12-02T09:27:00.364341+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364341+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a172a0a04f612078",
@@ -23018,7 +24938,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364358+00:00"
+      "added_at": "2026-12-02T09:27:00.364358+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364358+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ffda3fedd6b47089",
@@ -23034,7 +24964,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364377+00:00"
+      "added_at": "2026-12-02T09:27:00.364377+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364377+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "e8180ceb0c88251c",
@@ -23050,7 +24990,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364396+00:00"
+      "added_at": "2026-12-02T09:27:00.364396+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364396+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8f92aec4fc5efefb",
@@ -23066,7 +25016,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364415+00:00"
+      "added_at": "2026-12-02T09:27:00.364415+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364415+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "59f2960bdcfd3774",
@@ -23082,7 +25042,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364453+00:00"
+      "added_at": "2026-12-02T09:27:00.364453+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364453+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "45873b3ad34a2d43",
@@ -23098,7 +25068,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364491+00:00"
+      "added_at": "2026-12-02T09:27:00.364491+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364491+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8c847b2dc7e842ab",
@@ -23114,7 +25094,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364530+00:00"
+      "added_at": "2026-12-02T09:27:00.364530+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364530+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b0811428d1cee932",
@@ -23130,7 +25120,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364551+00:00"
+      "added_at": "2026-12-02T09:27:00.364551+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364551+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ccce6d15de6bb1bf",
@@ -23146,7 +25146,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364571+00:00"
+      "added_at": "2026-12-02T09:27:00.364571+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364571+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a33ba7bc54a55287",
@@ -23162,7 +25172,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364590+00:00"
+      "added_at": "2026-12-02T09:27:00.364590+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364590+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "075b02e68adb47d5",
@@ -23178,7 +25198,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364611+00:00"
+      "added_at": "2026-12-02T09:27:00.364611+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364611+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7792a80cd6d1120e",
@@ -23194,7 +25224,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364632+00:00"
+      "added_at": "2026-12-02T09:27:00.364632+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364632+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cbee4c42b32b6547",
@@ -23210,7 +25250,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364655+00:00"
+      "added_at": "2026-12-02T09:27:00.364655+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364655+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2ac5b16a5af27705",
@@ -23226,7 +25276,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364675+00:00"
+      "added_at": "2026-12-02T09:27:00.364675+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364675+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4da98e0dcff98efc",
@@ -23242,7 +25302,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364695+00:00"
+      "added_at": "2026-12-02T09:27:00.364695+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364695+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "dc307ae520e878df",
@@ -23258,7 +25328,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364715+00:00"
+      "added_at": "2026-12-02T09:27:00.364715+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364715+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "748e4010aa89b35b",
@@ -23274,7 +25354,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364734+00:00"
+      "added_at": "2026-12-02T09:27:00.364734+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364734+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f681f3fc8a04dbba",
@@ -23290,7 +25380,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364751+00:00"
+      "added_at": "2026-12-02T09:27:00.364751+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364751+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "574b960d6198ec68",
@@ -23306,7 +25406,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364770+00:00"
+      "added_at": "2026-12-02T09:27:00.364770+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364770+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7565ea4fa8a1d3ca",
@@ -23322,7 +25432,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364788+00:00"
+      "added_at": "2026-12-02T09:27:00.364788+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364788+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "642dbb76043c603d",
@@ -23338,7 +25458,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364807+00:00"
+      "added_at": "2026-12-02T09:27:00.364807+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364807+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2ff2fffba13d67ea",
@@ -23354,7 +25484,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364826+00:00"
+      "added_at": "2026-12-02T09:27:00.364826+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364826+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "6cc5bee7901362ac",
@@ -23370,7 +25510,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364843+00:00"
+      "added_at": "2026-12-02T09:27:00.364843+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364843+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "668f8804d9408b76",
@@ -23386,7 +25536,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364864+00:00"
+      "added_at": "2026-12-02T09:27:00.364864+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364864+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0b630606d363d8a3",
@@ -23402,7 +25562,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364885+00:00"
+      "added_at": "2026-12-02T09:27:00.364885+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364885+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2a8bf5ee92048f34",
@@ -23418,7 +25588,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364903+00:00"
+      "added_at": "2026-12-02T09:27:00.364903+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364903+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c50dada1b67647c9",
@@ -23434,7 +25614,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364921+00:00"
+      "added_at": "2026-12-02T09:27:00.364921+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364921+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "ca3371522bb73ef6",
@@ -23450,7 +25640,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364939+00:00"
+      "added_at": "2026-12-02T09:27:00.364939+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364939+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "35f618278949593f",
@@ -23466,7 +25666,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364960+00:00"
+      "added_at": "2026-12-02T09:27:00.364960+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364960+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c4b72638b8f19d7c",
@@ -23482,7 +25692,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.364981+00:00"
+      "added_at": "2026-12-02T09:27:00.364981+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.364981+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "512d9c880e316139",
@@ -23498,7 +25718,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365001+00:00"
+      "added_at": "2026-12-02T09:27:00.365001+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365001+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "8ea9e55898c8c001",
@@ -23514,7 +25744,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365019+00:00"
+      "added_at": "2026-12-02T09:27:00.365019+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365019+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4a097fa141e47a44",
@@ -23530,7 +25770,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365038+00:00"
+      "added_at": "2026-12-02T09:27:00.365038+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365038+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c442a1709f19773a",
@@ -23546,7 +25796,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365056+00:00"
+      "added_at": "2026-12-02T09:27:00.365056+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365056+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "5ebdf7617ec7f914",
@@ -23562,7 +25822,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365074+00:00"
+      "added_at": "2026-12-02T09:27:00.365074+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365074+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7d04825892746325",
@@ -23578,7 +25848,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365092+00:00"
+      "added_at": "2026-12-02T09:27:00.365092+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365092+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c72b10e9dad59c84",
@@ -23594,7 +25874,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365110+00:00"
+      "added_at": "2026-12-02T09:27:00.365110+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365110+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a8185749cdf21200",
@@ -23610,7 +25900,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365129+00:00"
+      "added_at": "2026-12-02T09:27:00.365129+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365129+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0743e434df424170",
@@ -23626,7 +25926,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365149+00:00"
+      "added_at": "2026-12-02T09:27:00.365149+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365149+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "673d24d1b64ffd9f",
@@ -23642,7 +25952,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365166+00:00"
+      "added_at": "2026-12-02T09:27:00.365166+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365166+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f6c842407282aefc",
@@ -23658,7 +25978,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365184+00:00"
+      "added_at": "2026-12-02T09:27:00.365184+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365184+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c467a4e9c6f7aed3",
@@ -23674,7 +26004,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365223+00:00"
+      "added_at": "2026-12-02T09:27:00.365223+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365223+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d818058a3ce46b83",
@@ -23690,7 +26030,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365245+00:00"
+      "added_at": "2026-12-02T09:27:00.365245+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365245+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "25d81a28b98e0ee5",
@@ -23706,7 +26056,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365278+00:00"
+      "added_at": "2026-12-02T09:27:00.365278+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365278+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "6523cbb8733cc37d",
@@ -23722,7 +26082,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365297+00:00"
+      "added_at": "2026-12-02T09:27:00.365297+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365297+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "e25c4bc27adc082b",
@@ -23738,7 +26108,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365316+00:00"
+      "added_at": "2026-12-02T09:27:00.365316+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365316+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "6ae30faf58017425",
@@ -23754,7 +26134,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365335+00:00"
+      "added_at": "2026-12-02T09:27:00.365335+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365335+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "0b655c0b3f85457f",
@@ -23770,7 +26160,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365353+00:00"
+      "added_at": "2026-12-02T09:27:00.365353+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365353+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "20d8e42cc9f7dc4c",
@@ -23786,7 +26186,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365372+00:00"
+      "added_at": "2026-12-02T09:27:00.365372+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365372+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "b2813499a1d4ce41",
@@ -23802,7 +26212,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365389+00:00"
+      "added_at": "2026-12-02T09:27:00.365389+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365389+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4320e1cc3cbbba7f",
@@ -23818,7 +26238,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365406+00:00"
+      "added_at": "2026-12-02T09:27:00.365406+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365406+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3cb2dd014d41d84d",
@@ -23834,7 +26264,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365426+00:00"
+      "added_at": "2026-12-02T09:27:00.365426+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365426+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "fc32c41179de5221",
@@ -23850,7 +26290,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365445+00:00"
+      "added_at": "2026-12-02T09:27:00.365445+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365445+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "7324d696206a74a8",
@@ -23866,7 +26316,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365462+00:00"
+      "added_at": "2026-12-02T09:27:00.365462+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365462+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "aa8491641800894c",
@@ -23882,7 +26342,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365479+00:00"
+      "added_at": "2026-12-02T09:27:00.365479+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365479+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "90c261161a5134b6",
@@ -23898,7 +26368,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365498+00:00"
+      "added_at": "2026-12-02T09:27:00.365498+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365498+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2a6baccf87bedfd8",
@@ -23914,7 +26394,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365518+00:00"
+      "added_at": "2026-12-02T09:27:00.365518+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365518+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f6b560e5f588236d",
@@ -23930,7 +26420,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365539+00:00"
+      "added_at": "2026-12-02T09:27:00.365539+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365539+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "756ac9278bf7b6a5",
@@ -23946,7 +26446,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365560+00:00"
+      "added_at": "2026-12-02T09:27:00.365560+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365560+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c90a4a943430f9ad",
@@ -23962,7 +26472,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365580+00:00"
+      "added_at": "2026-12-02T09:27:00.365580+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365580+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "dadb61e4c21e7e7d",
@@ -23978,7 +26498,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365599+00:00"
+      "added_at": "2026-12-02T09:27:00.365599+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365599+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4613abefde2a4ea8",
@@ -23994,7 +26524,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365617+00:00"
+      "added_at": "2026-12-02T09:27:00.365617+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365617+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "cc99853ee3768860",
@@ -24010,7 +26550,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365635+00:00"
+      "added_at": "2026-12-02T09:27:00.365635+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365635+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "247147639ab37afc",
@@ -24026,7 +26576,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365655+00:00"
+      "added_at": "2026-12-02T09:27:00.365655+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365655+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "51f5c363249a1bad",
@@ -24042,7 +26602,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365674+00:00"
+      "added_at": "2026-12-02T09:27:00.365674+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365674+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "f5efffb91dd3f390",
@@ -24058,7 +26628,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365697+00:00"
+      "added_at": "2026-12-02T09:27:00.365697+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365697+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "3b74cba758a97a77",
@@ -24074,7 +26654,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365719+00:00"
+      "added_at": "2026-12-02T09:27:00.365719+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365719+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a37c7a6f9ee32804",
@@ -24090,7 +26680,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365737+00:00"
+      "added_at": "2026-12-02T09:27:00.365737+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365737+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "d4610309afafdd6f",
@@ -24106,7 +26706,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365756+00:00"
+      "added_at": "2026-12-02T09:27:00.365756+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365756+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "bc02a0f734c59c3d",
@@ -24122,7 +26732,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365774+00:00"
+      "added_at": "2026-12-02T09:27:00.365774+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365774+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "1bb3d0bc8596dd06",
@@ -24138,7 +26758,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365792+00:00"
+      "added_at": "2026-12-02T09:27:00.365792+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365792+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "4c55ba62c3d0a257",
@@ -24154,7 +26784,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365810+00:00"
+      "added_at": "2026-12-02T09:27:00.365810+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365810+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "2fc6bc997598746f",
@@ -24170,7 +26810,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365828+00:00"
+      "added_at": "2026-12-02T09:27:00.365828+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365828+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "17da87f7c78264bf",
@@ -24186,7 +26836,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365845+00:00"
+      "added_at": "2026-12-02T09:27:00.365845+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365845+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "c13dfbda1f2c898c",
@@ -24202,7 +26862,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365863+00:00"
+      "added_at": "2026-12-02T09:27:00.365863+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365863+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a9a13eb56ed0fcbc",
@@ -24218,7 +26888,1499 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-12-02T09:27:00.365882+00:00"
+      "added_at": "2026-12-02T09:27:00.365882+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-02T09:27:00.365882+00:00",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "3467de77d6214bcd",
+      "group": "qilin",
+      "victim": "Trueway Insurance",
+      "normalized_name": "trueway insurance",
+      "date": "2026-12-02T10:23:30.851259Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.347875+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.347875+00:00"
+    },
+    {
+      "id": "8088f23ccfcf5ba9",
+      "group": "qilin",
+      "victim": "Tech+IP Advisory",
+      "normalized_name": "techip advisory",
+      "date": "2026-12-02T10:23:31.951007Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.347901+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.347901+00:00"
+    },
+    {
+      "id": "510a30eb39a425e0",
+      "group": "qilin",
+      "victim": "Kramer Ausenco",
+      "normalized_name": "kramer ausenco",
+      "date": "2026-12-02T10:23:32.898117Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.347936+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.347936+00:00"
+    },
+    {
+      "id": "426be76c38677db5",
+      "group": "qilin",
+      "victim": "Laser Mechanisms",
+      "normalized_name": "laser mechanisms",
+      "date": "2026-12-02T10:23:33.893139Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.347964+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.347964+00:00"
+    },
+    {
+      "id": "c158a12f402f7fc1",
+      "group": "n0n",
+      "victim": "EOA Architects PLLC",
+      "normalized_name": "eoa architects pllc",
+      "date": "2026-12-02T11:25:29.464139Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.347991+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.347991+00:00"
+    },
+    {
+      "id": "8d7c7f07658ad73e",
+      "group": "n0n",
+      "victim": "Better Properties",
+      "normalized_name": "better properties",
+      "date": "2026-12-02T11:25:30.425128Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348017+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348017+00:00"
+    },
+    {
+      "id": "4fb59557af2c5a8f",
+      "group": "n0n",
+      "victim": "e2e FoodPack",
+      "normalized_name": "e2e foodpack",
+      "date": "2026-12-02T11:25:31.383876Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348042+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348042+00:00"
+    },
+    {
+      "id": "283898d95de120f8",
+      "group": "n0n",
+      "victim": "Social Law Library",
+      "normalized_name": "social law library",
+      "date": "2026-12-02T11:25:32.358643Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348067+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348067+00:00"
+    },
+    {
+      "id": "5ffd2c1736277353",
+      "group": "n0n",
+      "victim": "KHQ",
+      "normalized_name": "khq",
+      "date": "2026-12-02T11:25:33.309500Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348092+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348092+00:00"
+    },
+    {
+      "id": "b52fd95f808b0198",
+      "group": "n0n",
+      "victim": "Flamingo TV",
+      "normalized_name": "flamingo tv",
+      "date": "2026-12-02T11:25:34.316857Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348116+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348116+00:00"
+    },
+    {
+      "id": "843d33fbd0a1989d",
+      "group": "n0n",
+      "victim": "ISOCEL",
+      "normalized_name": "isocel",
+      "date": "2026-12-02T11:25:35.308493Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348139+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348139+00:00"
+    },
+    {
+      "id": "638bf45ef9b5e746",
+      "group": "n0n",
+      "victim": "GulfMark Energy",
+      "normalized_name": "gulfmark energy",
+      "date": "2026-12-02T13:18:03.469462Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348163+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348163+00:00"
+    },
+    {
+      "id": "da94b5cfd441cd47",
+      "group": "n0n",
+      "victim": "Airwavz Solutions",
+      "normalized_name": "airwavz solutions",
+      "date": "2026-12-02T13:18:04.473078Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348188+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348188+00:00"
+    },
+    {
+      "id": "4dcddbe8de38a312",
+      "group": "n0n",
+      "victim": "Eviny",
+      "normalized_name": "eviny",
+      "date": "2026-12-02T13:18:05.448869Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348213+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348213+00:00"
+    },
+    {
+      "id": "561bd919f5cdb4af",
+      "group": "n0n",
+      "victim": "Unigen Corporation",
+      "normalized_name": "unigen",
+      "date": "2026-12-02T13:18:06.398822Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348237+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348237+00:00"
+    },
+    {
+      "id": "577735fa878afbb1",
+      "group": "n0n",
+      "victim": "reha gmbh",
+      "normalized_name": "reha gmbh",
+      "date": "2026-12-02T13:18:07.350286Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348262+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348262+00:00"
+    },
+    {
+      "id": "cde4c419dac99e99",
+      "group": "n0n",
+      "victim": "Comune di Rosignano Marittimo",
+      "normalized_name": "comune di rosignano marittimo",
+      "date": "2026-12-02T13:18:08.285687Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348287+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348287+00:00"
+    },
+    {
+      "id": "6fd174444377a375",
+      "group": "n0n",
+      "victim": "Douglas E. Whitton, CPA, Inc.",
+      "normalized_name": "douglas e whitton cpa",
+      "date": "2026-12-02T13:18:09.244687Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348318+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348318+00:00"
+    },
+    {
+      "id": "1cab089322deafe0",
+      "group": "n0n",
+      "victim": "Hager Group",
+      "normalized_name": "hager group",
+      "date": "2026-12-02T13:18:10.212626Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348347+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348347+00:00"
+    },
+    {
+      "id": "3f98e1912f20ed0f",
+      "group": "n0n",
+      "victim": "Unternehmensgruppe Gross",
+      "normalized_name": "unternehmensgruppe gross",
+      "date": "2026-12-02T13:18:11.142282Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348371+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348371+00:00"
+    },
+    {
+      "id": "46b3be3461244668",
+      "group": "n0n",
+      "victim": "Siebert Industrieelektronik GmbH",
+      "normalized_name": "siebert industrieelektronik gmbh",
+      "date": "2026-12-02T13:18:12.091360Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348397+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348397+00:00"
+    },
+    {
+      "id": "3f89a09f9f1ce7fc",
+      "group": "n0n",
+      "victim": "Affinity Heart Care",
+      "normalized_name": "affinity heart care",
+      "date": "2026-12-02T13:18:13.078573Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348424+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348424+00:00"
+    },
+    {
+      "id": "83b8e0e358265a85",
+      "group": "n0n",
+      "victim": "Regional Cardiology Associates",
+      "normalized_name": "regional cardiology associates",
+      "date": "2026-12-02T13:18:14.078334Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348449+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348449+00:00"
+    },
+    {
+      "id": "a1072f7ba957648e",
+      "group": "n0n",
+      "victim": "Avant, Inc.",
+      "normalized_name": "avant",
+      "date": "2026-12-02T13:18:15.021554Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348479+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348479+00:00"
+    },
+    {
+      "id": "73ffb3d91ecb5939",
+      "group": "n0n",
+      "victim": "TransUnion",
+      "normalized_name": "transunion",
+      "date": "2026-12-02T13:18:15.952370Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348506+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348506+00:00"
+    },
+    {
+      "id": "fd23c5f2c20844a0",
+      "group": "the gentlemen",
+      "victim": "EquipmentShare",
+      "normalized_name": "equipmentshare",
+      "date": "2026-12-02T14:12:20.454616Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348530+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348530+00:00"
+    },
+    {
+      "id": "df57ebe0afffcdf6",
+      "group": "qilin",
+      "victim": "TESSIVAL S.R.L.",
+      "normalized_name": "tessival srl",
+      "date": "2026-12-02T14:16:17.807811Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348558+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348558+00:00"
+    },
+    {
+      "id": "1ae07f3cff5bf565",
+      "group": "ransomhouse",
+      "victim": "Zimmer + Rohde",
+      "normalized_name": "zimmer rohde",
+      "date": "2026-12-02T14:16:19.166557Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348584+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348584+00:00"
+    },
+    {
+      "id": "b3bf2a67be918a31",
+      "group": "akira",
+      "victim": "GRANZOTTO - Industrial Systemsfor Liquids, IGITECH SRL",
+      "normalized_name": "granzotto industrial systemsfor liquids igitech srl",
+      "date": "2026-12-02T15:20:47.108907Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348613+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348613+00:00"
+    },
+    {
+      "id": "f22eed7deed86fc4",
+      "group": "akira",
+      "victim": "Julander Brown Bollard, LLP",
+      "normalized_name": "julander brown bollard llp",
+      "date": "2026-12-02T15:20:48.061807Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348644+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348644+00:00"
+    },
+    {
+      "id": "0712044e319b7785",
+      "group": "clop",
+      "victim": "OMLAW.COM",
+      "normalized_name": "omlawcom",
+      "date": "2026-12-02T15:20:52.725166Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348670+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348670+00:00"
+    },
+    {
+      "id": "fdebdaa195dedeed",
+      "group": "qilin",
+      "victim": "Jan Girouard & Associates LLC",
+      "normalized_name": "jan girouard associates",
+      "date": "2026-12-02T15:21:19.669075Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348699+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348699+00:00"
+    },
+    {
+      "id": "01d797d9a711a48b",
+      "group": "qilin",
+      "victim": "Palestine Ministry of Transportation",
+      "normalized_name": "palestine ministry of transportation",
+      "date": "2026-12-02T15:21:20.649823Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348727+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348727+00:00"
+    },
+    {
+      "id": "255f7c1f3c1f52ce",
+      "group": "qilin",
+      "victim": "Pan Brothers Associates Inc",
+      "normalized_name": "pan brothers associates",
+      "date": "2026-12-02T15:21:21.593862Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348757+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348757+00:00"
+    },
+    {
+      "id": "a8511cd5fa73663a",
+      "group": "qilin",
+      "victim": "Poly Tech Talent",
+      "normalized_name": "poly tech talent",
+      "date": "2026-12-02T15:21:22.595953Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348784+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348784+00:00"
+    },
+    {
+      "id": "0a638d831a24bd1f",
+      "group": "ransomhouse",
+      "victim": "Shanghai Pharmaceuticals (SPH)",
+      "normalized_name": "shanghai pharmaceuticals sph",
+      "date": "2026-12-02T16:18:30.809158Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348812+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348812+00:00"
+    },
+    {
+      "id": "6a6b089230473e8f",
+      "group": "whitearmor",
+      "victim": "McLane",
+      "normalized_name": "mclane",
+      "date": "2026-12-02T17:24:04.217011Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348838+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348838+00:00"
+    },
+    {
+      "id": "bc68f625ecc25061",
+      "group": "aoqin leaks",
+      "victim": "Btech C",
+      "normalized_name": "btech c",
+      "date": "2026-12-02T18:17:48.328751Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348862+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348862+00:00"
+    },
+    {
+      "id": "0e26fd6cf6fe1f86",
+      "group": "aoqin leaks",
+      "victim": "PrintersPlus",
+      "normalized_name": "printersplus",
+      "date": "2026-12-02T18:17:49.336605Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348887+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348887+00:00"
+    },
+    {
+      "id": "d0e105b8120393c7",
+      "group": "aoqin leaks",
+      "victim": "Toronto Metropolitan University",
+      "normalized_name": "toronto metropolitan university",
+      "date": "2026-12-02T18:17:50.276107Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348919+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348919+00:00"
+    },
+    {
+      "id": "8f954603933695e2",
+      "group": "everest",
+      "victim": "Everest Leak: 15 Companies, 6.1 TB",
+      "normalized_name": "everest leak 15 companies 61 tb",
+      "date": "2026-12-02T18:17:56.364523Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348953+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348953+00:00"
+    },
+    {
+      "id": "71585bf0fdc139c0",
+      "group": "whitearmor",
+      "victim": "Hospital Albert Einstein",
+      "normalized_name": "hospital albert einstein",
+      "date": "2026-12-02T19:22:02.224640Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.348983+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.348983+00:00"
+    },
+    {
+      "id": "c1c5defd8891dc87",
+      "group": "qilin",
+      "victim": "Toschi Sidran Collins & Doyle",
+      "normalized_name": "toschi sidran collins doyle",
+      "date": "2026-12-02T20:21:29.063797Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349011+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349011+00:00"
+    },
+    {
+      "id": "358c9330fb3cc457",
+      "group": "payoutsking",
+      "victim": "Anning-Johnson Company",
+      "normalized_name": "anningjohnson",
+      "date": "2026-12-02T21:17:15.028201Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349058+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349058+00:00"
+    },
+    {
+      "id": "246460078add4dab",
+      "group": "qilin",
+      "victim": "R & M Appraisal Reports slit",
+      "normalized_name": "r m appraisal reports slit",
+      "date": "2026-12-02T22:22:17.215505Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349088+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349088+00:00"
+    },
+    {
+      "id": "01f681059c03113e",
+      "group": "inception",
+      "victim": "F. Hoffmann-La Roche AG",
+      "normalized_name": "f hoffmannla roche ag",
+      "date": "2026-12-03T00:17:16.459444Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349122+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349122+00:00"
+    },
+    {
+      "id": "40de1518a83ea5bb",
+      "group": "inception",
+      "victim": "Texas Roadhouse",
+      "normalized_name": "texas roadhouse",
+      "date": "2026-12-03T00:17:17.461779Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349152+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349152+00:00"
+    },
+    {
+      "id": "81dffca9cee4883b",
+      "group": "inception",
+      "victim": "Vail Resorts, Inc.",
+      "normalized_name": "vail resorts",
+      "date": "2026-12-03T00:17:18.382407Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349181+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349181+00:00"
+    },
+    {
+      "id": "2e01768f8991b6df",
+      "group": "inception",
+      "victim": "Hilton Hotels & Resorts",
+      "normalized_name": "hilton hotels resorts",
+      "date": "2026-12-03T00:17:19.295631Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349211+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349211+00:00"
+    },
+    {
+      "id": "749eb76e502378a9",
+      "group": "inception",
+      "victim": "Delta Air Lines, Inc.",
+      "normalized_name": "delta air lines",
+      "date": "2026-12-03T00:17:20.249513Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349240+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349240+00:00"
+    },
+    {
+      "id": "fe9204ab68f92c12",
+      "group": "emperador",
+      "victim": "Saia Transportation/logistics",
+      "normalized_name": "saia transportationlogistics",
+      "date": "2026-12-03T03:59:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349270+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349270+00:00"
+    },
+    {
+      "id": "77d3180975470a66",
+      "group": "aoqin leaks",
+      "victim": "prairielube.ca",
+      "normalized_name": "prairielubeca",
+      "date": "2026-12-03T07:17:15.732583Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349299+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349299+00:00"
+    },
+    {
+      "id": "a2d58449f593610b",
+      "group": "inc ransom",
+      "victim": "nvidia.com",
+      "normalized_name": "nvidiacom",
+      "date": "2026-12-03T07:17:23.065647Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349325+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349325+00:00"
+    },
+    {
+      "id": "6b3123af8ae75b22",
+      "group": "hyflock",
+      "victim": "ULTIMATUM NOTICE",
+      "normalized_name": "ultimatum notice",
+      "date": "2026-12-03T08:17:30.971335Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349354+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349354+00:00"
+    },
+    {
+      "id": "bb4b3c5483184c2c",
+      "group": "the gentlemen",
+      "victim": "willa*****?",
+      "normalized_name": "willa",
+      "date": "2026-12-03T09:24:23.057924Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349382+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349382+00:00"
+    },
+    {
+      "id": "fa76f18fb5d36c4d",
+      "group": "pear",
+      "victim": "Innovations Surgery Center",
+      "normalized_name": "innovations surgery center",
+      "date": "2026-12-03T11:17:47.079641Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349410+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349410+00:00"
+    },
+    {
+      "id": "47a9ba6045a81c42",
+      "group": "pear",
+      "victim": "Colerain Community Improvement",
+      "normalized_name": "colerain community improvement",
+      "date": "2026-12-03T11:17:48.072385Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T11:56:44.349438+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T11:56:44.349438+00:00"
     }
   ]
 }
