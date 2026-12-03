@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-03T11:56:44.355461+00:00
+**Last updated:** 2026-12-03T16:02:12.689006+00:00
 
 ## Overview
 
-- **Total unique victims:** 1588
-- **Total recorded claims:** 1588
+- **Total unique victims:** 1606
+- **Total recorded claims:** 1606
 - **Groups represented:** 83
 
 ## Victims by Ransomware Group
@@ -14,19 +14,19 @@
 | ---: | --- | ---: |
 | 1 | n0n | 369 |
 | 2 | the gentlemen | 158 |
-| 3 | qilin | 108 |
+| 3 | qilin | 112 |
 | 4 | inc ransom | 83 |
 | 5 | pixelleaks | 52 |
 | 6 | vortex | 51 |
-| 7 | leakeddata | 41 |
-| 8 | akira | 38 |
+| 7 | akira | 42 |
+| 8 | leakeddata | 41 |
 | 9 | rhysida | 37 |
-| 10 | soul | 31 |
+| 10 | soul | 32 |
 | 11 | safepay | 30 |
-| 12 | aoqin leaks | 25 |
-| 13 | play | 23 |
-| 14 | aurora | 22 |
-| 15 | booba team | 21 |
+| 12 | booba team | 29 |
+| 13 | aoqin leaks | 25 |
+| 14 | play | 23 |
+| 15 | aurora | 22 |
 | 16 | climax | 21 |
 | 17 | inception | 20 |
 | 18 | hyflock | 19 |
@@ -52,12 +52,12 @@
 | 38 | majinahanashi | 9 |
 | 39 | deadlock | 8 |
 | 40 | everstake | 8 |
-| 41 | silentvault | 8 |
-| 42 | scarlettgroup | 8 |
-| 43 | global secret group | 7 |
-| 44 | payoutsking | 7 |
-| 45 | nightspire | 7 |
-| 46 | eclipse | 7 |
+| 41 | eclipse | 8 |
+| 42 | silentvault | 8 |
+| 43 | scarlettgroup | 8 |
+| 44 | global secret group | 7 |
+| 45 | payoutsking | 7 |
+| 46 | nightspire | 7 |
 | 47 | anubis | 7 |
 | 48 | black x | 7 |
 | 49 | iah647 | 7 |
@@ -100,19 +100,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1588 |
+| claimed | 1606 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1588 |
+| Unknown | 1606 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1588 |
+| Unknown | 1606 |
 
 ---
 

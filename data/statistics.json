@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-03T11:56:44.355461+00:00",
-  "total_unique_victims": 1588,
-  "total_recorded_claims": 1588,
+  "last_updated": "2026-12-03T16:02:12.689006+00:00",
+  "total_unique_victims": 1606,
+  "total_recorded_claims": 1606,
   "total_groups": 83,
   "victims_by_group": {
     "n0n": 369,
     "the gentlemen": 158,
-    "qilin": 108,
+    "qilin": 112,
     "inc ransom": 83,
     "pixelleaks": 52,
     "vortex": 51,
+    "akira": 42,
     "leakeddata": 41,
-    "akira": 38,
     "rhysida": 37,
-    "soul": 31,
+    "soul": 32,
     "safepay": 30,
+    "booba team": 29,
     "aoqin leaks": 25,
     "play": 23,
     "aurora": 22,
-    "booba team": 21,
     "climax": 21,
     "inception": 20,
     "hyflock": 19,
@@ -44,12 +44,12 @@
     "majinahanashi": 9,
     "deadlock": 8,
     "everstake": 8,
+    "eclipse": 8,
     "silentvault": 8,
     "scarlettgroup": 8,
     "global secret group": 7,
     "payoutsking": 7,
     "nightspire": 7,
-    "eclipse": 7,
     "anubis": 7,
     "black x": 7,
     "iah647": 7,
@@ -89,12 +89,12 @@
     "clop": 1
   },
   "victims_by_status": {
-    "claimed": 1588
+    "claimed": 1606
   },
   "victims_by_country": {
-    "Unknown": 1588
+    "Unknown": 1606
   },
   "victims_by_sector": {
-    "Unknown": 1588
+    "Unknown": 1606
   }
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T11:56:44.349611+00:00",
+  "last_updated": "2026-12-03T16:02:12.680584+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -28381,6 +28381,474 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-03T11:56:44.349438+00:00"
+    },
+    {
+      "id": "6fbf6d0cbd43d86e",
+      "group": "eclipse",
+      "victim": "Quality Truck Bodies and Repair",
+      "normalized_name": "quality truck bodies and repair",
+      "date": "2026-12-03T12:22:17.643897Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679626+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679626+00:00"
+    },
+    {
+      "id": "0cedd6631d5cda4b",
+      "group": "qilin",
+      "victim": "Wilson J A Display",
+      "normalized_name": "wilson j a display",
+      "date": "2026-12-03T12:22:41.763055Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679666+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679666+00:00"
+    },
+    {
+      "id": "5a5164d2788f5adc",
+      "group": "qilin",
+      "victim": "J-CAST Inc",
+      "normalized_name": "jcast",
+      "date": "2026-12-03T12:22:42.736606Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679706+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679706+00:00"
+    },
+    {
+      "id": "3fa91f28beac30a4",
+      "group": "akira",
+      "victim": "Montelle Intimates",
+      "normalized_name": "montelle intimates",
+      "date": "2026-12-03T14:16:33.058228Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679743+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679743+00:00"
+    },
+    {
+      "id": "d532c5846e231b88",
+      "group": "akira",
+      "victim": "Benson's Auto Group",
+      "normalized_name": "bensons auto group",
+      "date": "2026-12-03T14:16:34.099602Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679780+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679780+00:00"
+    },
+    {
+      "id": "97dafe684399f78a",
+      "group": "akira",
+      "victim": "Capsida",
+      "normalized_name": "capsida",
+      "date": "2026-12-03T14:16:35.051705Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679816+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679816+00:00"
+    },
+    {
+      "id": "82b09c9dc8db277c",
+      "group": "akira",
+      "victim": "Phoenix Business Solutions",
+      "normalized_name": "phoenix business solutions",
+      "date": "2026-12-03T14:16:35.995070Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679865+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679865+00:00"
+    },
+    {
+      "id": "218d825536f80800",
+      "group": "booba team",
+      "victim": "Harney County",
+      "normalized_name": "harney county",
+      "date": "2026-12-03T14:16:38.367517Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679902+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679902+00:00"
+    },
+    {
+      "id": "31682eb76ec33a9b",
+      "group": "booba team",
+      "victim": "Commercial Mechanical Inc.",
+      "normalized_name": "commercial mechanical",
+      "date": "2026-12-03T14:16:39.293282Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679944+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679944+00:00"
+    },
+    {
+      "id": "400c775b42f58c2d",
+      "group": "booba team",
+      "victim": "Curtis Optometry Clinic",
+      "normalized_name": "curtis optometry clinic",
+      "date": "2026-12-03T14:16:40.323799Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.679997+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.679997+00:00"
+    },
+    {
+      "id": "030cc16e8bb5f421",
+      "group": "booba team",
+      "victim": "Dover Township, York County, PA",
+      "normalized_name": "dover township york county pa",
+      "date": "2026-12-03T14:16:41.293691Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680042+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680042+00:00"
+    },
+    {
+      "id": "c98cd1da392fb2e4",
+      "group": "booba team",
+      "victim": "Lincoln Pediatric Dentistry",
+      "normalized_name": "lincoln pediatric dentistry",
+      "date": "2026-12-03T14:16:42.250982Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680084+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680084+00:00"
+    },
+    {
+      "id": "36d874676f38d3dc",
+      "group": "booba team",
+      "victim": "City of Robinson",
+      "normalized_name": "city of robinson",
+      "date": "2026-12-03T14:16:43.204038Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680122+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680122+00:00"
+    },
+    {
+      "id": "e10039d286e2610e",
+      "group": "booba team",
+      "victim": "St Francis Borgia Catholic",
+      "normalized_name": "st francis borgia catholic",
+      "date": "2026-12-03T14:16:44.145916Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680160+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680160+00:00"
+    },
+    {
+      "id": "7a98b6622d0e0120",
+      "group": "booba team",
+      "victim": "The NATIVE Project",
+      "normalized_name": "the native project",
+      "date": "2026-12-03T14:16:45.135761Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680198+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680198+00:00"
+    },
+    {
+      "id": "57fa214cd253b1b3",
+      "group": "qilin",
+      "victim": "Newcon Builders",
+      "normalized_name": "newcon builders",
+      "date": "2026-12-03T14:17:14.007912Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680235+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680235+00:00"
+    },
+    {
+      "id": "ba84a86a11a69df7",
+      "group": "qilin",
+      "victim": "Effico Servicios",
+      "normalized_name": "effico servicios",
+      "date": "2026-12-03T14:17:14.962148Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680275+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680275+00:00"
+    },
+    {
+      "id": "798d0381dbf93267",
+      "group": "soul",
+      "victim": "HESQUANDOR",
+      "normalized_name": "hesquandor",
+      "date": "2026-12-03T15:17:15.239998Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:02:12.680310+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:02:12.680310+00:00"
     }
   ]
 }
