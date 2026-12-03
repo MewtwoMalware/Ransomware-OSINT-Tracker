@@ -181,11 +181,15 @@ class TestRansomLook(unittest.TestCase):
         )
 
         self.assertEqual(imported, [])
-        self.assertEqual(len(existing_record["sources"]), 1)
-        self.assertEqual(
-            existing_record["sources"][0]["source_name"],
-            "RansomLook"
-        )
+        self.assertEqual(len(existing_record["sources"]), 2)
+
+        source_names = [
+        source["source_name"]
+        for source in existing_record["sources"]
+        ]
+
+        self.assertIn("Manual", source_names)
+        self.assertIn("RansomLook", source_names)
 
     def test_add_source_evidence_prevents_duplicates(self):
         record = victim_tracker.convert_ransomlook_post({
