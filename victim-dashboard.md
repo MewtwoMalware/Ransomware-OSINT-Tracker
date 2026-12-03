@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-03T16:02:12.689006+00:00
+**Last updated:** 2026-12-03T16:18:36.261235+00:00
 
 ## Overview
 
-- **Total unique victims:** 1606
-- **Total recorded claims:** 1606
+- **Total unique victims:** 1609
+- **Total recorded claims:** 1609
 - **Groups represented:** 83
 
 ## Victims by Ransomware Group
@@ -14,7 +14,7 @@
 | ---: | --- | ---: |
 | 1 | n0n | 369 |
 | 2 | the gentlemen | 158 |
-| 3 | qilin | 112 |
+| 3 | qilin | 113 |
 | 4 | inc ransom | 83 |
 | 5 | pixelleaks | 52 |
 | 6 | vortex | 51 |
@@ -39,8 +39,8 @@
 | 25 | curious worm | 16 |
 | 26 | everest | 15 |
 | 27 | space bears | 14 |
-| 28 | vexy | 12 |
-| 29 | byod | 12 |
+| 28 | byod | 13 |
+| 29 | vexy | 12 |
 | 30 | dark project | 12 |
 | 31 | genesis | 11 |
 | 32 | orova | 11 |
@@ -66,11 +66,11 @@
 | 52 | panzer | 6 |
 | 53 | obsoft | 6 |
 | 54 | falcon | 5 |
-| 55 | endzone | 5 |
-| 56 | shiba | 4 |
-| 57 | wallstreet | 4 |
-| 58 | cloak | 4 |
-| 59 | bravox | 4 |
+| 55 | bravox | 5 |
+| 56 | endzone | 5 |
+| 57 | shiba | 4 |
+| 58 | wallstreet | 4 |
+| 59 | cloak | 4 |
 | 60 | doommageddon | 3 |
 | 61 | chaos | 3 |
 | 62 | handsome boy hacking club | 3 |
@@ -100,19 +100,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1606 |
+| claimed | 1609 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1606 |
+| Unknown | 1609 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1606 |
+| Unknown | 1609 |
 
 ---
 

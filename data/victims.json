@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T16:02:12.680584+00:00",
+  "last_updated": "2026-12-03T16:18:36.253391+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -28849,6 +28849,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-03T16:02:12.680310+00:00"
+    },
+    {
+      "id": "d805101b4d393d1d",
+      "group": "bravox",
+      "victim": "CsBe – ICT Ausbildungszentrum Bern 🇨🇭",
+      "normalized_name": "csbe ict ausbildungszentrum bern ",
+      "date": "2026-12-03T16:16:41.676141Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:18:36.253108+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:18:36.253108+00:00"
+    },
+    {
+      "id": "69cde1fd429f8365",
+      "group": "byod",
+      "victim": "WVU Medicine - Final Warning",
+      "normalized_name": "wvu medicine final warning",
+      "date": "2026-12-03T16:16:42.791570Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:18:36.253145+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:18:36.253145+00:00"
+    },
+    {
+      "id": "597be57a6f95b421",
+      "group": "qilin",
+      "victim": "Di Gennaro",
+      "normalized_name": "di gennaro",
+      "date": "2026-12-03T16:17:11.136114Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-03T16:18:36.253178+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-03T16:18:36.253178+00:00"
     }
   ]
 }

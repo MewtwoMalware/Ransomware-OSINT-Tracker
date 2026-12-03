@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03T16:02:12.689006+00:00",
-  "total_unique_victims": 1606,
-  "total_recorded_claims": 1606,
+  "last_updated": "2026-12-03T16:18:36.261235+00:00",
+  "total_unique_victims": 1609,
+  "total_recorded_claims": 1609,
   "total_groups": 83,
   "victims_by_group": {
     "n0n": 369,
     "the gentlemen": 158,
-    "qilin": 112,
+    "qilin": 113,
     "inc ransom": 83,
     "pixelleaks": 52,
     "vortex": 51,
@@ -31,8 +31,8 @@
     "curious worm": 16,
     "everest": 15,
     "space bears": 14,
+    "byod": 13,
     "vexy": 12,
-    "byod": 12,
     "dark project": 12,
     "genesis": 11,
     "orova": 11,
@@ -58,11 +58,11 @@
     "panzer": 6,
     "obsoft": 6,
     "falcon": 5,
+    "bravox": 5,
     "endzone": 5,
     "shiba": 4,
     "wallstreet": 4,
     "cloak": 4,
-    "bravox": 4,
     "doommageddon": 3,
     "chaos": 3,
     "handsome boy hacking club": 3,
@@ -89,12 +89,12 @@
     "clop": 1
   },
   "victims_by_status": {
-    "claimed": 1606
+    "claimed": 1609
   },
   "victims_by_country": {
-    "Unknown": 1606
+    "Unknown": 1609
   },
   "victims_by_sector": {
-    "Unknown": 1606
+    "Unknown": 1609
   }
 }
