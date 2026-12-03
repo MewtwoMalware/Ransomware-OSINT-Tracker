@@ -1083,16 +1083,17 @@ def process_queue(victims, aliases):
                 f"DUPLICATE: {group} -> {victim_name}"
             )
 
-            if source_name:
+        if source_name:
                 add_source_evidence(
-                    existing_record,
-                    source_name=source_name,
-                    source_url=source_url,
-                    source_type=record.get(
-                        "source_type",
-                        "unknown"
-                    ),
-                    notes=record.get("notes", "")
+                existing_record,
+                source_name=source_name,
+                source_url=source_url,
+                source_type=record.get(
+                    "source_type",
+                    "unknown"
+                ),
+                independence=record.get("independence", "unknown"),
+                notes=record.get("notes", "")
                 )
 
             duplicates += 1
@@ -1121,11 +1122,12 @@ def process_queue(victims, aliases):
                 new_victim,
                 source_name=source_name,
                 source_url=source_url,
-                source_type=record.get(
-                    "source_type",
-                    "unknown"
-                ),
-                notes=record.get("notes", "")
+            source_type=record.get(
+                "source_type",
+                "unknown"
+            ),
+            independence=record.get("independence", "unknown"),
+            notes=record.get("notes", "")
             )
 
         victims.append(new_victim)
