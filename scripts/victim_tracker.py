@@ -1016,9 +1016,10 @@ def process_queue(victims, aliases):
         f"Records awaiting review: {len(pending)}"
     )
 
-    existing_ids = {
-        victim.get("id")
+    existing_records = {
+        victim.get("id"): victim
         for victim in victims
+        if isinstance(victim, dict)
     }
 
     added = 0
@@ -1057,10 +1058,28 @@ def process_queue(victims, aliases):
             victim_name
         )
 
-        if record_id in existing_ids:
+        source_name = record.get("source", "")
+        source_url = record.get("source_url", "")
+
+        existing_record = existing_records.get(record_id)
+
+        if existing_record:
             print(
                 f"DUPLICATE: {group} -> {victim_name}"
             )
+
+            if source_name:
+                add_source_evidence(
+                    existing_record,
+                    source_name=source_name,
+                    source_url=source_url,
+                    source_type=record.get(
+                        "source_type",
+                        "unknown"
+                    ),
+                    notes=record.get("notes", "")
+                )
+
             duplicates += 1
             continue
 
@@ -1074,14 +1093,28 @@ def process_queue(victims, aliases):
             "confidence": record.get("confidence", "unknown"),
             "country": record.get("country", "Unknown"),
             "sector": record.get("sector", "Unknown"),
-            "source": record.get("source", ""),
+            "source": source_name,
+            "source_url": source_url,
+            "sources": [],
             "source_title": record.get("source_title", ""),
             "notes": record.get("notes", ""),
             "added_at": timestamp()
         }
 
+        if source_name:
+            add_source_evidence(
+                new_victim,
+                source_name=source_name,
+                source_url=source_url,
+                source_type=record.get(
+                    "source_type",
+                    "unknown"
+                ),
+                notes=record.get("notes", "")
+            )
+
         victims.append(new_victim)
-        existing_ids.add(record_id)
+        existing_records[record_id] = new_victim
         added += 1
 
         print(
