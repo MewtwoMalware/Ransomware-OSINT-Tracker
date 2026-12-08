@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08T00:31:49.536888+00:00",
-  "total_unique_victims": 1906,
-  "total_recorded_claims": 1906,
+  "last_updated": "2026-12-08T11:18:12.824029+00:00",
+  "total_unique_victims": 1915,
+  "total_recorded_claims": 1915,
   "total_groups": 92,
   "victims_by_group": {
     "n0n": 440,
@@ -29,14 +29,15 @@
     "hyflock": 19,
     "lockbit5": 19,
     "brain cipher": 19,
-    "whitearmor": 17,
+    "whitearmor": 18,
     "vexy": 17,
     "metaencryptor": 16,
     "curious worm": 16,
     "space bears": 14,
     "ransomhouse": 13,
+    "emperador": 13,
+    "payload": 13,
     "byod": 13,
-    "emperador": 12,
     "dark project": 12,
     "genesis": 11,
     "orova": 11,
@@ -45,27 +46,26 @@
     "netrunner": 11,
     "lamashtu": 11,
     "audit team": 10,
-    "payload": 10,
     "scarlettgroup": 10,
     "payoutsking": 9,
     "deadlock": 9,
     "everstake": 9,
     "majinahanashi": 9,
+    "redwire": 9,
     "global secret group": 8,
     "eclipse": 8,
     "silentvault": 8,
-    "redwire": 8,
     "h4x0r laab": 8,
     "nightspire": 7,
     "anubis": 7,
     "black x": 7,
     "iah647": 7,
+    "kotik": 7,
     "2027 dataleaks": 7,
     "direwolf": 6,
+    "wallstreet": 6,
     "panzer": 6,
     "takahashi": 6,
-    "kotik": 6,
-    "wallstreet": 5,
     "falcon": 5,
     "bravox": 5,
     "endzone": 5,
@@ -81,6 +81,7 @@
     "leaknet": 2,
     "redact": 2,
     "beast": 2,
+    "morpheus": 2,
     "blackout": 2,
     "insomnia": 2,
     "barracuda": 2,
@@ -88,7 +89,6 @@
     "black eris": 2,
     "dragonforce": 1,
     "destello": 1,
-    "morpheus": 1,
     "daixin": 1,
     "crypto24": 1,
     "fulcrumsec": 1,
@@ -98,12 +98,12 @@
     "securotrop": 1
   },
   "victims_by_status": {
-    "claimed": 1906
+    "claimed": 1915
   },
   "victims_by_country": {
-    "Unknown": 1906
+    "Unknown": 1915
   },
   "victims_by_sector": {
-    "Unknown": 1906
+    "Unknown": 1915
   }
 }

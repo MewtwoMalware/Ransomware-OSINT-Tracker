@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T00:31:49.528669+00:00",
+  "last_updated": "2026-12-08T11:18:12.817229+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -36649,6 +36649,240 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-08T00:31:49.528415+00:00"
+    },
+    {
+      "id": "2534d707dcda2004",
+      "group": "emperador",
+      "victim": "SkyNet Italia",
+      "normalized_name": "skynet italia",
+      "date": "2026-12-08T01:40:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816788+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816788+00:00"
+    },
+    {
+      "id": "79772e539e14e725",
+      "group": "whitearmor",
+      "victim": "ExxonMobil",
+      "normalized_name": "exxonmobil",
+      "date": "2026-12-08T03:20:15.152804Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816815+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816815+00:00"
+    },
+    {
+      "id": "a839d7aaccaa720d",
+      "group": "redwire",
+      "victim": "Ochsner Health",
+      "normalized_name": "ochsner health",
+      "date": "2026-12-08T06:15:58.409482Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816842+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816842+00:00"
+    },
+    {
+      "id": "0ec71a2b3b0df49e",
+      "group": "kotik",
+      "victim": "familywall.com",
+      "normalized_name": "familywallcom",
+      "date": "2026-12-08T07:15:49.171347Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816869+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816869+00:00"
+    },
+    {
+      "id": "5703665efae7cb1d",
+      "group": "payload",
+      "victim": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG",
+      "normalized_name": "häcker planungsbüro für aufzugs und fördertechnik gmbh co kg",
+      "date": "2026-12-08T07:16:09.139153Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816905+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816905+00:00"
+    },
+    {
+      "id": "a370a90847a4e404",
+      "group": "payload",
+      "victim": "CeCon Computer Systems GmbH",
+      "normalized_name": "cecon computer systems gmbh",
+      "date": "2026-12-08T07:16:10.293147Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816941+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816941+00:00"
+    },
+    {
+      "id": "d813346a90e7069d",
+      "group": "payload",
+      "victim": "SAATI Deutschland GmbH",
+      "normalized_name": "saati deutschland gmbh",
+      "date": "2026-12-08T07:16:11.300200Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.816971+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.816971+00:00"
+    },
+    {
+      "id": "1e8b06666d26d827",
+      "group": "morpheus",
+      "victim": "SAVANT CARE / OAK VIEW LAW GROUP /  GRMTECH GROUP",
+      "normalized_name": "savant care oak view law group grmtech group",
+      "date": "2026-12-08T09:15:38.046165Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.817002+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.817002+00:00"
+    },
+    {
+      "id": "42c0946f6d89cb70",
+      "group": "wallstreet",
+      "victim": "Benigar Corporación",
+      "normalized_name": "benigar corporación",
+      "date": "2026-12-08T10:11:03.492359Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-08T11:18:12.817039+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-08T11:18:12.817039+00:00"
     }
   ]
 }
