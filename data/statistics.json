@@ -1,34 +1,34 @@
 {
-  "last_updated": "2026-12-08T11:18:12.824029+00:00",
-  "total_unique_victims": 1915,
-  "total_recorded_claims": 1915,
-  "total_groups": 92,
+  "last_updated": "2026-12-08T22:33:28.582786+00:00",
+  "total_unique_victims": 1947,
+  "total_recorded_claims": 1947,
+  "total_groups": 93,
   "victims_by_group": {
     "n0n": 440,
     "the gentlemen": 181,
-    "qilin": 129,
+    "qilin": 130,
     "inc ransom": 91,
-    "vortex": 56,
+    "vortex": 59,
     "pixelleaks": 52,
-    "leakeddata": 48,
+    "leakeddata": 50,
     "akira": 42,
+    "brain cipher": 38,
     "rhysida": 37,
     "soul": 35,
     "m3rx": 32,
     "safepay": 30,
     "alduin": 30,
     "booba team": 29,
-    "aoqin leaks": 25,
-    "play": 24,
+    "play": 27,
+    "aoqin leaks": 26,
+    "aurora": 24,
     "inception": 24,
-    "aurora": 22,
     "everest": 22,
     "climax": 21,
     "interlock": 20,
     "pear": 19,
     "hyflock": 19,
     "lockbit5": 19,
-    "brain cipher": 19,
     "whitearmor": 18,
     "vexy": 17,
     "metaencryptor": 16,
@@ -95,15 +95,16 @@
     "secp0": 1,
     "eraleign (apt73)": 1,
     "clop": 1,
-    "securotrop": 1
+    "securotrop": 1,
+    "ailock": 1
   },
   "victims_by_status": {
-    "claimed": 1915
+    "claimed": 1947
   },
   "victims_by_country": {
-    "Unknown": 1915
+    "Unknown": 1947
   },
   "victims_by_sector": {
-    "Unknown": 1915
+    "Unknown": 1947
   }
 }

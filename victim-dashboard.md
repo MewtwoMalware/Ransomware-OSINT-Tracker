@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-08T11:18:12.824029+00:00
+**Last updated:** 2026-12-08T22:33:28.582786+00:00
 
 ## Overview
 
-- **Total unique victims:** 1915
-- **Total recorded claims:** 1915
-- **Groups represented:** 92
+- **Total unique victims:** 1947
+- **Total recorded claims:** 1947
+- **Groups represented:** 93
 
 ## Victims by Ransomware Group
 
@@ -14,29 +14,29 @@
 | ---: | --- | ---: |
 | 1 | n0n | 440 |
 | 2 | the gentlemen | 181 |
-| 3 | qilin | 129 |
+| 3 | qilin | 130 |
 | 4 | inc ransom | 91 |
-| 5 | vortex | 56 |
+| 5 | vortex | 59 |
 | 6 | pixelleaks | 52 |
-| 7 | leakeddata | 48 |
+| 7 | leakeddata | 50 |
 | 8 | akira | 42 |
-| 9 | rhysida | 37 |
-| 10 | soul | 35 |
-| 11 | m3rx | 32 |
-| 12 | safepay | 30 |
-| 13 | alduin | 30 |
-| 14 | booba team | 29 |
-| 15 | aoqin leaks | 25 |
-| 16 | play | 24 |
-| 17 | inception | 24 |
-| 18 | aurora | 22 |
-| 19 | everest | 22 |
-| 20 | climax | 21 |
-| 21 | interlock | 20 |
-| 22 | pear | 19 |
-| 23 | hyflock | 19 |
-| 24 | lockbit5 | 19 |
-| 25 | brain cipher | 19 |
+| 9 | brain cipher | 38 |
+| 10 | rhysida | 37 |
+| 11 | soul | 35 |
+| 12 | m3rx | 32 |
+| 13 | safepay | 30 |
+| 14 | alduin | 30 |
+| 15 | booba team | 29 |
+| 16 | play | 27 |
+| 17 | aoqin leaks | 26 |
+| 18 | aurora | 24 |
+| 19 | inception | 24 |
+| 20 | everest | 22 |
+| 21 | climax | 21 |
+| 22 | interlock | 20 |
+| 23 | pear | 19 |
+| 24 | hyflock | 19 |
+| 25 | lockbit5 | 19 |
 | 26 | whitearmor | 18 |
 | 27 | vexy | 17 |
 | 28 | metaencryptor | 16 |
@@ -104,24 +104,25 @@
 | 90 | eraleign (apt73) | 1 |
 | 91 | clop | 1 |
 | 92 | securotrop | 1 |
+| 93 | ailock | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1915 |
+| claimed | 1947 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1915 |
+| Unknown | 1947 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1915 |
+| Unknown | 1947 |
 
 ---
 
