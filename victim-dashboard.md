@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-07T15:51:55.136298+00:00
+**Last updated:** 2026-12-08T00:31:49.536888+00:00
 
 ## Overview
 
-- **Total unique victims:** 1882
-- **Total recorded claims:** 1882
+- **Total unique victims:** 1906
+- **Total recorded claims:** 1906
 - **Groups represented:** 92
 
 ## Victims by Ransomware Group
@@ -13,19 +13,19 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 440 |
-| 2 | the gentlemen | 180 |
+| 2 | the gentlemen | 181 |
 | 3 | qilin | 129 |
-| 4 | inc ransom | 86 |
-| 5 | pixelleaks | 52 |
-| 6 | vortex | 51 |
-| 7 | leakeddata | 46 |
+| 4 | inc ransom | 91 |
+| 5 | vortex | 56 |
+| 6 | pixelleaks | 52 |
+| 7 | leakeddata | 48 |
 | 8 | akira | 42 |
 | 9 | rhysida | 37 |
 | 10 | soul | 35 |
 | 11 | m3rx | 32 |
 | 12 | safepay | 30 |
-| 13 | booba team | 29 |
-| 14 | alduin | 29 |
+| 13 | alduin | 30 |
+| 14 | booba team | 29 |
 | 15 | aoqin leaks | 25 |
 | 16 | play | 24 |
 | 17 | inception | 24 |
@@ -36,30 +36,30 @@
 | 22 | pear | 19 |
 | 23 | hyflock | 19 |
 | 24 | lockbit5 | 19 |
-| 25 | whitearmor | 17 |
-| 26 | vexy | 17 |
-| 27 | brain cipher | 17 |
+| 25 | brain cipher | 19 |
+| 26 | whitearmor | 17 |
+| 27 | vexy | 17 |
 | 28 | metaencryptor | 16 |
 | 29 | curious worm | 16 |
 | 30 | space bears | 14 |
-| 31 | byod | 13 |
-| 32 | emperador | 12 |
-| 33 | dark project | 12 |
-| 34 | genesis | 11 |
-| 35 | orova | 11 |
-| 36 | krybit | 11 |
-| 37 | obsoft | 11 |
-| 38 | netrunner | 11 |
-| 39 | ransomhouse | 10 |
-| 40 | audit team | 10 |
-| 41 | payload | 10 |
-| 42 | scarlettgroup | 10 |
-| 43 | everstake | 9 |
-| 44 | majinahanashi | 9 |
-| 45 | lamashtu | 9 |
-| 46 | global secret group | 8 |
-| 47 | payoutsking | 8 |
-| 48 | deadlock | 8 |
+| 31 | ransomhouse | 13 |
+| 32 | byod | 13 |
+| 33 | emperador | 12 |
+| 34 | dark project | 12 |
+| 35 | genesis | 11 |
+| 36 | orova | 11 |
+| 37 | krybit | 11 |
+| 38 | obsoft | 11 |
+| 39 | netrunner | 11 |
+| 40 | lamashtu | 11 |
+| 41 | audit team | 10 |
+| 42 | payload | 10 |
+| 43 | scarlettgroup | 10 |
+| 44 | payoutsking | 9 |
+| 45 | deadlock | 9 |
+| 46 | everstake | 9 |
+| 47 | majinahanashi | 9 |
+| 48 | global secret group | 8 |
 | 49 | eclipse | 8 |
 | 50 | silentvault | 8 |
 | 51 | redwire | 8 |
@@ -81,10 +81,10 @@
 | 67 | shiba | 4 |
 | 68 | doommageddon | 4 |
 | 69 | cloak | 4 |
-| 70 | chaos | 3 |
-| 71 | osiris2026 | 3 |
-| 72 | puppeteer | 3 |
-| 73 | the cabal | 3 |
+| 70 | the cabal | 4 |
+| 71 | chaos | 3 |
+| 72 | osiris2026 | 3 |
+| 73 | puppeteer | 3 |
 | 74 | spirals | 3 |
 | 75 | leaknet | 2 |
 | 76 | redact | 2 |
@@ -109,19 +109,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1882 |
+| claimed | 1906 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1882 |
+| Unknown | 1906 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1882 |
+| Unknown | 1906 |
 
 ---
 

@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-07T15:51:55.136298+00:00",
-  "total_unique_victims": 1882,
-  "total_recorded_claims": 1882,
+  "last_updated": "2026-12-08T00:31:49.536888+00:00",
+  "total_unique_victims": 1906,
+  "total_recorded_claims": 1906,
   "total_groups": 92,
   "victims_by_group": {
     "n0n": 440,
-    "the gentlemen": 180,
+    "the gentlemen": 181,
     "qilin": 129,
-    "inc ransom": 86,
+    "inc ransom": 91,
+    "vortex": 56,
     "pixelleaks": 52,
-    "vortex": 51,
-    "leakeddata": 46,
+    "leakeddata": 48,
     "akira": 42,
     "rhysida": 37,
     "soul": 35,
     "m3rx": 32,
     "safepay": 30,
+    "alduin": 30,
     "booba team": 29,
-    "alduin": 29,
     "aoqin leaks": 25,
     "play": 24,
     "inception": 24,
@@ -28,12 +28,13 @@
     "pear": 19,
     "hyflock": 19,
     "lockbit5": 19,
+    "brain cipher": 19,
     "whitearmor": 17,
     "vexy": 17,
-    "brain cipher": 17,
     "metaencryptor": 16,
     "curious worm": 16,
     "space bears": 14,
+    "ransomhouse": 13,
     "byod": 13,
     "emperador": 12,
     "dark project": 12,
@@ -42,16 +43,15 @@
     "krybit": 11,
     "obsoft": 11,
     "netrunner": 11,
-    "ransomhouse": 10,
+    "lamashtu": 11,
     "audit team": 10,
     "payload": 10,
     "scarlettgroup": 10,
+    "payoutsking": 9,
+    "deadlock": 9,
     "everstake": 9,
     "majinahanashi": 9,
-    "lamashtu": 9,
     "global secret group": 8,
-    "payoutsking": 8,
-    "deadlock": 8,
     "eclipse": 8,
     "silentvault": 8,
     "redwire": 8,
@@ -73,10 +73,10 @@
     "shiba": 4,
     "doommageddon": 4,
     "cloak": 4,
+    "the cabal": 4,
     "chaos": 3,
     "osiris2026": 3,
     "puppeteer": 3,
-    "the cabal": 3,
     "spirals": 3,
     "leaknet": 2,
     "redact": 2,
@@ -98,12 +98,12 @@
     "securotrop": 1
   },
   "victims_by_status": {
-    "claimed": 1882
+    "claimed": 1906
   },
   "victims_by_country": {
-    "Unknown": 1882
+    "Unknown": 1906
   },
   "victims_by_sector": {
-    "Unknown": 1882
+    "Unknown": 1906
   }
 }
