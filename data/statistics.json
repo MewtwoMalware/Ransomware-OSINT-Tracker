@@ -1,42 +1,42 @@
 {
-  "last_updated": "2026-12-09T07:10:46.441169+00:00",
-  "total_unique_victims": 1997,
-  "total_recorded_claims": 1997,
+  "last_updated": "2026-12-09T22:28:18.166926+00:00",
+  "total_unique_victims": 2075,
+  "total_recorded_claims": 2075,
   "total_groups": 95,
   "victims_by_group": {
-    "n0n": 440,
-    "the gentlemen": 181,
-    "qilin": 131,
-    "inc ransom": 92,
+    "n0n": 481,
+    "the gentlemen": 183,
+    "qilin": 136,
+    "inc ransom": 93,
     "vortex": 59,
     "pixelleaks": 52,
-    "leakeddata": 50,
+    "leakeddata": 51,
     "bavacai": 47,
+    "rhysida": 42,
     "akira": 42,
-    "brain cipher": 38,
-    "rhysida": 37,
+    "booba team": 41,
+    "brain cipher": 40,
     "soul": 35,
     "m3rx": 32,
     "safepay": 30,
     "alduin": 30,
-    "booba team": 29,
+    "aurora": 27,
     "play": 27,
     "aoqin leaks": 26,
-    "aurora": 24,
     "inception": 24,
+    "pear": 23,
     "everest": 22,
     "climax": 21,
     "interlock": 20,
-    "pear": 19,
     "hyflock": 19,
     "lockbit5": 19,
     "whitearmor": 18,
     "vexy": 17,
     "metaencryptor": 16,
     "curious worm": 16,
+    "emperador": 14,
     "space bears": 14,
     "ransomhouse": 13,
-    "emperador": 13,
     "payload": 13,
     "byod": 13,
     "dark project": 12,
@@ -76,6 +76,7 @@
     "cloak": 4,
     "the cabal": 4,
     "chaos": 3,
+    "insomnia": 3,
     "osiris2026": 3,
     "puppeteer": 3,
     "spirals": 3,
@@ -84,7 +85,6 @@
     "beast": 2,
     "morpheus": 2,
     "blackout": 2,
-    "insomnia": 2,
     "barracuda": 2,
     "termite": 2,
     "black eris": 2,
@@ -101,12 +101,12 @@
     "azur group": 1
   },
   "victims_by_status": {
-    "claimed": 1997
+    "claimed": 2075
   },
   "victims_by_country": {
-    "Unknown": 1997
+    "Unknown": 2075
   },
   "victims_by_sector": {
-    "Unknown": 1997
+    "Unknown": 2075
   }
 }

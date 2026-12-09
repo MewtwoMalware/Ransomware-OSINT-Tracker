@@ -1,50 +1,50 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-09T07:10:46.441169+00:00
+**Last updated:** 2026-12-09T22:28:18.166926+00:00
 
 ## Overview
 
-- **Total unique victims:** 1997
-- **Total recorded claims:** 1997
+- **Total unique victims:** 2075
+- **Total recorded claims:** 2075
 - **Groups represented:** 95
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 440 |
-| 2 | the gentlemen | 181 |
-| 3 | qilin | 131 |
-| 4 | inc ransom | 92 |
+| 1 | n0n | 481 |
+| 2 | the gentlemen | 183 |
+| 3 | qilin | 136 |
+| 4 | inc ransom | 93 |
 | 5 | vortex | 59 |
 | 6 | pixelleaks | 52 |
-| 7 | leakeddata | 50 |
+| 7 | leakeddata | 51 |
 | 8 | bavacai | 47 |
-| 9 | akira | 42 |
-| 10 | brain cipher | 38 |
-| 11 | rhysida | 37 |
-| 12 | soul | 35 |
-| 13 | m3rx | 32 |
-| 14 | safepay | 30 |
-| 15 | alduin | 30 |
-| 16 | booba team | 29 |
-| 17 | play | 27 |
-| 18 | aoqin leaks | 26 |
-| 19 | aurora | 24 |
+| 9 | rhysida | 42 |
+| 10 | akira | 42 |
+| 11 | booba team | 41 |
+| 12 | brain cipher | 40 |
+| 13 | soul | 35 |
+| 14 | m3rx | 32 |
+| 15 | safepay | 30 |
+| 16 | alduin | 30 |
+| 17 | aurora | 27 |
+| 18 | play | 27 |
+| 19 | aoqin leaks | 26 |
 | 20 | inception | 24 |
-| 21 | everest | 22 |
-| 22 | climax | 21 |
-| 23 | interlock | 20 |
-| 24 | pear | 19 |
+| 21 | pear | 23 |
+| 22 | everest | 22 |
+| 23 | climax | 21 |
+| 24 | interlock | 20 |
 | 25 | hyflock | 19 |
 | 26 | lockbit5 | 19 |
 | 27 | whitearmor | 18 |
 | 28 | vexy | 17 |
 | 29 | metaencryptor | 16 |
 | 30 | curious worm | 16 |
-| 31 | space bears | 14 |
-| 32 | ransomhouse | 13 |
-| 33 | emperador | 13 |
+| 31 | emperador | 14 |
+| 32 | space bears | 14 |
+| 33 | ransomhouse | 13 |
 | 34 | payload | 13 |
 | 35 | byod | 13 |
 | 36 | dark project | 12 |
@@ -84,15 +84,15 @@
 | 70 | cloak | 4 |
 | 71 | the cabal | 4 |
 | 72 | chaos | 3 |
-| 73 | osiris2026 | 3 |
-| 74 | puppeteer | 3 |
-| 75 | spirals | 3 |
-| 76 | leaknet | 2 |
-| 77 | redact | 2 |
-| 78 | beast | 2 |
-| 79 | morpheus | 2 |
-| 80 | blackout | 2 |
-| 81 | insomnia | 2 |
+| 73 | insomnia | 3 |
+| 74 | osiris2026 | 3 |
+| 75 | puppeteer | 3 |
+| 76 | spirals | 3 |
+| 77 | leaknet | 2 |
+| 78 | redact | 2 |
+| 79 | beast | 2 |
+| 80 | morpheus | 2 |
+| 81 | blackout | 2 |
 | 82 | barracuda | 2 |
 | 83 | termite | 2 |
 | 84 | black eris | 2 |
@@ -112,19 +112,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 1997 |
+| claimed | 2075 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 1997 |
+| Unknown | 2075 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 1997 |
+| Unknown | 2075 |
 
 ---
 
