@@ -1,16 +1,17 @@
 {
-  "last_updated": "2026-12-08T22:33:28.582786+00:00",
-  "total_unique_victims": 1947,
-  "total_recorded_claims": 1947,
-  "total_groups": 93,
+  "last_updated": "2026-12-09T07:10:46.441169+00:00",
+  "total_unique_victims": 1997,
+  "total_recorded_claims": 1997,
+  "total_groups": 95,
   "victims_by_group": {
     "n0n": 440,
     "the gentlemen": 181,
-    "qilin": 130,
-    "inc ransom": 91,
+    "qilin": 131,
+    "inc ransom": 92,
     "vortex": 59,
     "pixelleaks": 52,
     "leakeddata": 50,
+    "bavacai": 47,
     "akira": 42,
     "brain cipher": 38,
     "rhysida": 37,
@@ -96,15 +97,16 @@
     "eraleign (apt73)": 1,
     "clop": 1,
     "securotrop": 1,
-    "ailock": 1
+    "ailock": 1,
+    "azur group": 1
   },
   "victims_by_status": {
-    "claimed": 1947
+    "claimed": 1997
   },
   "victims_by_country": {
-    "Unknown": 1947
+    "Unknown": 1997
   },
   "victims_by_sector": {
-    "Unknown": 1947
+    "Unknown": 1997
   }
 }
