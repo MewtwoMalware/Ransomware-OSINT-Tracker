@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T03:54:54.655314+00:00",
+  "last_updated": "2026-12-11T20:33:03.970897+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -43851,6 +43851,942 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-11T03:54:54.655090+00:00"
+    },
+    {
+      "id": "102f134fb38ba315",
+      "group": "alduin",
+      "victim": "FreedomTo - 1K",
+      "normalized_name": "freedomto 1k",
+      "date": "2026-12-11T04:14:55.428406Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969806+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969806+00:00"
+    },
+    {
+      "id": "8913c99106456e46",
+      "group": "the cabal",
+      "victim": "Fnatic",
+      "normalized_name": "fnatic",
+      "date": "2026-12-11T06:15:35.509026Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969830+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969830+00:00"
+    },
+    {
+      "id": "ce37cbb883e55317",
+      "group": "kotik",
+      "victim": "villiers.ai",
+      "normalized_name": "villiersai",
+      "date": "2026-12-11T08:15:21.945529Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969853+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969853+00:00"
+    },
+    {
+      "id": "37cb36f157a12c42",
+      "group": "the gentlemen",
+      "victim": "AFC Industries",
+      "normalized_name": "afc industries",
+      "date": "2026-12-11T11:01:03.753088Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969876+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969876+00:00"
+    },
+    {
+      "id": "14e30169809b359c",
+      "group": "the gentlemen",
+      "victim": "Right to Care NPC",
+      "normalized_name": "right to care npc",
+      "date": "2026-12-11T11:12:52.228838Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969900+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969900+00:00"
+    },
+    {
+      "id": "7afa68d3c4971549",
+      "group": "the gentlemen",
+      "victim": "Attention Plus Care",
+      "normalized_name": "attention plus care",
+      "date": "2026-12-11T11:24:30.815462Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969928+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969928+00:00"
+    },
+    {
+      "id": "4f8b0be37c7e4b50",
+      "group": "the gentlemen",
+      "victim": "Eagle Creek Renewable Energy",
+      "normalized_name": "eagle creek renewable energy",
+      "date": "2026-12-11T11:24:31.826015Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969954+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969954+00:00"
+    },
+    {
+      "id": "a1cf8dfc0da8d086",
+      "group": "the gentlemen",
+      "victim": "ITS InfoCom",
+      "normalized_name": "its infocom",
+      "date": "2026-12-11T11:36:29.843295Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.969980+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.969980+00:00"
+    },
+    {
+      "id": "e39e2e6e1b799033",
+      "group": "the gentlemen",
+      "victim": "Dorak Holding",
+      "normalized_name": "dorak holding",
+      "date": "2026-12-11T11:48:21.379951Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970004+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970004+00:00"
+    },
+    {
+      "id": "e7278327ad16b8c8",
+      "group": "the gentlemen",
+      "victim": "Polat Yol Yap",
+      "normalized_name": "polat yol yap",
+      "date": "2026-12-11T11:48:22.408849Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970027+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970027+00:00"
+    },
+    {
+      "id": "3c2ee4785ea1fa72",
+      "group": "the gentlemen",
+      "victim": "Langset",
+      "normalized_name": "langset",
+      "date": "2026-12-11T12:00:29.543985Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970050+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970050+00:00"
+    },
+    {
+      "id": "465f3310c484d9c4",
+      "group": "qilin",
+      "victim": "The Schiettinger",
+      "normalized_name": "the schiettinger",
+      "date": "2026-12-11T13:15:50.161517Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970084+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970084+00:00"
+    },
+    {
+      "id": "6a030a97404079bb",
+      "group": "rhysida",
+      "victim": "ABF Custom Manufacturing Ltd.",
+      "normalized_name": "abf custom manufacturing",
+      "date": "2026-12-11T13:15:53.225258Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970112+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970112+00:00"
+    },
+    {
+      "id": "703559194e7c633a",
+      "group": "the gentlemen",
+      "victim": "Tcc Group",
+      "normalized_name": "tcc group",
+      "date": "2026-12-11T13:49:18.989705Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970137+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970137+00:00"
+    },
+    {
+      "id": "b01f6ce364dc53b9",
+      "group": "the gentlemen",
+      "victim": "Job Connection",
+      "normalized_name": "job connection",
+      "date": "2026-12-11T14:12:19.388354Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970159+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970159+00:00"
+    },
+    {
+      "id": "f7b43a40aa97355a",
+      "group": "the gentlemen",
+      "victim": "The Liberty Bremerhaven",
+      "normalized_name": "the liberty bremerhaven",
+      "date": "2026-12-11T14:37:01.483582Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970182+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970182+00:00"
+    },
+    {
+      "id": "d3bf042eb10d620a",
+      "group": "the gentlemen",
+      "victim": "Komart",
+      "normalized_name": "komart",
+      "date": "2026-12-11T14:37:02.460252Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970207+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970207+00:00"
+    },
+    {
+      "id": "a1df58bd8308a714",
+      "group": "the gentlemen",
+      "victim": "Chyuan Toong Logistics",
+      "normalized_name": "chyuan toong logistics",
+      "date": "2026-12-11T14:49:27.700166Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970231+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970231+00:00"
+    },
+    {
+      "id": "09a3e35dd3da61e3",
+      "group": "the gentlemen",
+      "victim": "Mader Systemtechnik",
+      "normalized_name": "mader systemtechnik",
+      "date": "2026-12-11T14:49:28.699337Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970256+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970256+00:00"
+    },
+    {
+      "id": "855026a9f2b6c4ba",
+      "group": "the gentlemen",
+      "victim": "Databit Tecnologia",
+      "normalized_name": "databit tecnologia",
+      "date": "2026-12-11T15:12:37.296283Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970279+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970279+00:00"
+    },
+    {
+      "id": "4620ef2f1af5d393",
+      "group": "the gentlemen",
+      "victim": "IT Foods",
+      "normalized_name": "it foods",
+      "date": "2026-12-11T15:12:38.361801Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970302+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970302+00:00"
+    },
+    {
+      "id": "3b3e6b4a6b72b5e3",
+      "group": "the gentlemen",
+      "victim": "Star Concord Logistics",
+      "normalized_name": "star concord logistics",
+      "date": "2026-12-11T15:24:44.691087Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970327+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970327+00:00"
+    },
+    {
+      "id": "8c1dc0dfaaec2e9c",
+      "group": "the gentlemen",
+      "victim": "GM Pens Corporate Office",
+      "normalized_name": "gm pens corporate office",
+      "date": "2026-12-11T15:37:04.979654Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970352+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970352+00:00"
+    },
+    {
+      "id": "d529ff252220fc83",
+      "group": "rhysida",
+      "victim": "Fromuth Tennis",
+      "normalized_name": "fromuth tennis",
+      "date": "2026-12-11T16:16:03.609908Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970384+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970384+00:00"
+    },
+    {
+      "id": "3e6c6217b6d57242",
+      "group": "whitearmor",
+      "victim": "Spokeo",
+      "normalized_name": "spokeo",
+      "date": "2026-12-11T16:16:06.051543Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970408+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970408+00:00"
+    },
+    {
+      "id": "8cbeeef95ada63ea",
+      "group": "iah647",
+      "victim": "contractlandstaff",
+      "normalized_name": "contractlandstaff",
+      "date": "2026-12-11T17:19:24.877961Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970430+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970430+00:00"
+    },
+    {
+      "id": "a93ad8f5df694c89",
+      "group": "iah647",
+      "victim": "apacheip",
+      "normalized_name": "apacheip",
+      "date": "2026-12-11T17:19:25.952917Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970452+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970452+00:00"
+    },
+    {
+      "id": "c6c89e1b4b980a1d",
+      "group": "iah647",
+      "victim": "woodgrain",
+      "normalized_name": "woodgrain",
+      "date": "2026-12-11T18:15:56.751324Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970474+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970474+00:00"
+    },
+    {
+      "id": "9c15b1e866d52098",
+      "group": "iah647",
+      "victim": "wisintl",
+      "normalized_name": "wisintl",
+      "date": "2026-12-11T18:15:57.832788Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970495+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970495+00:00"
+    },
+    {
+      "id": "936dbbca309eb1d0",
+      "group": "iah647",
+      "victim": "finishline",
+      "normalized_name": "finishline",
+      "date": "2026-12-11T18:15:58.918591Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970517+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970517+00:00"
+    },
+    {
+      "id": "73dfcffb2613f0d0",
+      "group": "iah647",
+      "victim": "alltech",
+      "normalized_name": "alltech",
+      "date": "2026-12-11T18:16:00.009232Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970538+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970538+00:00"
+    },
+    {
+      "id": "5ae9ae24637f3f68",
+      "group": "interlock",
+      "victim": "PT Perta Life Insurance",
+      "normalized_name": "pt perta life insurance",
+      "date": "2026-12-11T18:16:03.754587Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970562+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970562+00:00"
+    },
+    {
+      "id": "aa4d715141da4018",
+      "group": "qilin",
+      "victim": "Importadora Alvarado Vasconez Cia Limitada",
+      "normalized_name": "importadora alvarado vasconez cia limitada",
+      "date": "2026-12-11T18:16:24.388837Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970588+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970588+00:00"
+    },
+    {
+      "id": "784703bf79b103e4",
+      "group": "emperador",
+      "victim": "Tracerfy / FastAppend",
+      "normalized_name": "tracerfy fastappend",
+      "date": "2026-12-11T18:18:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970614+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970614+00:00"
+    },
+    {
+      "id": "1c0da17498198046",
+      "group": "anubis",
+      "victim": "KKG Legal",
+      "normalized_name": "kkg legal",
+      "date": "2026-12-11T19:15:38.654008Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970638+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970638+00:00"
+    },
+    {
+      "id": "73be59bd709cef0b",
+      "group": "n0n",
+      "victim": "Arup Group Ltd",
+      "normalized_name": "arup group",
+      "date": "2026-12-11T19:16:07.064988Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-11T20:33:03.970660+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-11T20:33:03.970660+00:00"
     }
   ]
 }
