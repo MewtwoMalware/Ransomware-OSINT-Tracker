@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-13T02:24:07.487990+00:00
+**Last updated:** 2026-12-13T16:29:00.843353+00:00
 
 ## Overview
 
-- **Total unique victims:** 2278
-- **Total recorded claims:** 2278
+- **Total unique victims:** 2293
+- **Total recorded claims:** 2293
 - **Groups represented:** 99
 
 ## Victims by Ransomware Group
@@ -14,7 +14,7 @@
 | ---: | --- | ---: |
 | 1 | n0n | 506 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 145 |
+| 3 | qilin | 146 |
 | 4 | inc ransom | 95 |
 | 5 | vortex | 59 |
 | 6 | leakeddata | 52 |
@@ -24,18 +24,18 @@
 | 10 | akira | 44 |
 | 11 | booba team | 41 |
 | 12 | brain cipher | 40 |
-| 13 | soul | 35 |
-| 14 | m3rx | 33 |
-| 15 | alduin | 32 |
+| 13 | soul | 36 |
+| 14 | m3rx | 34 |
+| 15 | alduin | 33 |
 | 16 | safepay | 30 |
 | 17 | aurora | 29 |
 | 18 | 2027 dataleaks | 29 |
-| 19 | play | 28 |
-| 20 | inception | 28 |
-| 21 | aoqin leaks | 26 |
-| 22 | orova | 25 |
-| 23 | pear | 24 |
-| 24 | everest | 24 |
+| 19 | pear | 28 |
+| 20 | play | 28 |
+| 21 | inception | 28 |
+| 22 | orova | 26 |
+| 23 | aoqin leaks | 26 |
+| 24 | everest | 25 |
 | 25 | interlock | 23 |
 | 26 | lockbit5 | 23 |
 | 27 | hyflock | 22 |
@@ -43,11 +43,11 @@
 | 29 | whitearmor | 20 |
 | 30 | metaencryptor | 20 |
 | 31 | vexy | 18 |
-| 32 | dark project | 16 |
-| 33 | curious worm | 16 |
-| 34 | emperador | 15 |
-| 35 | space bears | 15 |
-| 36 | scarlettgroup | 15 |
+| 32 | scarlettgroup | 17 |
+| 33 | dark project | 16 |
+| 34 | curious worm | 16 |
+| 35 | emperador | 15 |
+| 36 | space bears | 15 |
 | 37 | ransomhouse | 13 |
 | 38 | genesis | 13 |
 | 39 | payload | 13 |
@@ -59,21 +59,21 @@
 | 45 | netrunner | 11 |
 | 46 | lamashtu | 11 |
 | 47 | redwire | 11 |
-| 48 | everstake | 10 |
-| 49 | audit team | 10 |
-| 50 | shard | 10 |
-| 51 | payoutsking | 9 |
-| 52 | wallstreet | 9 |
-| 53 | deadlock | 9 |
-| 54 | eclipse | 9 |
-| 55 | anubis | 9 |
-| 56 | kotik | 9 |
-| 57 | global secret group | 8 |
-| 58 | black x | 8 |
-| 59 | bravox | 8 |
-| 60 | silentvault | 8 |
-| 61 | h4x0r laab | 8 |
-| 62 | ven0m | 8 |
+| 48 | ven0m | 11 |
+| 49 | everstake | 10 |
+| 50 | audit team | 10 |
+| 51 | shard | 10 |
+| 52 | payoutsking | 9 |
+| 53 | wallstreet | 9 |
+| 54 | deadlock | 9 |
+| 55 | eclipse | 9 |
+| 56 | anubis | 9 |
+| 57 | kotik | 9 |
+| 58 | global secret group | 8 |
+| 59 | black x | 8 |
+| 60 | bravox | 8 |
+| 61 | silentvault | 8 |
+| 62 | h4x0r laab | 8 |
 | 63 | nightspire | 7 |
 | 64 | takahashi | 7 |
 | 65 | direwolf | 6 |
@@ -116,19 +116,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2278 |
+| claimed | 2293 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2278 |
+| Unknown | 2293 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2278 |
+| Unknown | 2293 |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T02:24:07.479127+00:00",
+  "last_updated": "2026-12-13T16:29:00.834403+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -46321,6 +46321,396 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-13T02:24:07.478946+00:00"
+    },
+    {
+      "id": "ff4dfecfd7165015",
+      "group": "alduin",
+      "victim": "Pôle Éco-conception - 5.6K",
+      "normalized_name": "pôle écoconception 56k",
+      "date": "2026-12-13T04:13:58.584726Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.833865+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.833865+00:00"
+    },
+    {
+      "id": "1c44dcaf2143798d",
+      "group": "everest",
+      "victim": "Everest Leak: 11 Companies, 5.6+ TB",
+      "normalized_name": "everest leak 11 companies 56 tb",
+      "date": "2026-12-13T05:14:26.768555Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.833894+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.833894+00:00"
+    },
+    {
+      "id": "539c76114e125c60",
+      "group": "pear",
+      "victim": "Mississippi Department of Transportation",
+      "normalized_name": "mississippi department of transportation",
+      "date": "2026-12-13T08:15:03.499135Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.833923+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.833923+00:00"
+    },
+    {
+      "id": "c75c4825ff3efd1a",
+      "group": "pear",
+      "victim": "Physician Billing Solutions, LLC",
+      "normalized_name": "physician billing solutions",
+      "date": "2026-12-13T08:15:04.504671Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.833948+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.833948+00:00"
+    },
+    {
+      "id": "c0244f57ce33aec3",
+      "group": "pear",
+      "victim": "Southern Medical Corporation, Inc.",
+      "normalized_name": "southern medical corporation",
+      "date": "2026-12-13T08:15:05.482691Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.833975+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.833975+00:00"
+    },
+    {
+      "id": "eff25c306e11d9e3",
+      "group": "pear",
+      "victim": "Waste Cost Solutions",
+      "normalized_name": "waste cost solutions",
+      "date": "2026-12-13T08:15:06.436528Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834000+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834000+00:00"
+    },
+    {
+      "id": "f46955a39ad199b4",
+      "group": "scarlettgroup",
+      "victim": "yanfeng.com",
+      "normalized_name": "yanfengcom",
+      "date": "2026-12-13T09:14:26.244751Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834025+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834025+00:00"
+    },
+    {
+      "id": "c4593fcc738e3900",
+      "group": "scarlettgroup",
+      "victim": "sasol.com",
+      "normalized_name": "sasolcom",
+      "date": "2026-12-13T09:14:27.312079Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834047+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834047+00:00"
+    },
+    {
+      "id": "7397e7f79017f324",
+      "group": "qilin",
+      "victim": "Hampden-Sydney College",
+      "normalized_name": "hampdensydney college",
+      "date": "2026-12-13T11:14:23.076474Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834070+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834070+00:00"
+    },
+    {
+      "id": "c4eb77d1be849a97",
+      "group": "m3rx",
+      "victim": "prophac.lu",
+      "normalized_name": "prophaclu",
+      "date": "2026-12-13T12:14:49.194717Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834098+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834098+00:00"
+    },
+    {
+      "id": "87c882394e602460",
+      "group": "soul",
+      "victim": "Philippine grocery business",
+      "normalized_name": "philippine grocery business",
+      "date": "2026-12-13T15:15:01.189202Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834120+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834120+00:00"
+    },
+    {
+      "id": "d8c65e987772760d",
+      "group": "orova",
+      "victim": "Dynamatic Technologies Limited",
+      "normalized_name": "dynamatic technologies",
+      "date": "2026-12-13T16:15:17.989957Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834145+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834145+00:00"
+    },
+    {
+      "id": "5b6c98ee61dee6a0",
+      "group": "ven0m",
+      "victim": "JMCO",
+      "normalized_name": "jmco",
+      "date": "2026-12-13T16:15:22.982349Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834167+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834167+00:00"
+    },
+    {
+      "id": "f4d862f7f38fc1cf",
+      "group": "ven0m",
+      "victim": "Kestuboua",
+      "normalized_name": "kestuboua",
+      "date": "2026-12-13T16:15:24.076763Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834188+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834188+00:00"
+    },
+    {
+      "id": "4002fbcccd952000",
+      "group": "ven0m",
+      "victim": "Mybat.ch",
+      "normalized_name": "mybatch",
+      "date": "2026-12-13T16:15:25.129485Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-13T16:29:00.834210+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-13T16:29:00.834210+00:00"
     }
   ]
 }
