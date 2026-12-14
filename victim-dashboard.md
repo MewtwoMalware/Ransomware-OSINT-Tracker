@@ -1,21 +1,21 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-13T16:29:00.843353+00:00
+**Last updated:** 2026-12-14T06:42:06.945860+00:00
 
 ## Overview
 
-- **Total unique victims:** 2293
-- **Total recorded claims:** 2293
+- **Total unique victims:** 2306
+- **Total recorded claims:** 2306
 - **Groups represented:** 99
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 506 |
+| 1 | n0n | 507 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 146 |
-| 4 | inc ransom | 95 |
+| 3 | qilin | 150 |
+| 4 | inc ransom | 96 |
 | 5 | vortex | 59 |
 | 6 | leakeddata | 52 |
 | 7 | pixelleaks | 52 |
@@ -26,12 +26,12 @@
 | 12 | brain cipher | 40 |
 | 13 | soul | 36 |
 | 14 | m3rx | 34 |
-| 15 | alduin | 33 |
-| 16 | safepay | 30 |
-| 17 | aurora | 29 |
-| 18 | 2027 dataleaks | 29 |
-| 19 | pear | 28 |
-| 20 | play | 28 |
+| 15 | alduin | 34 |
+| 16 | play | 31 |
+| 17 | safepay | 30 |
+| 18 | aurora | 29 |
+| 19 | 2027 dataleaks | 29 |
+| 20 | pear | 28 |
 | 21 | inception | 28 |
 | 22 | orova | 26 |
 | 23 | aoqin leaks | 26 |
@@ -39,27 +39,27 @@
 | 25 | interlock | 23 |
 | 26 | lockbit5 | 23 |
 | 27 | hyflock | 22 |
-| 28 | climax | 21 |
-| 29 | whitearmor | 20 |
+| 28 | whitearmor | 21 |
+| 29 | climax | 21 |
 | 30 | metaencryptor | 20 |
 | 31 | vexy | 18 |
 | 32 | scarlettgroup | 17 |
 | 33 | dark project | 16 |
 | 34 | curious worm | 16 |
-| 35 | emperador | 15 |
-| 36 | space bears | 15 |
+| 35 | space bears | 16 |
+| 36 | emperador | 15 |
 | 37 | ransomhouse | 13 |
 | 38 | genesis | 13 |
 | 39 | payload | 13 |
 | 40 | byod | 13 |
 | 41 | iah647 | 13 |
 | 42 | majinahanashi | 12 |
-| 43 | krybit | 11 |
-| 44 | obsoft | 11 |
-| 45 | netrunner | 11 |
-| 46 | lamashtu | 11 |
-| 47 | redwire | 11 |
-| 48 | ven0m | 11 |
+| 43 | ven0m | 12 |
+| 44 | krybit | 11 |
+| 45 | obsoft | 11 |
+| 46 | netrunner | 11 |
+| 47 | lamashtu | 11 |
+| 48 | redwire | 11 |
 | 49 | everstake | 10 |
 | 50 | audit team | 10 |
 | 51 | shard | 10 |
@@ -116,19 +116,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2293 |
+| claimed | 2306 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2293 |
+| Unknown | 2306 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2293 |
+| Unknown | 2306 |
 
 ---
 

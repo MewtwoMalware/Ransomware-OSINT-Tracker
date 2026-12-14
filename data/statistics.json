@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-13T16:29:00.843353+00:00",
-  "total_unique_victims": 2293,
-  "total_recorded_claims": 2293,
+  "last_updated": "2026-12-14T06:42:06.945860+00:00",
+  "total_unique_victims": 2306,
+  "total_recorded_claims": 2306,
   "total_groups": 99,
   "victims_by_group": {
-    "n0n": 506,
+    "n0n": 507,
     "the gentlemen": 210,
-    "qilin": 146,
-    "inc ransom": 95,
+    "qilin": 150,
+    "inc ransom": 96,
     "vortex": 59,
     "leakeddata": 52,
     "pixelleaks": 52,
@@ -18,12 +18,12 @@
     "brain cipher": 40,
     "soul": 36,
     "m3rx": 34,
-    "alduin": 33,
+    "alduin": 34,
+    "play": 31,
     "safepay": 30,
     "aurora": 29,
     "2027 dataleaks": 29,
     "pear": 28,
-    "play": 28,
     "inception": 28,
     "orova": 26,
     "aoqin leaks": 26,
@@ -31,27 +31,27 @@
     "interlock": 23,
     "lockbit5": 23,
     "hyflock": 22,
+    "whitearmor": 21,
     "climax": 21,
-    "whitearmor": 20,
     "metaencryptor": 20,
     "vexy": 18,
     "scarlettgroup": 17,
     "dark project": 16,
     "curious worm": 16,
+    "space bears": 16,
     "emperador": 15,
-    "space bears": 15,
     "ransomhouse": 13,
     "genesis": 13,
     "payload": 13,
     "byod": 13,
     "iah647": 13,
     "majinahanashi": 12,
+    "ven0m": 12,
     "krybit": 11,
     "obsoft": 11,
     "netrunner": 11,
     "lamashtu": 11,
     "redwire": 11,
-    "ven0m": 11,
     "everstake": 10,
     "audit team": 10,
     "shard": 10,
@@ -105,12 +105,12 @@
     "onslaught": 1
   },
   "victims_by_status": {
-    "claimed": 2293
+    "claimed": 2306
   },
   "victims_by_country": {
-    "Unknown": 2293
+    "Unknown": 2306
   },
   "victims_by_sector": {
-    "Unknown": 2293
+    "Unknown": 2306
   }
 }
