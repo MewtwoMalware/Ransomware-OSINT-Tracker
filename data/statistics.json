@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-15T22:44:17.130606+00:00",
-  "total_unique_victims": 2436,
-  "total_recorded_claims": 2436,
-  "total_groups": 104,
+  "last_updated": "2026-12-16T09:58:52.960991+00:00",
+  "total_unique_victims": 2458,
+  "total_recorded_claims": 2458,
+  "total_groups": 105,
   "victims_by_group": {
     "n0n": 507,
     "the gentlemen": 210,
     "qilin": 155,
-    "inc ransom": 97,
+    "inc ransom": 99,
+    "vortex": 64,
     "brain cipher": 62,
-    "vortex": 59,
     "leakeddata": 52,
+    "rhysida": 52,
     "pixelleaks": 52,
-    "rhysida": 51,
     "akira": 50,
     "bavacai": 48,
     "2027 dataleaks": 44,
@@ -25,9 +25,9 @@
     "aurora": 29,
     "pear": 28,
     "inception": 28,
+    "aoqin leaks": 27,
     "orova": 26,
     "metaencryptor": 26,
-    "aoqin leaks": 26,
     "lockbit5": 25,
     "everest": 25,
     "interlock": 23,
@@ -46,23 +46,23 @@
     "ransomhouse": 13,
     "byod": 13,
     "shard": 13,
+    "gorgona": 13,
     "majinahanashi": 12,
     "ven0m": 12,
-    "gorgona": 12,
+    "everstake": 11,
+    "anubis": 11,
     "krybit": 11,
     "obsoft": 11,
     "netrunner": 11,
     "lamashtu": 11,
     "redwire": 11,
-    "everstake": 10,
+    "wallstreet": 10,
     "audit team": 10,
     "nightspire": 10,
     "gargona": 10,
     "payoutsking": 9,
-    "wallstreet": 9,
     "deadlock": 9,
     "eclipse": 9,
-    "anubis": 9,
     "takahashi": 9,
     "kotik": 9,
     "global secret group": 8,
@@ -71,6 +71,7 @@
     "endzone": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
+    "tempest": 8,
     "direwolf": 6,
     "falcon": 6,
     "panzer": 6,
@@ -110,12 +111,12 @@
     "sub-rosa": 1
   },
   "victims_by_status": {
-    "claimed": 2436
+    "claimed": 2458
   },
   "victims_by_country": {
-    "Unknown": 2436
+    "Unknown": 2458
   },
   "victims_by_sector": {
-    "Unknown": 2436
+    "Unknown": 2458
   }
 }
