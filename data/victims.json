@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T01:19:01.424403+00:00",
+  "last_updated": "2026-12-17T07:37:50.908123+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -54745,6 +54745,214 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-17T01:19:01.424185+00:00"
+    },
+    {
+      "id": "9d53bcb50bbb23e2",
+      "group": "termite",
+      "victim": "https://bottomleyfarms.com/",
+      "normalized_name": "httpsbottomleyfarmscom",
+      "date": "2026-12-17T02:15:31.130383Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907753+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907753+00:00"
+    },
+    {
+      "id": "8ef0f0bac6cb8afc",
+      "group": "genesis",
+      "victim": "InterCity Agency",
+      "normalized_name": "intercity agency",
+      "date": "2026-12-17T03:14:25.178933Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907778+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907778+00:00"
+    },
+    {
+      "id": "e71441a5f46a25be",
+      "group": "vortex",
+      "victim": "Grifols",
+      "normalized_name": "grifols",
+      "date": "2026-12-17T03:14:49.267315Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907801+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907801+00:00"
+    },
+    {
+      "id": "9b5e50184f73845e",
+      "group": "vortex",
+      "victim": "Catalyst MedTech",
+      "normalized_name": "catalyst medtech",
+      "date": "2026-12-17T03:14:50.360909Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907823+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907823+00:00"
+    },
+    {
+      "id": "c3aa9620ce1a4b15",
+      "group": "endzone",
+      "victim": "***law.com",
+      "normalized_name": "lawcom",
+      "date": "2026-12-17T07:14:03.634652Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907846+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907846+00:00"
+    },
+    {
+      "id": "2b19969e726db710",
+      "group": "endzone",
+      "victim": "Measurement Inc",
+      "normalized_name": "measurement",
+      "date": "2026-12-17T07:14:04.666506Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907870+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907870+00:00"
+    },
+    {
+      "id": "0baad122f047a532",
+      "group": "gorgona",
+      "victim": "rt-pitanie.ru",
+      "normalized_name": "rtpitanieru",
+      "date": "2026-12-17T07:14:06.895900Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907893+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907893+00:00"
+    },
+    {
+      "id": "a1578ba995f17c38",
+      "group": "rhysida",
+      "victim": "Chesterfield Township",
+      "normalized_name": "chesterfield township",
+      "date": "2026-12-17T07:14:29.678918Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T07:37:50.907927+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T07:37:50.907927+00:00"
     }
   ]
 }

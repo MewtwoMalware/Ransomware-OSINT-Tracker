@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-17T01:19:01.436389+00:00
+**Last updated:** 2026-12-17T07:37:50.918302+00:00
 
 ## Overview
 
-- **Total unique victims:** 2602
-- **Total recorded claims:** 2602
+- **Total unique victims:** 2610
+- **Total recorded claims:** 2610
 - **Groups represented:** 107
 
 ## Victims by Ransomware Group
@@ -17,9 +17,9 @@
 | 3 | qilin | 157 |
 | 4 | 2027 dataleaks | 113 |
 | 5 | inc ransom | 101 |
-| 6 | vortex | 64 |
+| 6 | vortex | 66 |
 | 7 | brain cipher | 62 |
-| 8 | rhysida | 54 |
+| 8 | rhysida | 55 |
 | 9 | leakeddata | 52 |
 | 10 | pixelleaks | 52 |
 | 11 | akira | 50 |
@@ -39,9 +39,9 @@
 | 25 | lockbit5 | 25 |
 | 26 | everest | 25 |
 | 27 | interlock | 23 |
-| 28 | hyflock | 23 |
-| 29 | whitearmor | 22 |
-| 30 | genesis | 22 |
+| 28 | genesis | 23 |
+| 29 | hyflock | 23 |
+| 30 | whitearmor | 22 |
 | 31 | climax | 21 |
 | 32 | emperador | 20 |
 | 33 | memory hole | 20 |
@@ -52,10 +52,10 @@
 | 38 | space bears | 16 |
 | 39 | iah647 | 15 |
 | 40 | payload | 14 |
-| 41 | ransomhouse | 13 |
-| 42 | byod | 13 |
-| 43 | shard | 13 |
-| 44 | gorgona | 13 |
+| 41 | gorgona | 14 |
+| 42 | ransomhouse | 13 |
+| 43 | byod | 13 |
+| 44 | shard | 13 |
 | 45 | majinahanashi | 12 |
 | 46 | anubis | 12 |
 | 47 | ven0m | 12 |
@@ -71,15 +71,15 @@
 | 57 | wallstreet | 10 |
 | 58 | audit team | 10 |
 | 59 | nightspire | 10 |
-| 60 | gargona | 10 |
-| 61 | deadlock | 9 |
-| 62 | eclipse | 9 |
-| 63 | takahashi | 9 |
-| 64 | kotik | 9 |
-| 65 | global secret group | 8 |
-| 66 | black x | 8 |
-| 67 | bravox | 8 |
-| 68 | endzone | 8 |
+| 60 | endzone | 10 |
+| 61 | gargona | 10 |
+| 62 | deadlock | 9 |
+| 63 | eclipse | 9 |
+| 64 | takahashi | 9 |
+| 65 | kotik | 9 |
+| 66 | global secret group | 8 |
+| 67 | black x | 8 |
+| 68 | bravox | 8 |
 | 69 | silentvault | 8 |
 | 70 | h4x0r laab | 8 |
 | 71 | direwolf | 6 |
@@ -98,12 +98,12 @@
 | 84 | chaos | 3 |
 | 85 | insomnia | 3 |
 | 86 | puppeteer | 3 |
-| 87 | syntax | 3 |
-| 88 | redact | 2 |
-| 89 | beast | 2 |
-| 90 | morpheus | 2 |
-| 91 | blackout | 2 |
-| 92 | termite | 2 |
+| 87 | termite | 3 |
+| 88 | syntax | 3 |
+| 89 | redact | 2 |
+| 90 | beast | 2 |
+| 91 | morpheus | 2 |
+| 92 | blackout | 2 |
 | 93 | black eris | 2 |
 | 94 | dragonforce | 1 |
 | 95 | destello | 1 |
@@ -124,19 +124,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2602 |
+| claimed | 2610 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2602 |
+| Unknown | 2610 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2602 |
+| Unknown | 2610 |
 
 ---
 

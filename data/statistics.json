@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17T01:19:01.436389+00:00",
-  "total_unique_victims": 2602,
-  "total_recorded_claims": 2602,
+  "last_updated": "2026-12-17T07:37:50.918302+00:00",
+  "total_unique_victims": 2610,
+  "total_recorded_claims": 2610,
   "total_groups": 107,
   "victims_by_group": {
     "n0n": 531,
@@ -9,9 +9,9 @@
     "qilin": 157,
     "2027 dataleaks": 113,
     "inc ransom": 101,
-    "vortex": 64,
+    "vortex": 66,
     "brain cipher": 62,
-    "rhysida": 54,
+    "rhysida": 55,
     "leakeddata": 52,
     "pixelleaks": 52,
     "akira": 50,
@@ -31,9 +31,9 @@
     "lockbit5": 25,
     "everest": 25,
     "interlock": 23,
+    "genesis": 23,
     "hyflock": 23,
     "whitearmor": 22,
-    "genesis": 22,
     "climax": 21,
     "emperador": 20,
     "memory hole": 20,
@@ -44,10 +44,10 @@
     "space bears": 16,
     "iah647": 15,
     "payload": 14,
+    "gorgona": 14,
     "ransomhouse": 13,
     "byod": 13,
     "shard": 13,
-    "gorgona": 13,
     "majinahanashi": 12,
     "anubis": 12,
     "ven0m": 12,
@@ -63,6 +63,7 @@
     "wallstreet": 10,
     "audit team": 10,
     "nightspire": 10,
+    "endzone": 10,
     "gargona": 10,
     "deadlock": 9,
     "eclipse": 9,
@@ -71,7 +72,6 @@
     "global secret group": 8,
     "black x": 8,
     "bravox": 8,
-    "endzone": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
     "direwolf": 6,
@@ -90,12 +90,12 @@
     "chaos": 3,
     "insomnia": 3,
     "puppeteer": 3,
+    "termite": 3,
     "syntax": 3,
     "redact": 2,
     "beast": 2,
     "morpheus": 2,
     "blackout": 2,
-    "termite": 2,
     "black eris": 2,
     "dragonforce": 1,
     "destello": 1,
@@ -113,12 +113,12 @@
     "run some wares": 1
   },
   "victims_by_status": {
-    "claimed": 2602
+    "claimed": 2610
   },
   "victims_by_country": {
-    "Unknown": 2602
+    "Unknown": 2610
   },
   "victims_by_sector": {
-    "Unknown": 2602
+    "Unknown": 2610
   }
 }
