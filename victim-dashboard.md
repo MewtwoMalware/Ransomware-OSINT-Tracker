@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-16T19:52:07.384404+00:00
+**Last updated:** 2026-12-17T01:19:01.436389+00:00
 
 ## Overview
 
-- **Total unique victims:** 2572
-- **Total recorded claims:** 2572
+- **Total unique victims:** 2602
+- **Total recorded claims:** 2602
 - **Groups represented:** 107
 
 ## Victims by Ransomware Group
@@ -15,23 +15,23 @@
 | 1 | n0n | 531 |
 | 2 | the gentlemen | 210 |
 | 3 | qilin | 157 |
-| 4 | inc ransom | 101 |
-| 5 | 2027 dataleaks | 89 |
+| 4 | 2027 dataleaks | 113 |
+| 5 | inc ransom | 101 |
 | 6 | vortex | 64 |
 | 7 | brain cipher | 62 |
-| 8 | rhysida | 53 |
+| 8 | rhysida | 54 |
 | 9 | leakeddata | 52 |
 | 10 | pixelleaks | 52 |
 | 11 | akira | 50 |
 | 12 | bavacai | 48 |
 | 13 | booba team | 43 |
-| 14 | soul | 36 |
-| 15 | play | 35 |
+| 14 | play | 36 |
+| 15 | soul | 36 |
 | 16 | m3rx | 34 |
 | 17 | alduin | 34 |
 | 18 | aurora | 32 |
 | 19 | safepay | 30 |
-| 20 | pear | 28 |
+| 20 | pear | 29 |
 | 21 | inception | 28 |
 | 22 | aoqin leaks | 27 |
 | 23 | orova | 26 |
@@ -40,8 +40,8 @@
 | 26 | everest | 25 |
 | 27 | interlock | 23 |
 | 28 | hyflock | 23 |
-| 29 | genesis | 22 |
-| 30 | whitearmor | 21 |
+| 29 | whitearmor | 22 |
+| 30 | genesis | 22 |
 | 31 | climax | 21 |
 | 32 | emperador | 20 |
 | 33 | memory hole | 20 |
@@ -57,9 +57,9 @@
 | 43 | shard | 13 |
 | 44 | gorgona | 13 |
 | 45 | majinahanashi | 12 |
-| 46 | ven0m | 12 |
-| 47 | everstake | 11 |
-| 48 | anubis | 11 |
+| 46 | anubis | 12 |
+| 47 | ven0m | 12 |
+| 48 | everstake | 11 |
 | 49 | krybit | 11 |
 | 50 | obsoft | 11 |
 | 51 | netrunner | 11 |
@@ -67,11 +67,11 @@
 | 53 | redwire | 11 |
 | 54 | sanguis | 11 |
 | 55 | tempest | 11 |
-| 56 | wallstreet | 10 |
-| 57 | audit team | 10 |
-| 58 | nightspire | 10 |
-| 59 | gargona | 10 |
-| 60 | payoutsking | 9 |
+| 56 | payoutsking | 10 |
+| 57 | wallstreet | 10 |
+| 58 | audit team | 10 |
+| 59 | nightspire | 10 |
+| 60 | gargona | 10 |
 | 61 | deadlock | 9 |
 | 62 | eclipse | 9 |
 | 63 | takahashi | 9 |
@@ -124,19 +124,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2572 |
+| claimed | 2602 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2572 |
+| Unknown | 2602 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2572 |
+| Unknown | 2602 |
 
 ---
 

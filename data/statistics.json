@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-16T19:52:07.384404+00:00",
-  "total_unique_victims": 2572,
-  "total_recorded_claims": 2572,
+  "last_updated": "2026-12-17T01:19:01.436389+00:00",
+  "total_unique_victims": 2602,
+  "total_recorded_claims": 2602,
   "total_groups": 107,
   "victims_by_group": {
     "n0n": 531,
     "the gentlemen": 210,
     "qilin": 157,
+    "2027 dataleaks": 113,
     "inc ransom": 101,
-    "2027 dataleaks": 89,
     "vortex": 64,
     "brain cipher": 62,
-    "rhysida": 53,
+    "rhysida": 54,
     "leakeddata": 52,
     "pixelleaks": 52,
     "akira": 50,
     "bavacai": 48,
     "booba team": 43,
+    "play": 36,
     "soul": 36,
-    "play": 35,
     "m3rx": 34,
     "alduin": 34,
     "aurora": 32,
     "safepay": 30,
-    "pear": 28,
+    "pear": 29,
     "inception": 28,
     "aoqin leaks": 27,
     "orova": 26,
@@ -32,8 +32,8 @@
     "everest": 25,
     "interlock": 23,
     "hyflock": 23,
+    "whitearmor": 22,
     "genesis": 22,
-    "whitearmor": 21,
     "climax": 21,
     "emperador": 20,
     "memory hole": 20,
@@ -49,9 +49,9 @@
     "shard": 13,
     "gorgona": 13,
     "majinahanashi": 12,
+    "anubis": 12,
     "ven0m": 12,
     "everstake": 11,
-    "anubis": 11,
     "krybit": 11,
     "obsoft": 11,
     "netrunner": 11,
@@ -59,11 +59,11 @@
     "redwire": 11,
     "sanguis": 11,
     "tempest": 11,
+    "payoutsking": 10,
     "wallstreet": 10,
     "audit team": 10,
     "nightspire": 10,
     "gargona": 10,
-    "payoutsking": 9,
     "deadlock": 9,
     "eclipse": 9,
     "takahashi": 9,
@@ -113,12 +113,12 @@
     "run some wares": 1
   },
   "victims_by_status": {
-    "claimed": 2572
+    "claimed": 2602
   },
   "victims_by_country": {
-    "Unknown": 2572
+    "Unknown": 2602
   },
   "victims_by_sector": {
-    "Unknown": 2572
+    "Unknown": 2602
   }
 }

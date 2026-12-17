@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T19:52:07.372442+00:00",
+  "last_updated": "2026-12-17T01:19:01.424403+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -53965,6 +53965,786 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-16T19:52:07.372207+00:00"
+    },
+    {
+      "id": "2263ac511d7873e7",
+      "group": "anubis",
+      "victim": "IRCCS Ospedale San Raffaele",
+      "normalized_name": "irccs ospedale san raffaele",
+      "date": "2026-12-16T20:14:55.560238Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423148+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423148+00:00"
+    },
+    {
+      "id": "4a813668dbe050ed",
+      "group": "payoutsking",
+      "victim": "Norlee Group",
+      "normalized_name": "norlee group",
+      "date": "2026-12-16T20:15:26.892933Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423282+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423282+00:00"
+    },
+    {
+      "id": "f46d53717e704169",
+      "group": "pear",
+      "victim": "FreedomSoft 303, LLC",
+      "normalized_name": "freedomsoft 303",
+      "date": "2026-12-16T20:15:28.014262Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423319+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423319+00:00"
+    },
+    {
+      "id": "378bdcf29cf2556a",
+      "group": "whitearmor",
+      "victim": "Ardian",
+      "normalized_name": "ardian",
+      "date": "2026-12-16T20:15:32.665845Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423352+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423352+00:00"
+    },
+    {
+      "id": "2ed191601812b331",
+      "group": "play",
+      "victim": "Rhode Island Novelty",
+      "normalized_name": "rhode island novelty",
+      "date": "2026-12-16T21:15:10.372662Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423383+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423383+00:00"
+    },
+    {
+      "id": "084b0cd69b443ab5",
+      "group": "rhysida",
+      "victim": "Braip",
+      "normalized_name": "braip",
+      "date": "2026-12-16T22:15:30.413272Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423414+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423414+00:00"
+    },
+    {
+      "id": "92550598bfbd6644",
+      "group": "2027 dataleaks",
+      "victim": "tailoredmanagement.com",
+      "normalized_name": "tailoredmanagementcom",
+      "date": "2026-12-16T23:14:40.945346Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423445+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423445+00:00"
+    },
+    {
+      "id": "93fb301e6bc56c14",
+      "group": "2027 dataleaks",
+      "victim": "stmarysmaine.com",
+      "normalized_name": "stmarysmainecom",
+      "date": "2026-12-16T23:14:41.989057Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423476+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423476+00:00"
+    },
+    {
+      "id": "489cc49d4d0bb05a",
+      "group": "2027 dataleaks",
+      "victim": "slatergordon.co.uk",
+      "normalized_name": "slatergordoncouk",
+      "date": "2026-12-16T23:14:43.060833Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423508+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423508+00:00"
+    },
+    {
+      "id": "a606a4b8a22b67ee",
+      "group": "2027 dataleaks",
+      "victim": "schellman.com",
+      "normalized_name": "schellmancom",
+      "date": "2026-12-16T23:14:44.197525Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423539+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423539+00:00"
+    },
+    {
+      "id": "cac3f488b9408205",
+      "group": "2027 dataleaks",
+      "victim": "rwkgoodman.com",
+      "normalized_name": "rwkgoodmancom",
+      "date": "2026-12-16T23:14:45.285040Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423570+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423570+00:00"
+    },
+    {
+      "id": "bca28bc3030cf8e2",
+      "group": "2027 dataleaks",
+      "victim": "rouse.com",
+      "normalized_name": "rousecom",
+      "date": "2026-12-16T23:14:46.276595Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423599+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423599+00:00"
+    },
+    {
+      "id": "2c6a1089ee177bc4",
+      "group": "2027 dataleaks",
+      "victim": "ramboll.com",
+      "normalized_name": "rambollcom",
+      "date": "2026-12-16T23:14:47.339278Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423633+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423633+00:00"
+    },
+    {
+      "id": "46a9b9d08b5d9d43",
+      "group": "2027 dataleaks",
+      "victim": "patria.com",
+      "normalized_name": "patriacom",
+      "date": "2026-12-16T23:14:48.449704Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423664+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423664+00:00"
+    },
+    {
+      "id": "be13bec261fe709c",
+      "group": "2027 dataleaks",
+      "victim": "parkhill.com",
+      "normalized_name": "parkhillcom",
+      "date": "2026-12-16T23:14:49.542860Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423699+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423699+00:00"
+    },
+    {
+      "id": "8f49b852669aa90d",
+      "group": "2027 dataleaks",
+      "victim": "pageexecutive.com",
+      "normalized_name": "pageexecutivecom",
+      "date": "2026-12-16T23:14:50.647266Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423730+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423730+00:00"
+    },
+    {
+      "id": "6ca1b34d3ba8fff5",
+      "group": "2027 dataleaks",
+      "victim": "nshorehc.com",
+      "normalized_name": "nshorehccom",
+      "date": "2026-12-16T23:14:51.630762Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423761+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423761+00:00"
+    },
+    {
+      "id": "a1d5efb5edab7fea",
+      "group": "2027 dataleaks",
+      "victim": "nayax.com",
+      "normalized_name": "nayaxcom",
+      "date": "2026-12-16T23:14:52.692470Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423791+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423791+00:00"
+    },
+    {
+      "id": "d0a7f7e6c3f474dc",
+      "group": "2027 dataleaks",
+      "victim": "muh.org.au",
+      "normalized_name": "muhorgau",
+      "date": "2026-12-16T23:14:53.702475Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423822+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423822+00:00"
+    },
+    {
+      "id": "7816441410218037",
+      "group": "2027 dataleaks",
+      "victim": "miorthosurgeons.com",
+      "normalized_name": "miorthosurgeonscom",
+      "date": "2026-12-16T23:14:54.732535Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423855+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423855+00:00"
+    },
+    {
+      "id": "1379d5b1e95aeebe",
+      "group": "2027 dataleaks",
+      "victim": "metrofin.com.au",
+      "normalized_name": "metrofincomau",
+      "date": "2026-12-16T23:14:55.808681Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423885+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423885+00:00"
+    },
+    {
+      "id": "ac36ff6a2e8532a0",
+      "group": "2027 dataleaks",
+      "victim": "marylandattorneygeneral.gov",
+      "normalized_name": "marylandattorneygeneralgov",
+      "date": "2026-12-16T23:14:56.820841Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423929+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423929+00:00"
+    },
+    {
+      "id": "26480a534be357fa",
+      "group": "2027 dataleaks",
+      "victim": "manniksmithgroup.com",
+      "normalized_name": "manniksmithgroupcom",
+      "date": "2026-12-16T23:14:57.825435Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423967+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423967+00:00"
+    },
+    {
+      "id": "ebd6e3aff5e5c000",
+      "group": "2027 dataleaks",
+      "victim": "majesticcare.com",
+      "normalized_name": "majesticcarecom",
+      "date": "2026-12-16T23:14:58.851719Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.423998+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.423998+00:00"
+    },
+    {
+      "id": "f6c070a6ebad85c0",
+      "group": "2027 dataleaks",
+      "victim": "lifespacecommunities.com",
+      "normalized_name": "lifespacecommunitiescom",
+      "date": "2026-12-16T23:14:59.908230Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.424030+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.424030+00:00"
+    },
+    {
+      "id": "03c8e598ec8892ba",
+      "group": "2027 dataleaks",
+      "victim": "liakaslaw.com",
+      "normalized_name": "liakaslawcom",
+      "date": "2026-12-16T23:15:00.927701Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.424061+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.424061+00:00"
+    },
+    {
+      "id": "f1cc74c02d40f020",
+      "group": "2027 dataleaks",
+      "victim": "legalaid.nsw.gov.au",
+      "normalized_name": "legalaidnswgovau",
+      "date": "2026-12-16T23:15:01.993785Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.424093+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.424093+00:00"
+    },
+    {
+      "id": "b3b2d46a186a80ab",
+      "group": "2027 dataleaks",
+      "victim": "legacyhealthllc.com",
+      "normalized_name": "legacyhealthllccom",
+      "date": "2026-12-16T23:15:03.071984Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.424125+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.424125+00:00"
+    },
+    {
+      "id": "2eb9862ef587a242",
+      "group": "2027 dataleaks",
+      "victim": "kolster.fi",
+      "normalized_name": "kolsterfi",
+      "date": "2026-12-16T23:15:04.177151Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.424155+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.424155+00:00"
+    },
+    {
+      "id": "838db0341f660a1e",
+      "group": "2027 dataleaks",
+      "victim": "kmkconsultinginc.com",
+      "normalized_name": "kmkconsultinginccom",
+      "date": "2026-12-16T23:15:05.173942Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T01:19:01.424185+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T01:19:01.424185+00:00"
     }
   ]
 }
