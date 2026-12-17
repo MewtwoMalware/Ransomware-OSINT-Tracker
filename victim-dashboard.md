@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-17T19:22:12.478098+00:00
+**Last updated:** 2026-12-17T22:57:43.838080+00:00
 
 ## Overview
 
-- **Total unique victims:** 2731
-- **Total recorded claims:** 2731
+- **Total unique victims:** 2739
+- **Total recorded claims:** 2739
 - **Groups represented:** 107
 
 ## Victims by Ransomware Group
@@ -14,8 +14,8 @@
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 159 |
-| 4 | bavacai | 129 |
+| 3 | qilin | 161 |
+| 4 | bavacai | 130 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 101 |
 | 7 | vortex | 66 |
@@ -25,7 +25,7 @@
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
 | 13 | booba team | 44 |
-| 14 | play | 36 |
+| 14 | play | 40 |
 | 15 | soul | 36 |
 | 16 | m3rx | 35 |
 | 17 | alduin | 34 |
@@ -58,12 +58,12 @@
 | 44 | shard | 13 |
 | 45 | majinahanashi | 12 |
 | 46 | anubis | 12 |
-| 47 | ven0m | 12 |
-| 48 | sanguis | 12 |
-| 49 | everstake | 11 |
-| 50 | krybit | 11 |
-| 51 | obsoft | 11 |
-| 52 | netrunner | 11 |
+| 47 | netrunner | 12 |
+| 48 | ven0m | 12 |
+| 49 | sanguis | 12 |
+| 50 | everstake | 11 |
+| 51 | krybit | 11 |
+| 52 | obsoft | 11 |
 | 53 | lamashtu | 11 |
 | 54 | redwire | 11 |
 | 55 | tempest | 11 |
@@ -124,19 +124,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2731 |
+| claimed | 2739 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2731 |
+| Unknown | 2739 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2731 |
+| Unknown | 2739 |
 
 ---
 

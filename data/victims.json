@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T19:22:12.464546+00:00",
+  "last_updated": "2026-12-17T22:57:43.827730+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -58099,6 +58099,214 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-17T19:22:12.464306+00:00"
+    },
+    {
+      "id": "416248ba5700251b",
+      "group": "netrunner",
+      "victim": "U*** F***",
+      "normalized_name": "u f",
+      "date": "2026-12-17T21:02:32.503510Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827366+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827366+00:00"
+    },
+    {
+      "id": "8543c40b0f4f24fa",
+      "group": "bavacai",
+      "victim": "baiayag",
+      "normalized_name": "baiayag",
+      "date": "2026-12-17T22:04:21.962668Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827393+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827393+00:00"
+    },
+    {
+      "id": "2c7bd718182f020d",
+      "group": "play",
+      "victim": "SLM Facilities",
+      "normalized_name": "slm facilities",
+      "date": "2026-12-17T22:04:49.171651Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827419+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827419+00:00"
+    },
+    {
+      "id": "2cf13eed69826c0e",
+      "group": "play",
+      "victim": "eGain",
+      "normalized_name": "egain",
+      "date": "2026-12-17T22:04:50.333228Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827448+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827448+00:00"
+    },
+    {
+      "id": "90bc8dfd268dcbed",
+      "group": "play",
+      "victim": "Tridus",
+      "normalized_name": "tridus",
+      "date": "2026-12-17T22:04:51.400892Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827472+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827472+00:00"
+    },
+    {
+      "id": "1f86cdd3b96a4547",
+      "group": "play",
+      "victim": "MTW Solutions",
+      "normalized_name": "mtw solutions",
+      "date": "2026-12-17T22:04:52.411920Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827496+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827496+00:00"
+    },
+    {
+      "id": "8585a007158150ad",
+      "group": "qilin",
+      "victim": "Hallcon",
+      "normalized_name": "hallcon",
+      "date": "2026-12-17T22:04:53.576242Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827521+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827521+00:00"
+    },
+    {
+      "id": "9577136b608b6c89",
+      "group": "qilin",
+      "victim": "Paycheck Advance",
+      "normalized_name": "paycheck advance",
+      "date": "2026-12-17T22:04:54.661664Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-17T22:57:43.827546+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-17T22:57:43.827546+00:00"
     }
   ]
 }
