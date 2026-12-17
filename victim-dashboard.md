@@ -1,21 +1,21 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-17T14:38:43.396251+00:00
+**Last updated:** 2026-12-17T19:22:12.478098+00:00
 
 ## Overview
 
-- **Total unique victims:** 2721
-- **Total recorded claims:** 2721
+- **Total unique victims:** 2731
+- **Total recorded claims:** 2731
 - **Groups represented:** 107
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 554 |
+| 1 | n0n | 555 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 158 |
-| 4 | bavacai | 128 |
+| 3 | qilin | 159 |
+| 4 | bavacai | 129 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 101 |
 | 7 | vortex | 66 |
@@ -24,7 +24,7 @@
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
-| 13 | booba team | 43 |
+| 13 | booba team | 44 |
 | 14 | play | 36 |
 | 15 | soul | 36 |
 | 16 | m3rx | 35 |
@@ -32,11 +32,11 @@
 | 18 | aurora | 32 |
 | 19 | pear | 30 |
 | 20 | safepay | 30 |
-| 21 | inception | 28 |
-| 22 | metaencryptor | 27 |
-| 23 | aoqin leaks | 27 |
-| 24 | orova | 26 |
-| 25 | lockbit5 | 25 |
+| 21 | lockbit5 | 28 |
+| 22 | aoqin leaks | 28 |
+| 23 | inception | 28 |
+| 24 | metaencryptor | 27 |
+| 25 | orova | 26 |
 | 26 | everest | 25 |
 | 27 | interlock | 23 |
 | 28 | genesis | 23 |
@@ -94,16 +94,16 @@
 | 80 | doommageddon | 4 |
 | 81 | cloak | 4 |
 | 82 | spirals | 4 |
-| 83 | leaknet | 3 |
-| 84 | chaos | 3 |
-| 85 | insomnia | 3 |
-| 86 | puppeteer | 3 |
-| 87 | termite | 3 |
-| 88 | ailock | 3 |
-| 89 | syntax | 3 |
-| 90 | redact | 2 |
-| 91 | beast | 2 |
-| 92 | morpheus | 2 |
+| 83 | syntax | 4 |
+| 84 | leaknet | 3 |
+| 85 | chaos | 3 |
+| 86 | morpheus | 3 |
+| 87 | insomnia | 3 |
+| 88 | puppeteer | 3 |
+| 89 | termite | 3 |
+| 90 | ailock | 3 |
+| 91 | redact | 2 |
+| 92 | beast | 2 |
 | 93 | blackout | 2 |
 | 94 | black eris | 2 |
 | 95 | dragonforce | 1 |
@@ -124,19 +124,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2721 |
+| claimed | 2731 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2721 |
+| Unknown | 2731 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2721 |
+| Unknown | 2731 |
 
 ---
 

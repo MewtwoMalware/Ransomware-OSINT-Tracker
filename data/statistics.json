@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T14:38:43.396251+00:00",
-  "total_unique_victims": 2721,
-  "total_recorded_claims": 2721,
+  "last_updated": "2026-12-17T19:22:12.478098+00:00",
+  "total_unique_victims": 2731,
+  "total_recorded_claims": 2731,
   "total_groups": 107,
   "victims_by_group": {
-    "n0n": 554,
+    "n0n": 555,
     "the gentlemen": 210,
-    "qilin": 158,
-    "bavacai": 128,
+    "qilin": 159,
+    "bavacai": 129,
     "2027 dataleaks": 113,
     "inc ransom": 101,
     "vortex": 66,
@@ -16,7 +16,7 @@
     "leakeddata": 53,
     "pixelleaks": 52,
     "akira": 50,
-    "booba team": 43,
+    "booba team": 44,
     "play": 36,
     "soul": 36,
     "m3rx": 35,
@@ -24,11 +24,11 @@
     "aurora": 32,
     "pear": 30,
     "safepay": 30,
+    "lockbit5": 28,
+    "aoqin leaks": 28,
     "inception": 28,
     "metaencryptor": 27,
-    "aoqin leaks": 27,
     "orova": 26,
-    "lockbit5": 25,
     "everest": 25,
     "interlock": 23,
     "genesis": 23,
@@ -86,16 +86,16 @@
     "doommageddon": 4,
     "cloak": 4,
     "spirals": 4,
+    "syntax": 4,
     "leaknet": 3,
     "chaos": 3,
+    "morpheus": 3,
     "insomnia": 3,
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
-    "syntax": 3,
     "redact": 2,
     "beast": 2,
-    "morpheus": 2,
     "blackout": 2,
     "black eris": 2,
     "dragonforce": 1,
@@ -113,12 +113,12 @@
     "run some wares": 1
   },
   "victims_by_status": {
-    "claimed": 2721
+    "claimed": 2731
   },
   "victims_by_country": {
-    "Unknown": 2721
+    "Unknown": 2731
   },
   "victims_by_sector": {
-    "Unknown": 2721
+    "Unknown": 2731
   }
 }
