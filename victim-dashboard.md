@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-18T19:49:29.197352+00:00
+**Last updated:** 2026-12-18T23:24:16.856203+00:00
 
 ## Overview
 
-- **Total unique victims:** 2843
-- **Total recorded claims:** 2843
+- **Total unique victims:** 2898
+- **Total recorded claims:** 2898
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -13,14 +13,14 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
-| 2 | the gentlemen | 210 |
-| 3 | bavacai | 207 |
+| 2 | bavacai | 258 |
+| 3 | the gentlemen | 210 |
 | 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 103 |
 | 7 | vortex | 68 |
 | 8 | brain cipher | 62 |
-| 9 | rhysida | 57 |
+| 9 | rhysida | 59 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
@@ -28,7 +28,7 @@
 | 14 | play | 40 |
 | 15 | soul | 37 |
 | 16 | m3rx | 35 |
-| 17 | alduin | 34 |
+| 17 | alduin | 35 |
 | 18 | aurora | 32 |
 | 19 | pear | 30 |
 | 20 | safepay | 30 |
@@ -62,14 +62,14 @@
 | 48 | netrunner | 12 |
 | 49 | ven0m | 12 |
 | 50 | sanguis | 12 |
-| 51 | payoutsking | 11 |
-| 52 | wallstreet | 11 |
-| 53 | everstake | 11 |
-| 54 | krybit | 11 |
-| 55 | obsoft | 11 |
-| 56 | lamashtu | 11 |
-| 57 | redwire | 11 |
-| 58 | tempest | 11 |
+| 51 | tempest | 12 |
+| 52 | payoutsking | 11 |
+| 53 | wallstreet | 11 |
+| 54 | everstake | 11 |
+| 55 | krybit | 11 |
+| 56 | obsoft | 11 |
+| 57 | lamashtu | 11 |
+| 58 | redwire | 11 |
 | 59 | audit team | 10 |
 | 60 | endzone | 10 |
 | 61 | gargona | 10 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2843 |
+| claimed | 2898 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2843 |
+| Unknown | 2898 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2843 |
+| Unknown | 2898 |
 
 ---
 
