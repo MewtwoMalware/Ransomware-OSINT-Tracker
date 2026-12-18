@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T22:57:43.827730+00:00",
+  "last_updated": "2026-12-18T02:03:26.502516+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -58307,6 +58307,240 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-17T22:57:43.827546+00:00"
+    },
+    {
+      "id": "d30e4d3ff323386a",
+      "group": "emperador",
+      "victim": "Blackstone",
+      "normalized_name": "blackstone",
+      "date": "2026-12-17T21:12:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.501978+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.501978+00:00"
+    },
+    {
+      "id": "736e8e6352d62636",
+      "group": "emperador",
+      "victim": "Bain Capital",
+      "normalized_name": "bain capital",
+      "date": "2026-12-17T21:13:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502000+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502000+00:00"
+    },
+    {
+      "id": "e453cb12cc7ea22f",
+      "group": "emperador",
+      "victim": "Chainstack",
+      "normalized_name": "chainstack",
+      "date": "2026-12-17T21:13:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502023+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502023+00:00"
+    },
+    {
+      "id": "ae54e80ac1d832a6",
+      "group": "emperador",
+      "victim": "eToro",
+      "normalized_name": "etoro",
+      "date": "2026-12-17T21:13:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502044+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502044+00:00"
+    },
+    {
+      "id": "da1b0150b535b931",
+      "group": "bavacai",
+      "victim": "bacamak",
+      "normalized_name": "bacamak",
+      "date": "2026-12-18T00:13:15.923234Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502220+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502220+00:00"
+    },
+    {
+      "id": "234dd2930eec777e",
+      "group": "bavacai",
+      "victim": "Brasbol Alto Da Gloria",
+      "normalized_name": "brasbol alto da gloria",
+      "date": "2026-12-18T00:13:17.046039Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502243+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502243+00:00"
+    },
+    {
+      "id": "db310dbf120a52cb",
+      "group": "bavacai",
+      "victim": "bakazac",
+      "normalized_name": "bakazac",
+      "date": "2026-12-18T00:13:18.100183Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502267+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502267+00:00"
+    },
+    {
+      "id": "6d97168dcdfa7690",
+      "group": "takeover",
+      "victim": "Americana (KFC)",
+      "normalized_name": "americana kfc",
+      "date": "2026-12-18T00:17:16.806978Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502290+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502290+00:00"
+    },
+    {
+      "id": "a14580de05a95f8b",
+      "group": "nightspire",
+      "victim": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
+      "normalized_name": "tectone global ithalat ihracat ve pazarlama aş",
+      "date": "2026-12-18T01:07:08.852117Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T02:03:26.502324+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T02:03:26.502324+00:00"
     }
   ]
 }

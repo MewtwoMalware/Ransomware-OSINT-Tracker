@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-17T22:57:43.838080+00:00
+**Last updated:** 2026-12-18T02:03:26.513192+00:00
 
 ## Overview
 
-- **Total unique victims:** 2739
-- **Total recorded claims:** 2739
-- **Groups represented:** 107
+- **Total unique victims:** 2748
+- **Total recorded claims:** 2748
+- **Groups represented:** 108
 
 ## Victims by Ransomware Group
 
@@ -15,7 +15,7 @@
 | 1 | n0n | 555 |
 | 2 | the gentlemen | 210 |
 | 3 | qilin | 161 |
-| 4 | bavacai | 130 |
+| 4 | bavacai | 133 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 101 |
 | 7 | vortex | 66 |
@@ -38,12 +38,12 @@
 | 24 | metaencryptor | 27 |
 | 25 | orova | 26 |
 | 26 | everest | 25 |
-| 27 | interlock | 23 |
-| 28 | genesis | 23 |
-| 29 | hyflock | 23 |
-| 30 | whitearmor | 22 |
-| 31 | climax | 21 |
-| 32 | emperador | 20 |
+| 27 | emperador | 24 |
+| 28 | interlock | 23 |
+| 29 | genesis | 23 |
+| 30 | hyflock | 23 |
+| 31 | whitearmor | 22 |
+| 32 | climax | 21 |
 | 33 | memory hole | 20 |
 | 34 | vexy | 18 |
 | 35 | scarlettgroup | 18 |
@@ -62,15 +62,15 @@
 | 48 | ven0m | 12 |
 | 49 | sanguis | 12 |
 | 50 | everstake | 11 |
-| 51 | krybit | 11 |
-| 52 | obsoft | 11 |
-| 53 | lamashtu | 11 |
-| 54 | redwire | 11 |
-| 55 | tempest | 11 |
-| 56 | payoutsking | 10 |
-| 57 | wallstreet | 10 |
-| 58 | audit team | 10 |
-| 59 | nightspire | 10 |
+| 51 | nightspire | 11 |
+| 52 | krybit | 11 |
+| 53 | obsoft | 11 |
+| 54 | lamashtu | 11 |
+| 55 | redwire | 11 |
+| 56 | tempest | 11 |
+| 57 | payoutsking | 10 |
+| 58 | wallstreet | 10 |
+| 59 | audit team | 10 |
 | 60 | endzone | 10 |
 | 61 | gargona | 10 |
 | 62 | deadlock | 9 |
@@ -119,24 +119,25 @@
 | 105 | onslaught | 1 |
 | 106 | sub-rosa | 1 |
 | 107 | run some wares | 1 |
+| 108 | takeover | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2739 |
+| claimed | 2748 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2739 |
+| Unknown | 2748 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2739 |
+| Unknown | 2748 |
 
 ---
 
