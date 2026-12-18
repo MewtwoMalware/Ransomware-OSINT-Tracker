@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-18T02:03:26.513192+00:00
+**Last updated:** 2026-12-18T08:16:54.937566+00:00
 
 ## Overview
 
-- **Total unique victims:** 2748
-- **Total recorded claims:** 2748
+- **Total unique victims:** 2827
+- **Total recorded claims:** 2827
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -14,11 +14,11 @@
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
 | 2 | the gentlemen | 210 |
-| 3 | qilin | 161 |
-| 4 | bavacai | 133 |
+| 3 | bavacai | 203 |
+| 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 101 |
-| 7 | vortex | 66 |
+| 7 | vortex | 68 |
 | 8 | brain cipher | 62 |
 | 9 | rhysida | 55 |
 | 10 | leakeddata | 53 |
@@ -26,7 +26,7 @@
 | 12 | akira | 50 |
 | 13 | booba team | 44 |
 | 14 | play | 40 |
-| 15 | soul | 36 |
+| 15 | soul | 37 |
 | 16 | m3rx | 35 |
 | 17 | alduin | 34 |
 | 18 | aurora | 32 |
@@ -39,30 +39,30 @@
 | 25 | orova | 26 |
 | 26 | everest | 25 |
 | 27 | emperador | 24 |
-| 28 | interlock | 23 |
-| 29 | genesis | 23 |
-| 30 | hyflock | 23 |
+| 28 | hyflock | 24 |
+| 29 | interlock | 23 |
+| 30 | genesis | 23 |
 | 31 | whitearmor | 22 |
 | 32 | climax | 21 |
 | 33 | memory hole | 20 |
 | 34 | vexy | 18 |
 | 35 | scarlettgroup | 18 |
-| 36 | dark project | 16 |
-| 37 | curious worm | 16 |
-| 38 | space bears | 16 |
-| 39 | iah647 | 15 |
-| 40 | payload | 14 |
-| 41 | gorgona | 14 |
-| 42 | ransomhouse | 13 |
-| 43 | byod | 13 |
-| 44 | shard | 13 |
-| 45 | majinahanashi | 12 |
-| 46 | anubis | 12 |
-| 47 | netrunner | 12 |
-| 48 | ven0m | 12 |
-| 49 | sanguis | 12 |
-| 50 | everstake | 11 |
-| 51 | nightspire | 11 |
+| 36 | nightspire | 16 |
+| 37 | dark project | 16 |
+| 38 | curious worm | 16 |
+| 39 | space bears | 16 |
+| 40 | iah647 | 15 |
+| 41 | payload | 14 |
+| 42 | gorgona | 14 |
+| 43 | ransomhouse | 13 |
+| 44 | byod | 13 |
+| 45 | shard | 13 |
+| 46 | majinahanashi | 12 |
+| 47 | anubis | 12 |
+| 48 | netrunner | 12 |
+| 49 | ven0m | 12 |
+| 50 | sanguis | 12 |
+| 51 | everstake | 11 |
 | 52 | krybit | 11 |
 | 53 | obsoft | 11 |
 | 54 | lamashtu | 11 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2748 |
+| claimed | 2827 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2748 |
+| Unknown | 2827 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2748 |
+| Unknown | 2827 |
 
 ---
 
