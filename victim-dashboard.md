@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-18T15:13:42.300475+00:00
+**Last updated:** 2026-12-18T19:49:29.197352+00:00
 
 ## Overview
 
-- **Total unique victims:** 2840
-- **Total recorded claims:** 2840
+- **Total unique victims:** 2843
+- **Total recorded claims:** 2843
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -51,10 +51,10 @@
 | 37 | dark project | 16 |
 | 38 | curious worm | 16 |
 | 39 | space bears | 16 |
-| 40 | iah647 | 15 |
-| 41 | payload | 14 |
-| 42 | gorgona | 14 |
-| 43 | ransomhouse | 13 |
+| 40 | ransomhouse | 15 |
+| 41 | iah647 | 15 |
+| 42 | payload | 14 |
+| 43 | gorgona | 14 |
 | 44 | byod | 13 |
 | 45 | shard | 13 |
 | 46 | majinahanashi | 12 |
@@ -83,11 +83,11 @@
 | 69 | silentvault | 8 |
 | 70 | h4x0r laab | 8 |
 | 71 | direwolf | 6 |
-| 72 | falcon | 6 |
-| 73 | panzer | 6 |
-| 74 | barracuda | 6 |
-| 75 | osiris2026 | 6 |
-| 76 | shiba | 5 |
+| 72 | shiba | 6 |
+| 73 | falcon | 6 |
+| 74 | panzer | 6 |
+| 75 | barracuda | 6 |
+| 76 | osiris2026 | 6 |
 | 77 | handsome boy hacking club | 5 |
 | 78 | the cabal | 5 |
 | 79 | azur group | 5 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2840 |
+| claimed | 2843 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2840 |
+| Unknown | 2843 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2840 |
+| Unknown | 2843 |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T15:13:42.286550+00:00",
+  "last_updated": "2026-12-18T19:49:29.189716+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -60933,6 +60933,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-18T15:13:42.286306+00:00"
+    },
+    {
+      "id": "ab34d63e299488ca",
+      "group": "shiba",
+      "victim": "City And County Of Honolulu",
+      "normalized_name": "city and county of honolulu",
+      "date": "2026-12-18T18:19:26.137605Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T19:49:29.189526+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T19:49:29.189526+00:00"
+    },
+    {
+      "id": "f8f2eb28cfa9bef2",
+      "group": "ransomhouse",
+      "victim": "[DISCLOSED]OSWALD Elektromotoren GmbH",
+      "normalized_name": "disclosedoswald elektromotoren gmbh",
+      "date": "2026-12-18T19:18:49.243044Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T19:49:29.189548+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T19:49:29.189548+00:00"
+    },
+    {
+      "id": "aa28b2345b3d7d67",
+      "group": "ransomhouse",
+      "victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
+      "normalized_name": "disclosedshanghai pharmaceuticals sph",
+      "date": "2026-12-18T19:18:50.389156Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-18T19:49:29.189572+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-18T19:49:29.189572+00:00"
     }
   ]
 }
