@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-18T08:16:54.937566+00:00
+**Last updated:** 2026-12-18T15:13:42.300475+00:00
 
 ## Overview
 
-- **Total unique victims:** 2827
-- **Total recorded claims:** 2827
+- **Total unique victims:** 2840
+- **Total recorded claims:** 2840
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -14,13 +14,13 @@
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
 | 2 | the gentlemen | 210 |
-| 3 | bavacai | 203 |
+| 3 | bavacai | 207 |
 | 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
-| 6 | inc ransom | 101 |
+| 6 | inc ransom | 103 |
 | 7 | vortex | 68 |
 | 8 | brain cipher | 62 |
-| 9 | rhysida | 55 |
+| 9 | rhysida | 57 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
@@ -41,9 +41,9 @@
 | 27 | emperador | 24 |
 | 28 | hyflock | 24 |
 | 29 | interlock | 23 |
-| 30 | genesis | 23 |
-| 31 | whitearmor | 22 |
-| 32 | climax | 21 |
+| 30 | whitearmor | 23 |
+| 31 | genesis | 23 |
+| 32 | climax | 23 |
 | 33 | memory hole | 20 |
 | 34 | vexy | 18 |
 | 35 | scarlettgroup | 18 |
@@ -62,14 +62,14 @@
 | 48 | netrunner | 12 |
 | 49 | ven0m | 12 |
 | 50 | sanguis | 12 |
-| 51 | everstake | 11 |
-| 52 | krybit | 11 |
-| 53 | obsoft | 11 |
-| 54 | lamashtu | 11 |
-| 55 | redwire | 11 |
-| 56 | tempest | 11 |
-| 57 | payoutsking | 10 |
-| 58 | wallstreet | 10 |
+| 51 | payoutsking | 11 |
+| 52 | wallstreet | 11 |
+| 53 | everstake | 11 |
+| 54 | krybit | 11 |
+| 55 | obsoft | 11 |
+| 56 | lamashtu | 11 |
+| 57 | redwire | 11 |
+| 58 | tempest | 11 |
 | 59 | audit team | 10 |
 | 60 | endzone | 10 |
 | 61 | gargona | 10 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2827 |
+| claimed | 2840 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2827 |
+| Unknown | 2840 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2827 |
+| Unknown | 2840 |
 
 ---
 
