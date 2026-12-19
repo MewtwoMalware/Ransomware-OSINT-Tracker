@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T23:24:16.842211+00:00",
+  "last_updated": "2026-12-19T02:28:53.659172+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -62441,6 +62441,32 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-18T23:24:16.842010+00:00"
+    },
+    {
+      "id": "9fa3e52469eea5d2",
+      "group": "redwire",
+      "victim": "Stanley Black & Decker",
+      "normalized_name": "stanley black decker",
+      "date": "2026-12-19T00:18:53.027484Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T02:28:53.658923+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T02:28:53.658923+00:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18T23:24:16.856203+00:00",
-  "total_unique_victims": 2898,
-  "total_recorded_claims": 2898,
+  "last_updated": "2026-12-19T02:28:53.692458+00:00",
+  "total_unique_victims": 2899,
+  "total_recorded_claims": 2899,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
@@ -52,6 +52,7 @@
     "majinahanashi": 12,
     "anubis": 12,
     "netrunner": 12,
+    "redwire": 12,
     "ven0m": 12,
     "sanguis": 12,
     "tempest": 12,
@@ -61,7 +62,6 @@
     "krybit": 11,
     "obsoft": 11,
     "lamashtu": 11,
-    "redwire": 11,
     "audit team": 10,
     "endzone": 10,
     "gargona": 10,
@@ -114,12 +114,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2898
+    "claimed": 2899
   },
   "victims_by_country": {
-    "Unknown": 2898
+    "Unknown": 2899
   },
   "victims_by_sector": {
-    "Unknown": 2898
+    "Unknown": 2899
   }
 }

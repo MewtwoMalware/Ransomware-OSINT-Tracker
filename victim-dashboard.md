@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-18T23:24:16.856203+00:00
+**Last updated:** 2026-12-19T02:28:53.692458+00:00
 
 ## Overview
 
-- **Total unique victims:** 2898
-- **Total recorded claims:** 2898
+- **Total unique victims:** 2899
+- **Total recorded claims:** 2899
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -60,16 +60,16 @@
 | 46 | majinahanashi | 12 |
 | 47 | anubis | 12 |
 | 48 | netrunner | 12 |
-| 49 | ven0m | 12 |
-| 50 | sanguis | 12 |
-| 51 | tempest | 12 |
-| 52 | payoutsking | 11 |
-| 53 | wallstreet | 11 |
-| 54 | everstake | 11 |
-| 55 | krybit | 11 |
-| 56 | obsoft | 11 |
-| 57 | lamashtu | 11 |
-| 58 | redwire | 11 |
+| 49 | redwire | 12 |
+| 50 | ven0m | 12 |
+| 51 | sanguis | 12 |
+| 52 | tempest | 12 |
+| 53 | payoutsking | 11 |
+| 54 | wallstreet | 11 |
+| 55 | everstake | 11 |
+| 56 | krybit | 11 |
+| 57 | obsoft | 11 |
+| 58 | lamashtu | 11 |
 | 59 | audit team | 10 |
 | 60 | endzone | 10 |
 | 61 | gargona | 10 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2898 |
+| claimed | 2899 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2898 |
+| Unknown | 2899 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2898 |
+| Unknown | 2899 |
 
 ---
 
