@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-19T14:31:02.369933+00:00
+**Last updated:** 2026-12-19T18:51:43.557686+00:00
 
 ## Overview
 
-- **Total unique victims:** 2944
-- **Total recorded claims:** 2944
+- **Total unique victims:** 2947
+- **Total recorded claims:** 2947
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 555 |
 | 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
-| 4 | qilin | 161 |
+| 4 | qilin | 162 |
 | 5 | 2027 dataleaks | 113 |
 | 6 | inc ransom | 103 |
 | 7 | vortex | 68 |
@@ -47,21 +47,21 @@
 | 33 | memory hole | 20 |
 | 34 | vexy | 18 |
 | 35 | scarlettgroup | 18 |
-| 36 | nightspire | 16 |
-| 37 | dark project | 16 |
-| 38 | curious worm | 16 |
-| 39 | space bears | 16 |
-| 40 | ransomhouse | 15 |
+| 36 | ransomhouse | 16 |
+| 37 | nightspire | 16 |
+| 38 | dark project | 16 |
+| 39 | curious worm | 16 |
+| 40 | space bears | 16 |
 | 41 | iah647 | 15 |
 | 42 | payload | 14 |
 | 43 | gorgona | 14 |
 | 44 | byod | 13 |
-| 45 | shard | 13 |
-| 46 | majinahanashi | 12 |
-| 47 | anubis | 12 |
-| 48 | netrunner | 12 |
-| 49 | redwire | 12 |
-| 50 | ven0m | 12 |
+| 45 | ven0m | 13 |
+| 46 | shard | 13 |
+| 47 | majinahanashi | 12 |
+| 48 | anubis | 12 |
+| 49 | netrunner | 12 |
+| 50 | redwire | 12 |
 | 51 | sanguis | 12 |
 | 52 | tempest | 12 |
 | 53 | payoutsking | 11 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2944 |
+| claimed | 2947 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2944 |
+| Unknown | 2947 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2944 |
+| Unknown | 2947 |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:31:02.358283+00:00",
+  "last_updated": "2026-12-19T18:51:43.543417+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -63647,6 +63647,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-19T14:31:02.358072+00:00"
+    },
+    {
+      "id": "8ac4966b0c961fd9",
+      "group": "qilin",
+      "victim": "ExteNet Systems",
+      "normalized_name": "extenet systems",
+      "date": "2026-12-19T16:20:28.214101Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T18:51:43.543107+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T18:51:43.543107+00:00"
+    },
+    {
+      "id": "1d2a6cd0d76da242",
+      "group": "ransomhouse",
+      "victim": "[DISCLOSED]Southwest Recovery Services",
+      "normalized_name": "disclosedsouthwest recovery services",
+      "date": "2026-12-19T16:20:29.745754Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T18:51:43.543149+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T18:51:43.543149+00:00"
+    },
+    {
+      "id": "1fc62959ed56f47a",
+      "group": "ven0m",
+      "victim": "Cens",
+      "normalized_name": "cens",
+      "date": "2026-12-19T16:20:33.499870Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T18:51:43.543192+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T18:51:43.543192+00:00"
     }
   ]
 }
