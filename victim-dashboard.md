@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-19T02:28:53.692458+00:00
+**Last updated:** 2026-12-19T08:27:50.142107+00:00
 
 ## Overview
 
-- **Total unique victims:** 2899
-- **Total recorded claims:** 2899
+- **Total unique victims:** 2902
+- **Total recorded claims:** 2902
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -13,7 +13,7 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
-| 2 | bavacai | 258 |
+| 2 | bavacai | 259 |
 | 3 | the gentlemen | 210 |
 | 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
@@ -69,9 +69,9 @@
 | 55 | everstake | 11 |
 | 56 | krybit | 11 |
 | 57 | obsoft | 11 |
-| 58 | lamashtu | 11 |
-| 59 | audit team | 10 |
-| 60 | endzone | 10 |
+| 58 | endzone | 11 |
+| 59 | lamashtu | 11 |
+| 60 | audit team | 10 |
 | 61 | gargona | 10 |
 | 62 | deadlock | 9 |
 | 63 | eclipse | 9 |
@@ -88,8 +88,8 @@
 | 74 | panzer | 6 |
 | 75 | barracuda | 6 |
 | 76 | osiris2026 | 6 |
-| 77 | handsome boy hacking club | 5 |
-| 78 | the cabal | 5 |
+| 77 | the cabal | 6 |
+| 78 | handsome boy hacking club | 5 |
 | 79 | azur group | 5 |
 | 80 | doommageddon | 4 |
 | 81 | cloak | 4 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2899 |
+| claimed | 2902 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2899 |
+| Unknown | 2902 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2899 |
+| Unknown | 2902 |
 
 ---
 

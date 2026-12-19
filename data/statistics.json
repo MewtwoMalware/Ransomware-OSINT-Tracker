@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-19T02:28:53.692458+00:00",
-  "total_unique_victims": 2899,
-  "total_recorded_claims": 2899,
+  "last_updated": "2026-12-19T08:27:50.142107+00:00",
+  "total_unique_victims": 2902,
+  "total_recorded_claims": 2902,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
-    "bavacai": 258,
+    "bavacai": 259,
     "the gentlemen": 210,
     "qilin": 161,
     "2027 dataleaks": 113,
@@ -61,9 +61,9 @@
     "everstake": 11,
     "krybit": 11,
     "obsoft": 11,
+    "endzone": 11,
     "lamashtu": 11,
     "audit team": 10,
-    "endzone": 10,
     "gargona": 10,
     "deadlock": 9,
     "eclipse": 9,
@@ -80,8 +80,8 @@
     "panzer": 6,
     "barracuda": 6,
     "osiris2026": 6,
+    "the cabal": 6,
     "handsome boy hacking club": 5,
-    "the cabal": 5,
     "azur group": 5,
     "doommageddon": 4,
     "cloak": 4,
@@ -114,12 +114,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2899
+    "claimed": 2902
   },
   "victims_by_country": {
-    "Unknown": 2899
+    "Unknown": 2902
   },
   "victims_by_sector": {
-    "Unknown": 2899
+    "Unknown": 2902
   }
 }

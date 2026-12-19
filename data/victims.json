@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:28:53.659172+00:00",
+  "last_updated": "2026-12-19T08:27:50.128863+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -16174,7 +16174,17 @@
       "source_url": "",
       "source_title": "",
       "notes": "",
-      "added_at": "2026-11-22T15:06:00.127682+00:00"
+      "added_at": "2026-11-22T15:06:00.127682+00:00",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-11-22T15:06:00.127682+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "a5009c4d039dfc9e",
@@ -62467,6 +62477,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-19T02:28:53.658923+00:00"
+    },
+    {
+      "id": "a666337b01e6e70f",
+      "group": "endzone",
+      "victim": "Banlaw.com",
+      "normalized_name": "banlawcom",
+      "date": "2026-12-19T03:17:44.931884Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T08:27:50.128550+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T08:27:50.128550+00:00"
+    },
+    {
+      "id": "b329102b754f5bba",
+      "group": "the cabal",
+      "victim": "USPS — Sample Pack (10 datasets)",
+      "normalized_name": "usps sample pack 10 datasets",
+      "date": "2026-12-19T04:18:52.601328Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T08:27:50.128588+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T08:27:50.128588+00:00"
+    },
+    {
+      "id": "1c1963162b1e358f",
+      "group": "bavacai",
+      "victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
+      "normalized_name": "ottetürk gıda sanayi ve ticaret limited şirketi",
+      "date": "2026-12-19T08:18:39.849253Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-19T08:27:50.128631+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-19T08:27:50.128631+00:00"
     }
   ]
 }
