@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-19T08:27:50.142107+00:00
+**Last updated:** 2026-12-19T14:31:02.369933+00:00
 
 ## Overview
 
-- **Total unique victims:** 2902
-- **Total recorded claims:** 2902
+- **Total unique victims:** 2944
+- **Total recorded claims:** 2944
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -13,7 +13,7 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 555 |
-| 2 | bavacai | 259 |
+| 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
 | 4 | qilin | 161 |
 | 5 | 2027 dataleaks | 113 |
@@ -30,12 +30,12 @@
 | 16 | m3rx | 35 |
 | 17 | alduin | 35 |
 | 18 | aurora | 32 |
-| 19 | pear | 30 |
-| 20 | safepay | 30 |
-| 21 | lockbit5 | 28 |
-| 22 | aoqin leaks | 28 |
-| 23 | inception | 28 |
-| 24 | metaencryptor | 27 |
+| 19 | metaencryptor | 32 |
+| 20 | pear | 30 |
+| 21 | safepay | 30 |
+| 22 | lockbit5 | 28 |
+| 23 | aoqin leaks | 28 |
+| 24 | inception | 28 |
 | 25 | orova | 26 |
 | 26 | everest | 25 |
 | 27 | emperador | 24 |
@@ -78,15 +78,15 @@
 | 64 | takahashi | 9 |
 | 65 | kotik | 9 |
 | 66 | global secret group | 8 |
-| 67 | black x | 8 |
-| 68 | bravox | 8 |
-| 69 | silentvault | 8 |
-| 70 | h4x0r laab | 8 |
-| 71 | direwolf | 6 |
-| 72 | shiba | 6 |
-| 73 | falcon | 6 |
-| 74 | panzer | 6 |
-| 75 | barracuda | 6 |
+| 67 | falcon | 8 |
+| 68 | black x | 8 |
+| 69 | bravox | 8 |
+| 70 | silentvault | 8 |
+| 71 | h4x0r laab | 8 |
+| 72 | barracuda | 7 |
+| 73 | direwolf | 6 |
+| 74 | shiba | 6 |
+| 75 | panzer | 6 |
 | 76 | osiris2026 | 6 |
 | 77 | the cabal | 6 |
 | 78 | handsome boy hacking club | 5 |
@@ -106,16 +106,16 @@
 | 92 | beast | 2 |
 | 93 | blackout | 2 |
 | 94 | black eris | 2 |
-| 95 | dragonforce | 1 |
-| 96 | destello | 1 |
-| 97 | daixin | 1 |
-| 98 | crypto24 | 1 |
-| 99 | fulcrumsec | 1 |
-| 100 | secp0 | 1 |
-| 101 | eraleign (apt73) | 1 |
-| 102 | clop | 1 |
-| 103 | securotrop | 1 |
-| 104 | black nevas | 1 |
+| 95 | black nevas | 2 |
+| 96 | dragonforce | 1 |
+| 97 | destello | 1 |
+| 98 | daixin | 1 |
+| 99 | crypto24 | 1 |
+| 100 | fulcrumsec | 1 |
+| 101 | secp0 | 1 |
+| 102 | eraleign (apt73) | 1 |
+| 103 | clop | 1 |
+| 104 | securotrop | 1 |
 | 105 | onslaught | 1 |
 | 106 | sub-rosa | 1 |
 | 107 | run some wares | 1 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2902 |
+| claimed | 2944 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2902 |
+| Unknown | 2944 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2902 |
+| Unknown | 2944 |
 
 ---
 

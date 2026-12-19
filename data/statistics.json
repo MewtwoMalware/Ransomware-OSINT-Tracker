@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-19T08:27:50.142107+00:00",
-  "total_unique_victims": 2902,
-  "total_recorded_claims": 2902,
+  "last_updated": "2026-12-19T14:31:02.369933+00:00",
+  "total_unique_victims": 2944,
+  "total_recorded_claims": 2944,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
-    "bavacai": 259,
+    "bavacai": 292,
     "the gentlemen": 210,
     "qilin": 161,
     "2027 dataleaks": 113,
@@ -22,12 +22,12 @@
     "m3rx": 35,
     "alduin": 35,
     "aurora": 32,
+    "metaencryptor": 32,
     "pear": 30,
     "safepay": 30,
     "lockbit5": 28,
     "aoqin leaks": 28,
     "inception": 28,
-    "metaencryptor": 27,
     "orova": 26,
     "everest": 25,
     "emperador": 24,
@@ -70,15 +70,15 @@
     "takahashi": 9,
     "kotik": 9,
     "global secret group": 8,
+    "falcon": 8,
     "black x": 8,
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
+    "barracuda": 7,
     "direwolf": 6,
     "shiba": 6,
-    "falcon": 6,
     "panzer": 6,
-    "barracuda": 6,
     "osiris2026": 6,
     "the cabal": 6,
     "handsome boy hacking club": 5,
@@ -98,6 +98,7 @@
     "beast": 2,
     "blackout": 2,
     "black eris": 2,
+    "black nevas": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -107,19 +108,18 @@
     "eraleign (apt73)": 1,
     "clop": 1,
     "securotrop": 1,
-    "black nevas": 1,
     "onslaught": 1,
     "sub-rosa": 1,
     "run some wares": 1,
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2902
+    "claimed": 2944
   },
   "victims_by_country": {
-    "Unknown": 2902
+    "Unknown": 2944
   },
   "victims_by_sector": {
-    "Unknown": 2902
+    "Unknown": 2944
   }
 }
