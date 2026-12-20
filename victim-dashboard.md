@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-20T00:32:41.752543+00:00
+**Last updated:** 2026-12-20T05:41:01.038107+00:00
 
 ## Overview
 
-- **Total unique victims:** 2960
-- **Total recorded claims:** 2960
+- **Total unique victims:** 2962
+- **Total recorded claims:** 2962
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -37,8 +37,8 @@
 | 23 | aoqin leaks | 28 |
 | 24 | inception | 28 |
 | 25 | orova | 26 |
-| 26 | everest | 25 |
-| 27 | emperador | 24 |
+| 26 | emperador | 25 |
+| 27 | everest | 25 |
 | 28 | hyflock | 24 |
 | 29 | interlock | 23 |
 | 30 | whitearmor | 23 |
@@ -83,9 +83,9 @@
 | 69 | bravox | 8 |
 | 70 | silentvault | 8 |
 | 71 | h4x0r laab | 8 |
-| 72 | barracuda | 7 |
-| 73 | direwolf | 6 |
-| 74 | shiba | 6 |
+| 72 | shiba | 7 |
+| 73 | barracuda | 7 |
+| 74 | direwolf | 6 |
 | 75 | panzer | 6 |
 | 76 | osiris2026 | 6 |
 | 77 | the cabal | 6 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2960 |
+| claimed | 2962 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2960 |
+| Unknown | 2962 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2960 |
+| Unknown | 2962 |
 
 ---
 

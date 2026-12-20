@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T00:32:41.743951+00:00",
+  "last_updated": "2026-12-20T05:41:01.024807+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -64063,6 +64063,58 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-20T00:32:41.743712+00:00"
+    },
+    {
+      "id": "cd43a18796721fc8",
+      "group": "emperador",
+      "victim": "GoJitsu",
+      "normalized_name": "gojitsu",
+      "date": "2026-12-19T16:10:00Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T05:41:01.023986+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T05:41:01.023986+00:00"
+    },
+    {
+      "id": "373059a84cde4894",
+      "group": "shiba",
+      "victim": "Brady",
+      "normalized_name": "brady",
+      "date": "2026-12-20T03:08:12.533598Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T05:41:01.024532+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T05:41:01.024532+00:00"
     }
   ]
 }

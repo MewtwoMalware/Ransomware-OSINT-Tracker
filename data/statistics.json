@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T00:32:41.752543+00:00",
-  "total_unique_victims": 2960,
-  "total_recorded_claims": 2960,
+  "last_updated": "2026-12-20T05:41:01.038107+00:00",
+  "total_unique_victims": 2962,
+  "total_recorded_claims": 2962,
   "total_groups": 108,
   "victims_by_group": {
     "n0n": 555,
@@ -29,8 +29,8 @@
     "aoqin leaks": 28,
     "inception": 28,
     "orova": 26,
+    "emperador": 25,
     "everest": 25,
-    "emperador": 24,
     "hyflock": 24,
     "interlock": 23,
     "whitearmor": 23,
@@ -75,9 +75,9 @@
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
+    "shiba": 7,
     "barracuda": 7,
     "direwolf": 6,
-    "shiba": 6,
     "panzer": 6,
     "osiris2026": 6,
     "the cabal": 6,
@@ -114,12 +114,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 2960
+    "claimed": 2962
   },
   "victims_by_country": {
-    "Unknown": 2960
+    "Unknown": 2962
   },
   "victims_by_sector": {
-    "Unknown": 2960
+    "Unknown": 2962
   }
 }
