@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-19T21:55:00.638647+00:00
+**Last updated:** 2026-12-20T00:32:41.752543+00:00
 
 ## Overview
 
-- **Total unique victims:** 2947
-- **Total recorded claims:** 2947
+- **Total unique victims:** 2960
+- **Total recorded claims:** 2960
 - **Groups represented:** 108
 
 ## Victims by Ransomware Group
@@ -15,8 +15,8 @@
 | 1 | n0n | 555 |
 | 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
-| 4 | qilin | 162 |
-| 5 | 2027 dataleaks | 113 |
+| 4 | qilin | 163 |
+| 5 | 2027 dataleaks | 116 |
 | 6 | inc ransom | 103 |
 | 7 | vortex | 68 |
 | 8 | brain cipher | 62 |
@@ -45,24 +45,24 @@
 | 31 | genesis | 23 |
 | 32 | climax | 23 |
 | 33 | memory hole | 20 |
-| 34 | vexy | 18 |
-| 35 | scarlettgroup | 18 |
-| 36 | ransomhouse | 16 |
-| 37 | nightspire | 16 |
-| 38 | dark project | 16 |
-| 39 | curious worm | 16 |
-| 40 | space bears | 16 |
-| 41 | iah647 | 15 |
-| 42 | payload | 14 |
-| 43 | gorgona | 14 |
-| 44 | byod | 13 |
-| 45 | ven0m | 13 |
-| 46 | shard | 13 |
-| 47 | majinahanashi | 12 |
-| 48 | anubis | 12 |
-| 49 | netrunner | 12 |
-| 50 | redwire | 12 |
-| 51 | sanguis | 12 |
+| 34 | ven0m | 19 |
+| 35 | vexy | 18 |
+| 36 | scarlettgroup | 18 |
+| 37 | ransomhouse | 16 |
+| 38 | nightspire | 16 |
+| 39 | dark project | 16 |
+| 40 | curious worm | 16 |
+| 41 | space bears | 16 |
+| 42 | iah647 | 15 |
+| 43 | sanguis | 15 |
+| 44 | payload | 14 |
+| 45 | gorgona | 14 |
+| 46 | byod | 13 |
+| 47 | shard | 13 |
+| 48 | majinahanashi | 12 |
+| 49 | anubis | 12 |
+| 50 | netrunner | 12 |
+| 51 | redwire | 12 |
 | 52 | tempest | 12 |
 | 53 | payoutsking | 11 |
 | 54 | wallstreet | 11 |
@@ -125,19 +125,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 2947 |
+| claimed | 2960 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 2947 |
+| Unknown | 2960 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 2947 |
+| Unknown | 2960 |
 
 ---
 

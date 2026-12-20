@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T21:55:00.623746+00:00",
+  "last_updated": "2026-12-20T00:32:41.743951+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -63725,6 +63725,344 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-19T18:51:43.543192+00:00"
+    },
+    {
+      "id": "47296ad52d5c7aa4",
+      "group": "2027 dataleaks",
+      "victim": "Chiomenti",
+      "normalized_name": "chiomenti",
+      "date": "2026-12-20T00:10:46.218876Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743444+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743444+00:00"
+    },
+    {
+      "id": "a18763c14a0ae4fb",
+      "group": "2027 dataleaks",
+      "victim": "iqvia.com",
+      "normalized_name": "iqviacom",
+      "date": "2026-12-20T00:10:47.299898Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743471+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743471+00:00"
+    },
+    {
+      "id": "3636b324dbe1edcf",
+      "group": "2027 dataleaks",
+      "victim": "knightsplc.com",
+      "normalized_name": "knightsplccom",
+      "date": "2026-12-20T00:10:49.053566Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743493+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743493+00:00"
+    },
+    {
+      "id": "081ae545a146344e",
+      "group": "qilin",
+      "victim": "Office Public de l'Habitat d'Aubervilliers",
+      "normalized_name": "office public de lhabitat daubervilliers",
+      "date": "2026-12-20T00:11:17.277941Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743516+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743516+00:00"
+    },
+    {
+      "id": "6d579e796020e8df",
+      "group": "sanguis",
+      "victim": "CIRSA",
+      "normalized_name": "cirsa",
+      "date": "2026-12-20T00:11:20.348126Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743539+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743539+00:00"
+    },
+    {
+      "id": "4fc5af63367fec02",
+      "group": "sanguis",
+      "victim": "NAZIH GROUP",
+      "normalized_name": "nazih group",
+      "date": "2026-12-20T00:11:21.447555Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743565+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743565+00:00"
+    },
+    {
+      "id": "f220f23dec336592",
+      "group": "sanguis",
+      "victim": "ISCKSA",
+      "normalized_name": "iscksa",
+      "date": "2026-12-20T00:11:22.555751Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743585+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743585+00:00"
+    },
+    {
+      "id": "fb49341988fd21a2",
+      "group": "ven0m",
+      "victim": "Kimai Valais",
+      "normalized_name": "kimai valais",
+      "date": "2026-12-20T00:11:24.680038Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743605+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743605+00:00"
+    },
+    {
+      "id": "8f654288c73c4c34",
+      "group": "ven0m",
+      "victim": "Valais State Employee Union",
+      "normalized_name": "valais state employee union",
+      "date": "2026-12-20T00:11:25.733886Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743626+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743626+00:00"
+    },
+    {
+      "id": "e6c18939b53cfc5a",
+      "group": "ven0m",
+      "victim": "City of Liddes",
+      "normalized_name": "city of liddes",
+      "date": "2026-12-20T00:11:26.738608Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743648+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743648+00:00"
+    },
+    {
+      "id": "9e7cb9b5cd0a2372",
+      "group": "ven0m",
+      "victim": "Letunnel.com",
+      "normalized_name": "letunnelcom",
+      "date": "2026-12-20T00:11:27.870263Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743668+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743668+00:00"
+    },
+    {
+      "id": "3f29d4db9e12d05f",
+      "group": "ven0m",
+      "victim": "BTEE Airport Leak",
+      "normalized_name": "btee airport leak",
+      "date": "2026-12-20T00:11:28.921133Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743691+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743691+00:00"
+    },
+    {
+      "id": "e00e51d8298ada20",
+      "group": "ven0m",
+      "victim": "JMCO Full Festivals",
+      "normalized_name": "jmco full festivals",
+      "date": "2026-12-20T00:11:30.069872Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-20T00:32:41.743712+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-20T00:32:41.743712+00:00"
     }
   ]
 }
