@@ -1,6 +1,6 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-20T05:41:01.038107+00:00
+**Last updated:** 2026-12-20T11:12:19.934982+00:00
 
 ## Overview
 
