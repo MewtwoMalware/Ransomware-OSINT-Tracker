@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T01:53:19.113531+00:00",
+  "last_updated": "2026-12-22T08:33:31.933746+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -66637,6 +66637,188 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-22T01:53:19.113304+00:00"
+    },
+    {
+      "id": "f1b1fb5f7e436e71",
+      "group": "inc ransom",
+      "victim": "Seneca Insurance",
+      "normalized_name": "seneca insurance",
+      "date": "2026-12-22T02:19:34.442621Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933263+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933263+00:00"
+    },
+    {
+      "id": "7a6c7cba6d673813",
+      "group": "black x",
+      "victim": "Bayawan City",
+      "normalized_name": "bayawan city",
+      "date": "2026-12-22T03:20:01.479461Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933301+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933301+00:00"
+    },
+    {
+      "id": "4d51ee83a29bed6f",
+      "group": "inc ransom",
+      "victim": "L & Co PLT",
+      "normalized_name": "l co plt",
+      "date": "2026-12-22T03:20:08.620839Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933341+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933341+00:00"
+    },
+    {
+      "id": "6dca96a10bb007ad",
+      "group": "obsoft",
+      "victim": "Company #9www.co********it.org",
+      "normalized_name": "company 9wwwcoitorg",
+      "date": "2026-12-22T04:19:36.990243Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933384+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933384+00:00"
+    },
+    {
+      "id": "a95127a4b8062450",
+      "group": "space bears",
+      "victim": "Athena Care Homes (UK) Limited",
+      "normalized_name": "athena care homes uk",
+      "date": "2026-12-22T04:19:41.702546Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933431+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933431+00:00"
+    },
+    {
+      "id": "cfe1fbe6dd3d2316",
+      "group": "space bears",
+      "victim": "Hallmark Luxury Care Homes",
+      "normalized_name": "hallmark luxury care homes",
+      "date": "2026-12-22T04:19:42.781286Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933480+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933480+00:00"
+    },
+    {
+      "id": "6971ea1f2d1c0ec1",
+      "group": "spirals",
+      "victim": "MediCard | AIA",
+      "normalized_name": "medicard aia",
+      "date": "2026-12-22T04:19:43.968467Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T08:33:31.933521+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T08:33:31.933521+00:00"
     }
   ]
 }

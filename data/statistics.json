@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T01:53:19.125543+00:00",
-  "total_unique_victims": 3059,
-  "total_recorded_claims": 3059,
+  "last_updated": "2026-12-22T08:33:31.950138+00:00",
+  "total_unique_victims": 3066,
+  "total_recorded_claims": 3066,
   "total_groups": 109,
   "victims_by_group": {
     "n0n": 575,
@@ -9,7 +9,7 @@
     "the gentlemen": 210,
     "qilin": 166,
     "2027 dataleaks": 146,
-    "inc ransom": 104,
+    "inc ransom": 106,
     "vortex": 68,
     "rhysida": 65,
     "brain cipher": 62,
@@ -36,8 +36,8 @@
     "hyflock": 24,
     "genesis": 23,
     "climax": 23,
+    "space bears": 22,
     "dark project": 21,
-    "space bears": 20,
     "memory hole": 20,
     "ven0m": 19,
     "vexy": 18,
@@ -56,19 +56,19 @@
     "majinahanashi": 12,
     "eclipse": 12,
     "anubis": 12,
+    "obsoft": 12,
     "netrunner": 12,
     "redwire": 12,
     "tempest": 12,
     "global secret group": 11,
     "everstake": 11,
     "krybit": 11,
-    "obsoft": 11,
     "endzone": 11,
     "lamashtu": 11,
     "audit team": 10,
+    "black x": 10,
     "gargona": 10,
     "deadlock": 9,
-    "black x": 9,
     "barracuda": 9,
     "takahashi": 9,
     "kotik": 9,
@@ -81,8 +81,8 @@
     "osiris2026": 7,
     "direwolf": 6,
     "the cabal": 6,
+    "spirals": 6,
     "handsome boy hacking club": 5,
-    "spirals": 5,
     "azur group": 5,
     "syntax": 5,
     "doommageddon": 4,
@@ -115,12 +115,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3059
+    "claimed": 3066
   },
   "victims_by_country": {
-    "Unknown": 3059
+    "Unknown": 3066
   },
   "victims_by_sector": {
-    "Unknown": 3059
+    "Unknown": 3066
   }
 }

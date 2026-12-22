@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-22T01:53:19.125543+00:00
+**Last updated:** 2026-12-22T08:33:31.950138+00:00
 
 ## Overview
 
-- **Total unique victims:** 3059
-- **Total recorded claims:** 3059
+- **Total unique victims:** 3066
+- **Total recorded claims:** 3066
 - **Groups represented:** 109
 
 ## Victims by Ransomware Group
@@ -17,7 +17,7 @@
 | 3 | the gentlemen | 210 |
 | 4 | qilin | 166 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 104 |
+| 6 | inc ransom | 106 |
 | 7 | vortex | 68 |
 | 8 | rhysida | 65 |
 | 9 | brain cipher | 62 |
@@ -44,8 +44,8 @@
 | 30 | hyflock | 24 |
 | 31 | genesis | 23 |
 | 32 | climax | 23 |
-| 33 | dark project | 21 |
-| 34 | space bears | 20 |
+| 33 | space bears | 22 |
+| 34 | dark project | 21 |
 | 35 | memory hole | 20 |
 | 36 | ven0m | 19 |
 | 37 | vexy | 18 |
@@ -64,19 +64,19 @@
 | 50 | majinahanashi | 12 |
 | 51 | eclipse | 12 |
 | 52 | anubis | 12 |
-| 53 | netrunner | 12 |
-| 54 | redwire | 12 |
-| 55 | tempest | 12 |
-| 56 | global secret group | 11 |
-| 57 | everstake | 11 |
-| 58 | krybit | 11 |
-| 59 | obsoft | 11 |
+| 53 | obsoft | 12 |
+| 54 | netrunner | 12 |
+| 55 | redwire | 12 |
+| 56 | tempest | 12 |
+| 57 | global secret group | 11 |
+| 58 | everstake | 11 |
+| 59 | krybit | 11 |
 | 60 | endzone | 11 |
 | 61 | lamashtu | 11 |
 | 62 | audit team | 10 |
-| 63 | gargona | 10 |
-| 64 | deadlock | 9 |
-| 65 | black x | 9 |
+| 63 | black x | 10 |
+| 64 | gargona | 10 |
+| 65 | deadlock | 9 |
 | 66 | barracuda | 9 |
 | 67 | takahashi | 9 |
 | 68 | kotik | 9 |
@@ -89,8 +89,8 @@
 | 75 | osiris2026 | 7 |
 | 76 | direwolf | 6 |
 | 77 | the cabal | 6 |
-| 78 | handsome boy hacking club | 5 |
-| 79 | spirals | 5 |
+| 78 | spirals | 6 |
+| 79 | handsome boy hacking club | 5 |
 | 80 | azur group | 5 |
 | 81 | syntax | 5 |
 | 82 | doommageddon | 4 |
@@ -126,19 +126,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3059 |
+| claimed | 3066 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3059 |
+| Unknown | 3066 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3059 |
+| Unknown | 3066 |
 
 ---
 
