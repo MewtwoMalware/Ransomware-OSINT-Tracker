@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-21T19:30:57.439847+00:00
+**Last updated:** 2026-12-22T01:53:19.125543+00:00
 
 ## Overview
 
-- **Total unique victims:** 3045
-- **Total recorded claims:** 3045
+- **Total unique victims:** 3059
+- **Total recorded claims:** 3059
 - **Groups represented:** 109
 
 ## Victims by Ransomware Group
@@ -15,11 +15,11 @@
 | 1 | n0n | 575 |
 | 2 | bavacai | 292 |
 | 3 | the gentlemen | 210 |
-| 4 | qilin | 165 |
+| 4 | qilin | 166 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 104 |
 | 7 | vortex | 68 |
-| 8 | rhysida | 64 |
+| 8 | rhysida | 65 |
 | 9 | brain cipher | 62 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
@@ -33,25 +33,25 @@
 | 19 | metaencryptor | 32 |
 | 20 | pear | 31 |
 | 21 | safepay | 30 |
-| 22 | lockbit5 | 29 |
-| 23 | aoqin leaks | 28 |
+| 22 | aoqin leaks | 30 |
+| 23 | lockbit5 | 29 |
 | 24 | inception | 28 |
 | 25 | orova | 26 |
 | 26 | emperador | 25 |
 | 27 | everest | 25 |
-| 28 | whitearmor | 24 |
-| 29 | hyflock | 24 |
-| 30 | interlock | 23 |
+| 28 | interlock | 24 |
+| 29 | whitearmor | 24 |
+| 30 | hyflock | 24 |
 | 31 | genesis | 23 |
 | 32 | climax | 23 |
-| 33 | memory hole | 20 |
-| 34 | ven0m | 19 |
-| 35 | vexy | 18 |
-| 36 | space bears | 18 |
-| 37 | scarlettgroup | 18 |
-| 38 | ransomhouse | 17 |
-| 39 | nightspire | 16 |
-| 40 | dark project | 16 |
+| 33 | dark project | 21 |
+| 34 | space bears | 20 |
+| 35 | memory hole | 20 |
+| 36 | ven0m | 19 |
+| 37 | vexy | 18 |
+| 38 | scarlettgroup | 18 |
+| 39 | ransomhouse | 17 |
+| 40 | nightspire | 16 |
 | 41 | curious worm | 16 |
 | 42 | iah647 | 15 |
 | 43 | sanguis | 15 |
@@ -67,14 +67,14 @@
 | 53 | netrunner | 12 |
 | 54 | redwire | 12 |
 | 55 | tempest | 12 |
-| 56 | everstake | 11 |
-| 57 | krybit | 11 |
-| 58 | obsoft | 11 |
-| 59 | endzone | 11 |
-| 60 | lamashtu | 11 |
-| 61 | audit team | 10 |
-| 62 | gargona | 10 |
-| 63 | global secret group | 9 |
+| 56 | global secret group | 11 |
+| 57 | everstake | 11 |
+| 58 | krybit | 11 |
+| 59 | obsoft | 11 |
+| 60 | endzone | 11 |
+| 61 | lamashtu | 11 |
+| 62 | audit team | 10 |
+| 63 | gargona | 10 |
 | 64 | deadlock | 9 |
 | 65 | black x | 9 |
 | 66 | barracuda | 9 |
@@ -126,19 +126,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3045 |
+| claimed | 3059 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3045 |
+| Unknown | 3059 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3045 |
+| Unknown | 3059 |
 
 ---
 

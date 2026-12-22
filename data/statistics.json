@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-21T19:30:57.439847+00:00",
-  "total_unique_victims": 3045,
-  "total_recorded_claims": 3045,
+  "last_updated": "2026-12-22T01:53:19.125543+00:00",
+  "total_unique_victims": 3059,
+  "total_recorded_claims": 3059,
   "total_groups": 109,
   "victims_by_group": {
     "n0n": 575,
     "bavacai": 292,
     "the gentlemen": 210,
-    "qilin": 165,
+    "qilin": 166,
     "2027 dataleaks": 146,
     "inc ransom": 104,
     "vortex": 68,
-    "rhysida": 64,
+    "rhysida": 65,
     "brain cipher": 62,
     "leakeddata": 53,
     "pixelleaks": 52,
@@ -25,25 +25,25 @@
     "metaencryptor": 32,
     "pear": 31,
     "safepay": 30,
+    "aoqin leaks": 30,
     "lockbit5": 29,
-    "aoqin leaks": 28,
     "inception": 28,
     "orova": 26,
     "emperador": 25,
     "everest": 25,
+    "interlock": 24,
     "whitearmor": 24,
     "hyflock": 24,
-    "interlock": 23,
     "genesis": 23,
     "climax": 23,
+    "dark project": 21,
+    "space bears": 20,
     "memory hole": 20,
     "ven0m": 19,
     "vexy": 18,
-    "space bears": 18,
     "scarlettgroup": 18,
     "ransomhouse": 17,
     "nightspire": 16,
-    "dark project": 16,
     "curious worm": 16,
     "iah647": 15,
     "sanguis": 15,
@@ -59,6 +59,7 @@
     "netrunner": 12,
     "redwire": 12,
     "tempest": 12,
+    "global secret group": 11,
     "everstake": 11,
     "krybit": 11,
     "obsoft": 11,
@@ -66,7 +67,6 @@
     "lamashtu": 11,
     "audit team": 10,
     "gargona": 10,
-    "global secret group": 9,
     "deadlock": 9,
     "black x": 9,
     "barracuda": 9,
@@ -115,12 +115,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3045
+    "claimed": 3059
   },
   "victims_by_country": {
-    "Unknown": 3045
+    "Unknown": 3059
   },
   "victims_by_sector": {
-    "Unknown": 3045
+    "Unknown": 3059
   }
 }

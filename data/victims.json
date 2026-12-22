@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T19:30:57.427728+00:00",
+  "last_updated": "2026-12-22T01:53:19.113531+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -66273,6 +66273,370 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-21T19:30:57.427517+00:00"
+    },
+    {
+      "id": "872d55f07cdf2a57",
+      "group": "rhysida",
+      "victim": "ClaimLion Law",
+      "normalized_name": "claimlion law",
+      "date": "2026-12-21T20:19:02.272084Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.112968+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.112968+00:00"
+    },
+    {
+      "id": "5d5dc24d299a2223",
+      "group": "aoqin leaks",
+      "victim": "AHCC",
+      "normalized_name": "ahcc",
+      "date": "2026-12-21T21:17:57.691683Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.112991+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.112991+00:00"
+    },
+    {
+      "id": "2fe147c28830f730",
+      "group": "aoqin leaks",
+      "victim": "Spring Run Golf Club",
+      "normalized_name": "spring run golf club",
+      "date": "2026-12-21T21:17:58.717971Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113016+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113016+00:00"
+    },
+    {
+      "id": "d71752f2fba15bf1",
+      "group": "dark project",
+      "victim": "Dagmar Wensink Physio & Training",
+      "normalized_name": "dagmar wensink physio training",
+      "date": "2026-12-21T21:18:03.449600Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113042+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113042+00:00"
+    },
+    {
+      "id": "af74185eb91546ba",
+      "group": "space bears",
+      "victim": "INTERLAB S.A.",
+      "normalized_name": "interlab sa",
+      "date": "2026-12-21T21:18:29.125788Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113072+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113072+00:00"
+    },
+    {
+      "id": "991fe7253c8c7ff5",
+      "group": "dark project",
+      "victim": "Casa Pacifica",
+      "normalized_name": "casa pacifica",
+      "date": "2026-12-21T22:20:08.559385Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113096+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113096+00:00"
+    },
+    {
+      "id": "1a184bd8550b0074",
+      "group": "dark project",
+      "victim": "Totowa Public Schools",
+      "normalized_name": "totowa public schools",
+      "date": "2026-12-21T22:20:09.587862Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113119+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113119+00:00"
+    },
+    {
+      "id": "256fe3a4f60fa827",
+      "group": "global secret group",
+      "victim": "PEACE, Inc.",
+      "normalized_name": "peace",
+      "date": "2026-12-21T22:20:13.175535Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113144+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113144+00:00"
+    },
+    {
+      "id": "a1e0ce50fad0b71d",
+      "group": "global secret group",
+      "victim": "Tennsco LLC",
+      "normalized_name": "tennsco",
+      "date": "2026-12-21T22:20:14.347347Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113169+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113169+00:00"
+    },
+    {
+      "id": "5dd4051182d9d65b",
+      "group": "interlock",
+      "victim": "Stillman Law Office",
+      "normalized_name": "stillman law office",
+      "date": "2026-12-21T22:20:18.292863Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113193+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113193+00:00"
+    },
+    {
+      "id": "ddf0dbab8b48f5a8",
+      "group": "dark project",
+      "victim": "Premier Care Dental Management & Dental 365",
+      "normalized_name": "premier care dental management dental 365",
+      "date": "2026-12-21T23:18:42.128142Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113224+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113224+00:00"
+    },
+    {
+      "id": "038198fe9a65ebae",
+      "group": "dark project",
+      "victim": "Pioneer Drive Baptist Church",
+      "normalized_name": "pioneer drive baptist church",
+      "date": "2026-12-21T23:18:43.179664Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113252+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113252+00:00"
+    },
+    {
+      "id": "8e995dd647cb37ec",
+      "group": "space bears",
+      "victim": "Ravi Autos Sundar (Pvt) Ltd",
+      "normalized_name": "ravi autos sundar pvt",
+      "date": "2026-12-21T23:19:08.955860Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113279+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113279+00:00"
+    },
+    {
+      "id": "fa5c4478241dbc99",
+      "group": "qilin",
+      "victim": "ITS InfoCom",
+      "normalized_name": "its infocom",
+      "date": "2026-12-22T00:20:35.772186Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-22T01:53:19.113304+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-22T01:53:19.113304+00:00"
     }
   ]
 }
