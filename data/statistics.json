@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T16:11:56.339505+00:00",
-  "total_unique_victims": 3135,
-  "total_recorded_claims": 3135,
+  "last_updated": "2026-12-22T21:29:55.317820+00:00",
+  "total_unique_victims": 3153,
+  "total_recorded_claims": 3153,
   "total_groups": 110,
   "victims_by_group": {
     "n0n": 575,
@@ -9,33 +9,33 @@
     "the gentlemen": 270,
     "qilin": 166,
     "2027 dataleaks": 146,
-    "inc ransom": 107,
+    "inc ransom": 108,
     "vortex": 68,
     "rhysida": 66,
-    "brain cipher": 62,
+    "brain cipher": 66,
     "leakeddata": 53,
     "pixelleaks": 52,
     "akira": 50,
     "booba team": 44,
-    "play": 40,
+    "play": 43,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
     "aurora": 32,
     "metaencryptor": 32,
+    "aoqin leaks": 32,
     "pear": 31,
-    "aoqin leaks": 31,
     "safepay": 30,
     "lockbit5": 29,
     "inception": 28,
+    "whitearmor": 26,
     "orova": 26,
     "emperador": 25,
     "everest": 25,
     "interlock": 24,
-    "whitearmor": 24,
     "hyflock": 24,
+    "climax": 24,
     "genesis": 23,
-    "climax": 23,
     "space bears": 22,
     "dark project": 21,
     "memory hole": 20,
@@ -47,20 +47,20 @@
     "curious worm": 16,
     "iah647": 15,
     "sanguis": 15,
+    "global secret group": 14,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
     "wallstreet": 13,
     "byod": 13,
+    "eclipse": 13,
+    "obsoft": 13,
+    "netrunner": 13,
     "shard": 13,
     "majinahanashi": 12,
-    "eclipse": 12,
     "anubis": 12,
-    "obsoft": 12,
-    "netrunner": 12,
     "redwire": 12,
     "tempest": 12,
-    "global secret group": 11,
     "everstake": 11,
     "krybit": 11,
     "endzone": 11,
@@ -116,12 +116,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3135
+    "claimed": 3153
   },
   "victims_by_country": {
-    "Unknown": 3135
+    "Unknown": 3153
   },
   "victims_by_sector": {
-    "Unknown": 3135
+    "Unknown": 3153
   }
 }

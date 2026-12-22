@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-22T16:11:56.339505+00:00
+**Last updated:** 2026-12-22T21:29:55.317820+00:00
 
 ## Overview
 
-- **Total unique victims:** 3135
-- **Total recorded claims:** 3135
+- **Total unique victims:** 3153
+- **Total recorded claims:** 3153
 - **Groups represented:** 110
 
 ## Victims by Ransomware Group
@@ -17,33 +17,33 @@
 | 3 | the gentlemen | 270 |
 | 4 | qilin | 166 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 107 |
+| 6 | inc ransom | 108 |
 | 7 | vortex | 68 |
 | 8 | rhysida | 66 |
-| 9 | brain cipher | 62 |
+| 9 | brain cipher | 66 |
 | 10 | leakeddata | 53 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
 | 13 | booba team | 44 |
-| 14 | play | 40 |
+| 14 | play | 43 |
 | 15 | soul | 37 |
 | 16 | alduin | 36 |
 | 17 | m3rx | 35 |
 | 18 | aurora | 32 |
 | 19 | metaencryptor | 32 |
-| 20 | pear | 31 |
-| 21 | aoqin leaks | 31 |
+| 20 | aoqin leaks | 32 |
+| 21 | pear | 31 |
 | 22 | safepay | 30 |
 | 23 | lockbit5 | 29 |
 | 24 | inception | 28 |
-| 25 | orova | 26 |
-| 26 | emperador | 25 |
-| 27 | everest | 25 |
-| 28 | interlock | 24 |
-| 29 | whitearmor | 24 |
+| 25 | whitearmor | 26 |
+| 26 | orova | 26 |
+| 27 | emperador | 25 |
+| 28 | everest | 25 |
+| 29 | interlock | 24 |
 | 30 | hyflock | 24 |
-| 31 | genesis | 23 |
-| 32 | climax | 23 |
+| 31 | climax | 24 |
+| 32 | genesis | 23 |
 | 33 | space bears | 22 |
 | 34 | dark project | 21 |
 | 35 | memory hole | 20 |
@@ -55,20 +55,20 @@
 | 41 | curious worm | 16 |
 | 42 | iah647 | 15 |
 | 43 | sanguis | 15 |
-| 44 | payload | 14 |
-| 45 | gorgona | 14 |
-| 46 | payoutsking | 13 |
-| 47 | wallstreet | 13 |
-| 48 | byod | 13 |
-| 49 | shard | 13 |
-| 50 | majinahanashi | 12 |
-| 51 | eclipse | 12 |
-| 52 | anubis | 12 |
-| 53 | obsoft | 12 |
-| 54 | netrunner | 12 |
-| 55 | redwire | 12 |
-| 56 | tempest | 12 |
-| 57 | global secret group | 11 |
+| 44 | global secret group | 14 |
+| 45 | payload | 14 |
+| 46 | gorgona | 14 |
+| 47 | payoutsking | 13 |
+| 48 | wallstreet | 13 |
+| 49 | byod | 13 |
+| 50 | eclipse | 13 |
+| 51 | obsoft | 13 |
+| 52 | netrunner | 13 |
+| 53 | shard | 13 |
+| 54 | majinahanashi | 12 |
+| 55 | anubis | 12 |
+| 56 | redwire | 12 |
+| 57 | tempest | 12 |
 | 58 | everstake | 11 |
 | 59 | krybit | 11 |
 | 60 | endzone | 11 |
@@ -127,19 +127,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3135 |
+| claimed | 3153 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3135 |
+| Unknown | 3153 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3135 |
+| Unknown | 3153 |
 
 ---
 
