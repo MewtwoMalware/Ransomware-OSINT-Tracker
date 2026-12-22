@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-22T08:33:31.950138+00:00",
-  "total_unique_victims": 3066,
-  "total_recorded_claims": 3066,
-  "total_groups": 109,
+  "last_updated": "2026-12-22T16:11:56.339505+00:00",
+  "total_unique_victims": 3135,
+  "total_recorded_claims": 3135,
+  "total_groups": 110,
   "victims_by_group": {
     "n0n": 575,
     "bavacai": 292,
-    "the gentlemen": 210,
+    "the gentlemen": 270,
     "qilin": 166,
     "2027 dataleaks": 146,
-    "inc ransom": 106,
+    "inc ransom": 107,
     "vortex": 68,
-    "rhysida": 65,
+    "rhysida": 66,
     "brain cipher": 62,
     "leakeddata": 53,
     "pixelleaks": 52,
@@ -24,8 +24,8 @@
     "aurora": 32,
     "metaencryptor": 32,
     "pear": 31,
+    "aoqin leaks": 31,
     "safepay": 30,
-    "aoqin leaks": 30,
     "lockbit5": 29,
     "inception": 28,
     "orova": 26,
@@ -87,10 +87,11 @@
     "syntax": 5,
     "doommageddon": 4,
     "cloak": 4,
+    "morpheus": 4,
     "insomnia": 4,
+    "kn0tt": 4,
     "leaknet": 3,
     "chaos": 3,
-    "morpheus": 3,
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
@@ -99,6 +100,7 @@
     "blackout": 2,
     "black eris": 2,
     "black nevas": 2,
+    "run some wares": 2,
     "money message": 2,
     "dragonforce": 1,
     "destello": 1,
@@ -111,16 +113,15 @@
     "securotrop": 1,
     "onslaught": 1,
     "sub-rosa": 1,
-    "run some wares": 1,
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3066
+    "claimed": 3135
   },
   "victims_by_country": {
-    "Unknown": 3066
+    "Unknown": 3135
   },
   "victims_by_sector": {
-    "Unknown": 3066
+    "Unknown": 3135
   }
 }
