@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-22T21:29:55.317820+00:00",
-  "total_unique_victims": 3153,
-  "total_recorded_claims": 3153,
+  "last_updated": "2026-12-23T01:41:26.239347+00:00",
+  "total_unique_victims": 3176,
+  "total_recorded_claims": 3176,
   "total_groups": 110,
   "victims_by_group": {
     "n0n": 575,
+    "the gentlemen": 292,
     "bavacai": 292,
-    "the gentlemen": 270,
     "qilin": 166,
     "2027 dataleaks": 146,
     "inc ransom": 108,
@@ -86,11 +86,11 @@
     "azur group": 5,
     "syntax": 5,
     "doommageddon": 4,
+    "leaknet": 4,
     "cloak": 4,
     "morpheus": 4,
     "insomnia": 4,
     "kn0tt": 4,
-    "leaknet": 3,
     "chaos": 3,
     "puppeteer": 3,
     "termite": 3,
@@ -116,12 +116,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3153
+    "claimed": 3176
   },
   "victims_by_country": {
-    "Unknown": 3153
+    "Unknown": 3176
   },
   "victims_by_sector": {
-    "Unknown": 3153
+    "Unknown": 3176
   }
 }

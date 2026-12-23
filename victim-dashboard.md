@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-22T21:29:55.317820+00:00
+**Last updated:** 2026-12-23T01:41:26.239347+00:00
 
 ## Overview
 
-- **Total unique victims:** 3153
-- **Total recorded claims:** 3153
+- **Total unique victims:** 3176
+- **Total recorded claims:** 3176
 - **Groups represented:** 110
 
 ## Victims by Ransomware Group
@@ -13,8 +13,8 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 575 |
-| 2 | bavacai | 292 |
-| 3 | the gentlemen | 270 |
+| 2 | the gentlemen | 292 |
+| 3 | bavacai | 292 |
 | 4 | qilin | 166 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 108 |
@@ -94,11 +94,11 @@
 | 80 | azur group | 5 |
 | 81 | syntax | 5 |
 | 82 | doommageddon | 4 |
-| 83 | cloak | 4 |
-| 84 | morpheus | 4 |
-| 85 | insomnia | 4 |
-| 86 | kn0tt | 4 |
-| 87 | leaknet | 3 |
+| 83 | leaknet | 4 |
+| 84 | cloak | 4 |
+| 85 | morpheus | 4 |
+| 86 | insomnia | 4 |
+| 87 | kn0tt | 4 |
 | 88 | chaos | 3 |
 | 89 | puppeteer | 3 |
 | 90 | termite | 3 |
@@ -127,19 +127,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3153 |
+| claimed | 3176 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3153 |
+| Unknown | 3176 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3153 |
+| Unknown | 3176 |
 
 ---
 
