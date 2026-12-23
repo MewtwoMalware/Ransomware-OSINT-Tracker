@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T15:34:36.853719+00:00",
+  "last_updated": "2026-12-23T20:54:32.276018+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -70303,6 +70303,890 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-23T15:34:36.853505+00:00"
+    },
+    {
+      "id": "e01fea487a418d0c",
+      "group": "everstake",
+      "victim": "nh***c.com",
+      "normalized_name": "nhccom",
+      "date": "2026-12-23T16:18:29.442500Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.274861+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.274861+00:00"
+    },
+    {
+      "id": "84bf2da205b28980",
+      "group": "the gentlemen",
+      "victim": "Carient",
+      "normalized_name": "carient",
+      "date": "2026-12-23T16:49:23.981222Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.274891+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.274891+00:00"
+    },
+    {
+      "id": "4d9480d5918fa85e",
+      "group": "the gentlemen",
+      "victim": "Rexel USA",
+      "normalized_name": "rexel usa",
+      "date": "2026-12-23T16:49:25.302670Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.274920+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.274920+00:00"
+    },
+    {
+      "id": "7d0e95fa48821958",
+      "group": "the gentlemen",
+      "victim": "Oakwood Communities",
+      "normalized_name": "oakwood communities",
+      "date": "2026-12-23T17:00:31.262508Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.274948+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.274948+00:00"
+    },
+    {
+      "id": "fda1bd0ad2ecf503",
+      "group": "the gentlemen",
+      "victim": "Sante Health System",
+      "normalized_name": "sante health system",
+      "date": "2026-12-23T17:00:32.609318Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.274976+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.274976+00:00"
+    },
+    {
+      "id": "ae0bb1a2b8886677",
+      "group": "rhysida",
+      "victim": "Merit Software",
+      "normalized_name": "merit software",
+      "date": "2026-12-23T17:19:45.314332Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275004+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275004+00:00"
+    },
+    {
+      "id": "a8ea664544cf7fb5",
+      "group": "brain cipher",
+      "victim": "milberg.com",
+      "normalized_name": "milbergcom",
+      "date": "2026-12-23T18:19:17.680772Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275031+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275031+00:00"
+    },
+    {
+      "id": "95bfae42e21dde3d",
+      "group": "global secret group",
+      "victim": "Allied Moulded Products",
+      "normalized_name": "allied moulded products",
+      "date": "2026-12-23T18:19:23.628629Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275059+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275059+00:00"
+    },
+    {
+      "id": "4a2b377293b0db6f",
+      "group": "vexy",
+      "victim": "Unknown - Netherlands",
+      "normalized_name": "unknown netherlands",
+      "date": "2026-12-23T18:19:47.541247Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275088+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275088+00:00"
+    },
+    {
+      "id": "4269278052484b50",
+      "group": "vexy",
+      "victim": "Unknown - France",
+      "normalized_name": "unknown france",
+      "date": "2026-12-23T18:19:48.897703Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275116+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275116+00:00"
+    },
+    {
+      "id": "1162e16810b19dd6",
+      "group": "vexy",
+      "victim": "Sunset Ripples Wedding",
+      "normalized_name": "sunset ripples wedding",
+      "date": "2026-12-23T18:19:50.299886Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275144+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275144+00:00"
+    },
+    {
+      "id": "2c3e2cda47316f0a",
+      "group": "vexy",
+      "victim": "Guangdong Nanfeng Group",
+      "normalized_name": "guangdong nanfeng group",
+      "date": "2026-12-23T18:19:51.617873Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275178+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275178+00:00"
+    },
+    {
+      "id": "ec1c0cfbfd5c0a15",
+      "group": "n0n",
+      "victim": "Affinitiv",
+      "normalized_name": "affinitiv",
+      "date": "2026-12-23T19:19:11.467954Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275207+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275207+00:00"
+    },
+    {
+      "id": "67eeb1e1b0a009b6",
+      "group": "n0n",
+      "victim": "Babyshop",
+      "normalized_name": "babyshop",
+      "date": "2026-12-23T19:19:12.723695Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275234+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275234+00:00"
+    },
+    {
+      "id": "91974ba41a2390e1",
+      "group": "n0n",
+      "victim": "Scienture Holdings, Inc.",
+      "normalized_name": "scienture holdings",
+      "date": "2026-12-23T19:19:13.868142Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275262+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275262+00:00"
+    },
+    {
+      "id": "d35d500caebe17dd",
+      "group": "n0n",
+      "victim": "Tolmar, Inc.",
+      "normalized_name": "tolmar",
+      "date": "2026-12-23T19:19:15.187561Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275291+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275291+00:00"
+    },
+    {
+      "id": "094bcf70e36d15b2",
+      "group": "n0n",
+      "victim": "Splash",
+      "normalized_name": "splash",
+      "date": "2026-12-23T19:19:16.392831Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275319+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275319+00:00"
+    },
+    {
+      "id": "2bdf5d26dd52c7d6",
+      "group": "n0n",
+      "victim": "Ariat International, Inc.",
+      "normalized_name": "ariat international",
+      "date": "2026-12-23T19:19:17.563415Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275348+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275348+00:00"
+    },
+    {
+      "id": "21899bc745951f25",
+      "group": "n0n",
+      "victim": "HUMAN Security, Inc.",
+      "normalized_name": "human security",
+      "date": "2026-12-23T19:19:18.925058Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275378+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275378+00:00"
+    },
+    {
+      "id": "a9dae787426f90a8",
+      "group": "n0n",
+      "victim": "Mix Media Group, LLC",
+      "normalized_name": "mix media group",
+      "date": "2026-12-23T19:19:20.111540Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275408+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275408+00:00"
+    },
+    {
+      "id": "95f90123a5c2d693",
+      "group": "n0n",
+      "victim": "Coegi",
+      "normalized_name": "coegi",
+      "date": "2026-12-23T19:19:22.084176Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275435+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275435+00:00"
+    },
+    {
+      "id": "7c76d1de82259384",
+      "group": "n0n",
+      "victim": "Alphabet",
+      "normalized_name": "alphabet",
+      "date": "2026-12-23T19:19:23.393714Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275460+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275460+00:00"
+    },
+    {
+      "id": "4d02136f6f7d1bae",
+      "group": "n0n",
+      "victim": "Ardagh Financial",
+      "normalized_name": "ardagh financial",
+      "date": "2026-12-23T19:19:24.747679Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275488+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275488+00:00"
+    },
+    {
+      "id": "d8a25f1261caf41e",
+      "group": "n0n",
+      "victim": "C&C Offset Printing",
+      "normalized_name": "cc offset printing",
+      "date": "2026-12-23T19:19:26.001373Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275515+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275515+00:00"
+    },
+    {
+      "id": "0c4779191048f17a",
+      "group": "n0n",
+      "victim": "DoorDash",
+      "normalized_name": "doordash",
+      "date": "2026-12-23T19:19:27.189284Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275552+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275552+00:00"
+    },
+    {
+      "id": "73800edd0f96ed3a",
+      "group": "n0n",
+      "victim": "Dynata",
+      "normalized_name": "dynata",
+      "date": "2026-12-23T19:19:28.464016Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275577+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275577+00:00"
+    },
+    {
+      "id": "83ee6d15020a4e93",
+      "group": "n0n",
+      "victim": "Fidelidade",
+      "normalized_name": "fidelidade",
+      "date": "2026-12-23T19:19:29.804806Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275602+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275602+00:00"
+    },
+    {
+      "id": "013c945829479afa",
+      "group": "n0n",
+      "victim": "Fowler Financial Group",
+      "normalized_name": "fowler financial group",
+      "date": "2026-12-23T19:19:31.119280Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275628+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275628+00:00"
+    },
+    {
+      "id": "02fa076ba2eecc88",
+      "group": "n0n",
+      "victim": "HD Supply",
+      "normalized_name": "hd supply",
+      "date": "2026-12-23T19:19:32.255810Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275656+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275656+00:00"
+    },
+    {
+      "id": "a3196fe6de762c3a",
+      "group": "n0n",
+      "victim": "Lyft, Inc.",
+      "normalized_name": "lyft",
+      "date": "2026-12-23T19:19:33.506126Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275682+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275682+00:00"
+    },
+    {
+      "id": "dfd9618adf7c063a",
+      "group": "n0n",
+      "victim": "McKesson Corporation",
+      "normalized_name": "mckesson",
+      "date": "2026-12-23T19:19:34.705964Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275711+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275711+00:00"
+    },
+    {
+      "id": "8f5a65e6a33111ee",
+      "group": "n0n",
+      "victim": "Qubole Inc.",
+      "normalized_name": "qubole",
+      "date": "2026-12-23T19:19:36.090857Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275742+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275742+00:00"
+    },
+    {
+      "id": "bd8a8d3710f6f8ac",
+      "group": "n0n",
+      "victim": "Simons",
+      "normalized_name": "simons",
+      "date": "2026-12-23T19:19:37.353946Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275771+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275771+00:00"
+    },
+    {
+      "id": "d700cefbaec5d778",
+      "group": "n0n",
+      "victim": "TA Equipment Finance",
+      "normalized_name": "ta equipment finance",
+      "date": "2026-12-23T19:19:38.664755Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-23T20:54:32.275799+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-23T20:54:32.275799+00:00"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-23T15:34:36.865765+00:00",
-  "total_unique_victims": 3200,
-  "total_recorded_claims": 3200,
+  "last_updated": "2026-12-23T20:54:32.290037+00:00",
+  "total_unique_victims": 3234,
+  "total_recorded_claims": 3234,
   "total_groups": 113,
   "victims_by_group": {
-    "n0n": 575,
-    "the gentlemen": 292,
+    "n0n": 597,
+    "the gentlemen": 296,
     "bavacai": 292,
     "qilin": 170,
     "2027 dataleaks": 146,
     "inc ransom": 108,
+    "rhysida": 68,
     "vortex": 68,
-    "rhysida": 67,
-    "brain cipher": 66,
+    "brain cipher": 67,
     "leakeddata": 53,
     "pixelleaks": 52,
     "akira": 50,
@@ -36,18 +36,18 @@
     "interlock": 24,
     "climax": 24,
     "genesis": 23,
+    "vexy": 22,
     "space bears": 22,
     "dark project": 21,
     "ransomhouse": 20,
     "memory hole": 20,
     "ven0m": 19,
-    "vexy": 18,
     "scarlettgroup": 18,
     "nightspire": 16,
     "curious worm": 16,
+    "global secret group": 15,
     "iah647": 15,
     "sanguis": 15,
-    "global secret group": 14,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
@@ -57,11 +57,11 @@
     "obsoft": 13,
     "netrunner": 13,
     "shard": 13,
+    "everstake": 12,
     "majinahanashi": 12,
     "anubis": 12,
     "redwire": 12,
     "tempest": 12,
-    "everstake": 11,
     "krybit": 11,
     "endzone": 11,
     "lamashtu": 11,
@@ -119,12 +119,12 @@
     "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3200
+    "claimed": 3234
   },
   "victims_by_country": {
-    "Unknown": 3200
+    "Unknown": 3234
   },
   "victims_by_sector": {
-    "Unknown": 3200
+    "Unknown": 3234
   }
 }
