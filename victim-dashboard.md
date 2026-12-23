@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-23T01:41:26.239347+00:00
+**Last updated:** 2026-12-23T07:53:21.230496+00:00
 
 ## Overview
 
-- **Total unique victims:** 3176
-- **Total recorded claims:** 3176
+- **Total unique victims:** 3178
+- **Total recorded claims:** 3178
 - **Groups represented:** 110
 
 ## Victims by Ransomware Group
@@ -39,9 +39,9 @@
 | 25 | whitearmor | 26 |
 | 26 | orova | 26 |
 | 27 | emperador | 25 |
-| 28 | everest | 25 |
-| 29 | interlock | 24 |
-| 30 | hyflock | 24 |
+| 28 | hyflock | 25 |
+| 29 | everest | 25 |
+| 30 | interlock | 24 |
 | 31 | climax | 24 |
 | 32 | genesis | 23 |
 | 33 | space bears | 22 |
@@ -87,9 +87,9 @@
 | 73 | shiba | 7 |
 | 74 | panzer | 7 |
 | 75 | osiris2026 | 7 |
-| 76 | direwolf | 6 |
-| 77 | the cabal | 6 |
-| 78 | spirals | 6 |
+| 76 | spirals | 7 |
+| 77 | direwolf | 6 |
+| 78 | the cabal | 6 |
 | 79 | handsome boy hacking club | 5 |
 | 80 | azur group | 5 |
 | 81 | syntax | 5 |
@@ -127,19 +127,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3176 |
+| claimed | 3178 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3176 |
+| Unknown | 3178 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3176 |
+| Unknown | 3178 |
 
 ---
 

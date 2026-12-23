@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T01:41:26.239347+00:00",
-  "total_unique_victims": 3176,
-  "total_recorded_claims": 3176,
+  "last_updated": "2026-12-23T07:53:21.230496+00:00",
+  "total_unique_victims": 3178,
+  "total_recorded_claims": 3178,
   "total_groups": 110,
   "victims_by_group": {
     "n0n": 575,
@@ -31,9 +31,9 @@
     "whitearmor": 26,
     "orova": 26,
     "emperador": 25,
+    "hyflock": 25,
     "everest": 25,
     "interlock": 24,
-    "hyflock": 24,
     "climax": 24,
     "genesis": 23,
     "space bears": 22,
@@ -79,9 +79,9 @@
     "shiba": 7,
     "panzer": 7,
     "osiris2026": 7,
+    "spirals": 7,
     "direwolf": 6,
     "the cabal": 6,
-    "spirals": 6,
     "handsome boy hacking club": 5,
     "azur group": 5,
     "syntax": 5,
@@ -116,12 +116,12 @@
     "takeover": 1
   },
   "victims_by_status": {
-    "claimed": 3176
+    "claimed": 3178
   },
   "victims_by_country": {
-    "Unknown": 3176
+    "Unknown": 3178
   },
   "victims_by_sector": {
-    "Unknown": 3176
+    "Unknown": 3178
   }
 }
