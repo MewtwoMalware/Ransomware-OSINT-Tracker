@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T01:12:35.604599+00:00
+**Last updated:** 2026-12-24T07:28:33.308603+00:00
 
 ## Overview
 
-- **Total unique victims:** 3241
-- **Total recorded claims:** 3241
+- **Total unique victims:** 3258
+- **Total recorded claims:** 3258
 - **Groups represented:** 113
 
 ## Victims by Ransomware Group
@@ -15,7 +15,7 @@
 | 1 | n0n | 597 |
 | 2 | the gentlemen | 296 |
 | 3 | bavacai | 292 |
-| 4 | qilin | 170 |
+| 4 | qilin | 171 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 108 |
 | 7 | rhysida | 68 |
@@ -26,21 +26,21 @@
 | 12 | akira | 50 |
 | 13 | play | 47 |
 | 14 | booba team | 44 |
-| 15 | soul | 37 |
-| 16 | alduin | 36 |
-| 17 | m3rx | 35 |
-| 18 | aurora | 34 |
-| 19 | metaencryptor | 33 |
-| 20 | aoqin leaks | 32 |
-| 21 | pear | 31 |
-| 22 | safepay | 30 |
-| 23 | lockbit5 | 29 |
-| 24 | inception | 28 |
-| 25 | whitearmor | 26 |
-| 26 | orova | 26 |
-| 27 | emperador | 25 |
-| 28 | hyflock | 25 |
-| 29 | everest | 25 |
+| 15 | everest | 41 |
+| 16 | soul | 37 |
+| 17 | alduin | 36 |
+| 18 | m3rx | 35 |
+| 19 | aurora | 34 |
+| 20 | metaencryptor | 33 |
+| 21 | aoqin leaks | 32 |
+| 22 | pear | 31 |
+| 23 | safepay | 30 |
+| 24 | lockbit5 | 29 |
+| 25 | inception | 28 |
+| 26 | whitearmor | 26 |
+| 27 | orova | 26 |
+| 28 | emperador | 25 |
+| 29 | hyflock | 25 |
 | 30 | interlock | 24 |
 | 31 | climax | 24 |
 | 32 | genesis | 23 |
@@ -130,19 +130,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3241 |
+| claimed | 3258 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3241 |
+| Unknown | 3258 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3241 |
+| Unknown | 3258 |
 
 ---
 

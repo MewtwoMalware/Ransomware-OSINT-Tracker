@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-24T01:12:35.604599+00:00",
-  "total_unique_victims": 3241,
-  "total_recorded_claims": 3241,
+  "last_updated": "2026-12-24T07:28:33.308603+00:00",
+  "total_unique_victims": 3258,
+  "total_recorded_claims": 3258,
   "total_groups": 113,
   "victims_by_group": {
     "n0n": 597,
     "the gentlemen": 296,
     "bavacai": 292,
-    "qilin": 170,
+    "qilin": 171,
     "2027 dataleaks": 146,
     "inc ransom": 108,
     "rhysida": 68,
@@ -18,6 +18,7 @@
     "akira": 50,
     "play": 47,
     "booba team": 44,
+    "everest": 41,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
@@ -32,7 +33,6 @@
     "orova": 26,
     "emperador": 25,
     "hyflock": 25,
-    "everest": 25,
     "interlock": 24,
     "climax": 24,
     "genesis": 23,
@@ -119,12 +119,12 @@
     "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3241
+    "claimed": 3258
   },
   "victims_by_country": {
-    "Unknown": 3241
+    "Unknown": 3258
   },
   "victims_by_sector": {
-    "Unknown": 3241
+    "Unknown": 3258
   }
 }
