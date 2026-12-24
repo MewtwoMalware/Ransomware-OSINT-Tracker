@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T15:02:46.149402+00:00
+**Last updated:** 2026-12-24T20:39:30.890279+00:00
 
 ## Overview
 
-- **Total unique victims:** 3261
-- **Total recorded claims:** 3261
+- **Total unique victims:** 3279
+- **Total recorded claims:** 3279
 - **Groups represented:** 114
 
 ## Victims by Ransomware Group
@@ -13,19 +13,19 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 597 |
-| 2 | the gentlemen | 296 |
+| 2 | the gentlemen | 297 |
 | 3 | bavacai | 292 |
-| 4 | qilin | 171 |
+| 4 | qilin | 172 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 108 |
+| 6 | inc ransom | 109 |
 | 7 | rhysida | 69 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
-| 10 | leakeddata | 53 |
+| 10 | leakeddata | 54 |
 | 11 | pixelleaks | 52 |
 | 12 | akira | 50 |
-| 13 | play | 47 |
-| 14 | booba team | 44 |
+| 13 | booba team | 49 |
+| 14 | play | 47 |
 | 15 | everest | 41 |
 | 16 | soul | 37 |
 | 17 | alduin | 36 |
@@ -42,39 +42,39 @@
 | 28 | emperador | 25 |
 | 29 | hyflock | 25 |
 | 30 | interlock | 24 |
-| 31 | climax | 24 |
-| 32 | genesis | 23 |
-| 33 | vexy | 22 |
+| 31 | vexy | 24 |
+| 32 | climax | 24 |
+| 33 | genesis | 23 |
 | 34 | space bears | 22 |
 | 35 | dark project | 21 |
 | 36 | ransomhouse | 20 |
 | 37 | memory hole | 20 |
 | 38 | ven0m | 19 |
-| 39 | scarlettgroup | 18 |
-| 40 | nightspire | 16 |
-| 41 | curious worm | 16 |
-| 42 | sanguis | 16 |
-| 43 | global secret group | 15 |
-| 44 | iah647 | 15 |
-| 45 | payload | 14 |
-| 46 | gorgona | 14 |
-| 47 | payoutsking | 13 |
-| 48 | wallstreet | 13 |
-| 49 | byod | 13 |
-| 50 | eclipse | 13 |
-| 51 | obsoft | 13 |
-| 52 | netrunner | 13 |
-| 53 | shard | 13 |
-| 54 | everstake | 12 |
-| 55 | majinahanashi | 12 |
-| 56 | anubis | 12 |
+| 39 | eclipse | 18 |
+| 40 | scarlettgroup | 18 |
+| 41 | nightspire | 16 |
+| 42 | curious worm | 16 |
+| 43 | sanguis | 16 |
+| 44 | global secret group | 15 |
+| 45 | iah647 | 15 |
+| 46 | payload | 14 |
+| 47 | gorgona | 14 |
+| 48 | payoutsking | 13 |
+| 49 | wallstreet | 13 |
+| 50 | byod | 13 |
+| 51 | anubis | 13 |
+| 52 | obsoft | 13 |
+| 53 | netrunner | 13 |
+| 54 | shard | 13 |
+| 55 | everstake | 12 |
+| 56 | majinahanashi | 12 |
 | 57 | redwire | 12 |
 | 58 | tempest | 12 |
-| 59 | krybit | 11 |
-| 60 | endzone | 11 |
-| 61 | lamashtu | 11 |
-| 62 | audit team | 10 |
-| 63 | falcon | 10 |
+| 59 | falcon | 11 |
+| 60 | krybit | 11 |
+| 61 | endzone | 11 |
+| 62 | lamashtu | 11 |
+| 63 | audit team | 10 |
 | 64 | black x | 10 |
 | 65 | gargona | 10 |
 | 66 | deadlock | 9 |
@@ -131,19 +131,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3261 |
+| claimed | 3279 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3261 |
+| Unknown | 3279 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3261 |
+| Unknown | 3279 |
 
 ---
 
