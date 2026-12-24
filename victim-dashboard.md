@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T07:28:33.308603+00:00
+**Last updated:** 2026-12-24T15:02:46.149402+00:00
 
 ## Overview
 
-- **Total unique victims:** 3258
-- **Total recorded claims:** 3258
-- **Groups represented:** 113
+- **Total unique victims:** 3261
+- **Total recorded claims:** 3261
+- **Groups represented:** 114
 
 ## Victims by Ransomware Group
 
@@ -18,7 +18,7 @@
 | 4 | qilin | 171 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 108 |
-| 7 | rhysida | 68 |
+| 7 | rhysida | 69 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
 | 10 | leakeddata | 53 |
@@ -34,8 +34,8 @@
 | 20 | metaencryptor | 33 |
 | 21 | aoqin leaks | 32 |
 | 22 | pear | 31 |
-| 23 | safepay | 30 |
-| 24 | lockbit5 | 29 |
+| 23 | lockbit5 | 30 |
+| 24 | safepay | 30 |
 | 25 | inception | 28 |
 | 26 | whitearmor | 26 |
 | 27 | orova | 26 |
@@ -125,24 +125,25 @@
 | 111 | sub-rosa | 1 |
 | 112 | takeover | 1 |
 | 113 | ivy glimmer | 1 |
+| 114 | abyss-data | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3258 |
+| claimed | 3261 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3258 |
+| Unknown | 3261 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3258 |
+| Unknown | 3261 |
 
 ---
 

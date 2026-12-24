@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T07:28:33.299089+00:00",
+  "last_updated": "2026-12-24T15:02:46.135393+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -71811,6 +71811,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-24T07:28:33.298862+00:00"
+    },
+    {
+      "id": "896b6e99c307e04b",
+      "group": "abyss-data",
+      "victim": "Community Resource Project",
+      "normalized_name": "community resource project",
+      "date": "2026-12-24T12:20:20.064751Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T15:02:46.135061+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T15:02:46.135061+00:00"
+    },
+    {
+      "id": "9f2908193fb66729",
+      "group": "lockbit5",
+      "victim": "boad.org",
+      "normalized_name": "boadorg",
+      "date": "2026-12-24T13:19:22.209679Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T15:02:46.135092+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T15:02:46.135092+00:00"
+    },
+    {
+      "id": "a8eac034773d8bbf",
+      "group": "rhysida",
+      "victim": "University Hospitals Health System",
+      "normalized_name": "university hospitals health system",
+      "date": "2026-12-24T14:20:00.396991Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-24T15:02:46.135121+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-24T15:02:46.135121+00:00"
     }
   ]
 }

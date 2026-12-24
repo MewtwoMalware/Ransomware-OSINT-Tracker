@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T07:28:33.308603+00:00",
-  "total_unique_victims": 3258,
-  "total_recorded_claims": 3258,
-  "total_groups": 113,
+  "last_updated": "2026-12-24T15:02:46.149402+00:00",
+  "total_unique_victims": 3261,
+  "total_recorded_claims": 3261,
+  "total_groups": 114,
   "victims_by_group": {
     "n0n": 597,
     "the gentlemen": 296,
@@ -10,7 +10,7 @@
     "qilin": 171,
     "2027 dataleaks": 146,
     "inc ransom": 108,
-    "rhysida": 68,
+    "rhysida": 69,
     "vortex": 68,
     "brain cipher": 67,
     "leakeddata": 53,
@@ -26,8 +26,8 @@
     "metaencryptor": 33,
     "aoqin leaks": 32,
     "pear": 31,
+    "lockbit5": 30,
     "safepay": 30,
-    "lockbit5": 29,
     "inception": 28,
     "whitearmor": 26,
     "orova": 26,
@@ -116,15 +116,16 @@
     "onslaught": 1,
     "sub-rosa": 1,
     "takeover": 1,
-    "ivy glimmer": 1
+    "ivy glimmer": 1,
+    "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3258
+    "claimed": 3261
   },
   "victims_by_country": {
-    "Unknown": 3258
+    "Unknown": 3261
   },
   "victims_by_sector": {
-    "Unknown": 3258
+    "Unknown": 3261
   }
 }
