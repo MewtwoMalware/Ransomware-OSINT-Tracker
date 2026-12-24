@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T20:54:32.290037+00:00",
-  "total_unique_victims": 3234,
-  "total_recorded_claims": 3234,
+  "last_updated": "2026-12-24T01:12:35.604599+00:00",
+  "total_unique_victims": 3241,
+  "total_recorded_claims": 3241,
   "total_groups": 113,
   "victims_by_group": {
     "n0n": 597,
@@ -16,13 +16,13 @@
     "leakeddata": 53,
     "pixelleaks": 52,
     "akira": 50,
+    "play": 47,
     "booba team": 44,
-    "play": 43,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
     "aurora": 34,
-    "metaencryptor": 32,
+    "metaencryptor": 33,
     "aoqin leaks": 32,
     "pear": 31,
     "safepay": 30,
@@ -45,9 +45,9 @@
     "scarlettgroup": 18,
     "nightspire": 16,
     "curious worm": 16,
+    "sanguis": 16,
     "global secret group": 15,
     "iah647": 15,
-    "sanguis": 15,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
@@ -76,12 +76,12 @@
     "bravox": 8,
     "silentvault": 8,
     "h4x0r laab": 8,
+    "direwolf": 7,
     "shiba": 7,
     "panzer": 7,
     "osiris2026": 7,
     "spirals": 7,
     "x corp": 7,
-    "direwolf": 6,
     "the cabal": 6,
     "handsome boy hacking club": 5,
     "azur group": 5,
@@ -119,12 +119,12 @@
     "ivy glimmer": 1
   },
   "victims_by_status": {
-    "claimed": 3234
+    "claimed": 3241
   },
   "victims_by_country": {
-    "Unknown": 3234
+    "Unknown": 3241
   },
   "victims_by_sector": {
-    "Unknown": 3234
+    "Unknown": 3241
   }
 }
