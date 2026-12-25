@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-25T00:49:10.609644+00:00
+**Last updated:** 2026-12-25T07:28:02.993484+00:00
 
 ## Overview
 
-- **Total unique victims:** 3282
-- **Total recorded claims:** 3282
+- **Total unique victims:** 3293
+- **Total recorded claims:** 3293
 - **Groups represented:** 114
 
 ## Victims by Ransomware Group
@@ -37,9 +37,9 @@
 | 23 | lockbit5 | 30 |
 | 24 | safepay | 30 |
 | 25 | inception | 28 |
-| 26 | whitearmor | 26 |
-| 27 | orova | 26 |
-| 28 | emperador | 25 |
+| 26 | whitearmor | 27 |
+| 27 | emperador | 26 |
+| 28 | orova | 26 |
 | 29 | vexy | 25 |
 | 30 | hyflock | 25 |
 | 31 | interlock | 24 |
@@ -47,29 +47,29 @@
 | 33 | genesis | 23 |
 | 34 | space bears | 22 |
 | 35 | dark project | 21 |
-| 36 | ransomhouse | 20 |
-| 37 | memory hole | 20 |
-| 38 | ven0m | 19 |
-| 39 | eclipse | 18 |
-| 40 | scarlettgroup | 18 |
-| 41 | nightspire | 16 |
-| 42 | curious worm | 16 |
-| 43 | sanguis | 16 |
-| 44 | global secret group | 15 |
-| 45 | iah647 | 15 |
-| 46 | payload | 14 |
-| 47 | gorgona | 14 |
-| 48 | payoutsking | 13 |
-| 49 | wallstreet | 13 |
-| 50 | byod | 13 |
-| 51 | anubis | 13 |
-| 52 | obsoft | 13 |
-| 53 | netrunner | 13 |
-| 54 | shard | 13 |
-| 55 | everstake | 12 |
-| 56 | falcon | 12 |
-| 57 | majinahanashi | 12 |
-| 58 | redwire | 12 |
+| 36 | redwire | 21 |
+| 37 | ransomhouse | 20 |
+| 38 | memory hole | 20 |
+| 39 | ven0m | 19 |
+| 40 | eclipse | 18 |
+| 41 | scarlettgroup | 18 |
+| 42 | nightspire | 16 |
+| 43 | curious worm | 16 |
+| 44 | sanguis | 16 |
+| 45 | global secret group | 15 |
+| 46 | iah647 | 15 |
+| 47 | payload | 14 |
+| 48 | gorgona | 14 |
+| 49 | payoutsking | 13 |
+| 50 | wallstreet | 13 |
+| 51 | byod | 13 |
+| 52 | anubis | 13 |
+| 53 | obsoft | 13 |
+| 54 | netrunner | 13 |
+| 55 | shard | 13 |
+| 56 | everstake | 12 |
+| 57 | falcon | 12 |
+| 58 | majinahanashi | 12 |
 | 59 | tempest | 12 |
 | 60 | krybit | 11 |
 | 61 | endzone | 11 |
@@ -131,19 +131,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3282 |
+| claimed | 3293 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3282 |
+| Unknown | 3293 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3282 |
+| Unknown | 3293 |
 
 ---
 

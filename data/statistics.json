@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25T00:49:10.609644+00:00",
-  "total_unique_victims": 3282,
-  "total_recorded_claims": 3282,
+  "last_updated": "2026-12-25T07:28:02.993484+00:00",
+  "total_unique_victims": 3293,
+  "total_recorded_claims": 3293,
   "total_groups": 114,
   "victims_by_group": {
     "n0n": 597,
@@ -29,9 +29,9 @@
     "lockbit5": 30,
     "safepay": 30,
     "inception": 28,
-    "whitearmor": 26,
+    "whitearmor": 27,
+    "emperador": 26,
     "orova": 26,
-    "emperador": 25,
     "vexy": 25,
     "hyflock": 25,
     "interlock": 24,
@@ -39,6 +39,7 @@
     "genesis": 23,
     "space bears": 22,
     "dark project": 21,
+    "redwire": 21,
     "ransomhouse": 20,
     "memory hole": 20,
     "ven0m": 19,
@@ -61,7 +62,6 @@
     "everstake": 12,
     "falcon": 12,
     "majinahanashi": 12,
-    "redwire": 12,
     "tempest": 12,
     "krybit": 11,
     "endzone": 11,
@@ -120,12 +120,12 @@
     "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3282
+    "claimed": 3293
   },
   "victims_by_country": {
-    "Unknown": 3282
+    "Unknown": 3293
   },
   "victims_by_sector": {
-    "Unknown": 3282
+    "Unknown": 3293
   }
 }
