@@ -1,24 +1,24 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-25T15:04:24.667302+00:00
+**Last updated:** 2026-12-25T20:34:06.497803+00:00
 
 ## Overview
 
-- **Total unique victims:** 3298
-- **Total recorded claims:** 3298
-- **Groups represented:** 114
+- **Total unique victims:** 3331
+- **Total recorded claims:** 3331
+- **Groups represented:** 116
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 597 |
-| 2 | the gentlemen | 297 |
+| 1 | n0n | 598 |
+| 2 | the gentlemen | 309 |
 | 3 | bavacai | 293 |
-| 4 | qilin | 172 |
+| 4 | qilin | 179 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 110 |
-| 7 | rhysida | 70 |
+| 6 | inc ransom | 112 |
+| 7 | rhysida | 72 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
 | 10 | leakeddata | 54 |
@@ -32,8 +32,8 @@
 | 18 | m3rx | 35 |
 | 19 | aurora | 34 |
 | 20 | metaencryptor | 33 |
-| 21 | aoqin leaks | 32 |
-| 22 | pear | 31 |
+| 21 | pear | 32 |
+| 22 | aoqin leaks | 32 |
 | 23 | lockbit5 | 30 |
 | 24 | safepay | 30 |
 | 25 | inception | 28 |
@@ -42,14 +42,14 @@
 | 28 | orova | 26 |
 | 29 | vexy | 25 |
 | 30 | hyflock | 25 |
-| 31 | interlock | 24 |
-| 32 | climax | 24 |
-| 33 | genesis | 23 |
-| 34 | space bears | 22 |
-| 35 | dark project | 21 |
-| 36 | redwire | 21 |
-| 37 | ransomhouse | 20 |
-| 38 | memory hole | 20 |
+| 31 | memory hole | 25 |
+| 32 | interlock | 24 |
+| 33 | climax | 24 |
+| 34 | genesis | 23 |
+| 35 | space bears | 22 |
+| 36 | dark project | 21 |
+| 37 | redwire | 21 |
+| 38 | ransomhouse | 20 |
 | 39 | ven0m | 19 |
 | 40 | eclipse | 18 |
 | 41 | scarlettgroup | 18 |
@@ -112,38 +112,40 @@
 | 98 | run some wares | 2 |
 | 99 | money message | 2 |
 | 100 | paradox | 2 |
-| 101 | dragonforce | 1 |
-| 102 | destello | 1 |
-| 103 | daixin | 1 |
-| 104 | crypto24 | 1 |
-| 105 | fulcrumsec | 1 |
-| 106 | secp0 | 1 |
-| 107 | eraleign (apt73) | 1 |
-| 108 | clop | 1 |
-| 109 | securotrop | 1 |
-| 110 | onslaught | 1 |
-| 111 | sub-rosa | 1 |
-| 112 | takeover | 1 |
-| 113 | ivy glimmer | 1 |
-| 114 | abyss-data | 1 |
+| 101 | rooklocker | 2 |
+| 102 | dragonforce | 1 |
+| 103 | destello | 1 |
+| 104 | daixin | 1 |
+| 105 | crypto24 | 1 |
+| 106 | fulcrumsec | 1 |
+| 107 | secp0 | 1 |
+| 108 | eraleign (apt73) | 1 |
+| 109 | clop | 1 |
+| 110 | securotrop | 1 |
+| 111 | onslaught | 1 |
+| 112 | sub-rosa | 1 |
+| 113 | takeover | 1 |
+| 114 | ivy glimmer | 1 |
+| 115 | abyss-data | 1 |
+| 116 | ammit | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3298 |
+| claimed | 3331 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3298 |
+| Unknown | 3331 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3298 |
+| Unknown | 3331 |
 
 ---
 

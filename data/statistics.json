@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-25T15:04:24.667302+00:00",
-  "total_unique_victims": 3298,
-  "total_recorded_claims": 3298,
-  "total_groups": 114,
+  "last_updated": "2026-12-25T20:34:06.497803+00:00",
+  "total_unique_victims": 3331,
+  "total_recorded_claims": 3331,
+  "total_groups": 116,
   "victims_by_group": {
-    "n0n": 597,
-    "the gentlemen": 297,
+    "n0n": 598,
+    "the gentlemen": 309,
     "bavacai": 293,
-    "qilin": 172,
+    "qilin": 179,
     "2027 dataleaks": 146,
-    "inc ransom": 110,
-    "rhysida": 70,
+    "inc ransom": 112,
+    "rhysida": 72,
     "vortex": 68,
     "brain cipher": 67,
     "leakeddata": 54,
@@ -24,8 +24,8 @@
     "m3rx": 35,
     "aurora": 34,
     "metaencryptor": 33,
+    "pear": 32,
     "aoqin leaks": 32,
-    "pear": 31,
     "lockbit5": 30,
     "safepay": 30,
     "inception": 28,
@@ -34,6 +34,7 @@
     "orova": 26,
     "vexy": 25,
     "hyflock": 25,
+    "memory hole": 25,
     "interlock": 24,
     "climax": 24,
     "genesis": 23,
@@ -41,7 +42,6 @@
     "dark project": 21,
     "redwire": 21,
     "ransomhouse": 20,
-    "memory hole": 20,
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
@@ -104,6 +104,7 @@
     "run some wares": 2,
     "money message": 2,
     "paradox": 2,
+    "rooklocker": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -117,15 +118,16 @@
     "sub-rosa": 1,
     "takeover": 1,
     "ivy glimmer": 1,
-    "abyss-data": 1
+    "abyss-data": 1,
+    "ammit": 1
   },
   "victims_by_status": {
-    "claimed": 3298
+    "claimed": 3331
   },
   "victims_by_country": {
-    "Unknown": 3298
+    "Unknown": 3331
   },
   "victims_by_sector": {
-    "Unknown": 3298
+    "Unknown": 3331
   }
 }
