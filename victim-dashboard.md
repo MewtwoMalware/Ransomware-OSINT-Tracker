@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-25T07:28:02.993484+00:00
+**Last updated:** 2026-12-25T15:04:24.667302+00:00
 
 ## Overview
 
-- **Total unique victims:** 3293
-- **Total recorded claims:** 3293
+- **Total unique victims:** 3298
+- **Total recorded claims:** 3298
 - **Groups represented:** 114
 
 ## Victims by Ransomware Group
@@ -17,8 +17,8 @@
 | 3 | bavacai | 293 |
 | 4 | qilin | 172 |
 | 5 | 2027 dataleaks | 146 |
-| 6 | inc ransom | 109 |
-| 7 | rhysida | 69 |
+| 6 | inc ransom | 110 |
+| 7 | rhysida | 70 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
 | 10 | leakeddata | 54 |
@@ -88,13 +88,13 @@
 | 74 | shiba | 7 |
 | 75 | panzer | 7 |
 | 76 | osiris2026 | 7 |
-| 77 | spirals | 7 |
-| 78 | x corp | 7 |
-| 79 | the cabal | 6 |
-| 80 | handsome boy hacking club | 5 |
-| 81 | azur group | 5 |
-| 82 | syntax | 5 |
-| 83 | doommageddon | 4 |
+| 77 | the cabal | 7 |
+| 78 | spirals | 7 |
+| 79 | x corp | 7 |
+| 80 | doommageddon | 6 |
+| 81 | handsome boy hacking club | 5 |
+| 82 | azur group | 5 |
+| 83 | syntax | 5 |
 | 84 | leaknet | 4 |
 | 85 | cloak | 4 |
 | 86 | morpheus | 4 |
@@ -131,19 +131,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3293 |
+| claimed | 3298 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3293 |
+| Unknown | 3298 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3293 |
+| Unknown | 3298 |
 
 ---
 

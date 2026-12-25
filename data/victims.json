@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T07:28:02.980324+00:00",
+  "last_updated": "2026-12-25T15:04:24.651068+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -72721,6 +72721,136 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-25T07:28:02.980063+00:00"
+    },
+    {
+      "id": "f4ba3e7ecc83dc37",
+      "group": "doommageddon",
+      "victim": "NEW ANNOUNCEMENT",
+      "normalized_name": "new announcement",
+      "date": "2026-12-25T09:18:49.483364Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T15:04:24.650630+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T15:04:24.650630+00:00"
+    },
+    {
+      "id": "f3989aa634d24054",
+      "group": "doommageddon",
+      "victim": "L** T**** L**************",
+      "normalized_name": "l t l",
+      "date": "2026-12-25T09:18:50.511409Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T15:04:24.650685+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T15:04:24.650685+00:00"
+    },
+    {
+      "id": "66aad44a4d71ccc4",
+      "group": "inc ransom",
+      "victim": "Mantina Quarries and Mantina Concrete",
+      "normalized_name": "mantina quarries and mantina concrete",
+      "date": "2026-12-25T09:18:53.722074Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T15:04:24.650736+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T15:04:24.650736+00:00"
+    },
+    {
+      "id": "a727e0aa89c1ac44",
+      "group": "rhysida",
+      "victim": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad",
+      "normalized_name": "domar construction development ltd and inbar hotel yehud and arad",
+      "date": "2026-12-25T09:19:16.499358Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T15:04:24.650784+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T15:04:24.650784+00:00"
+    },
+    {
+      "id": "7a85b06fb693026c",
+      "group": "the cabal",
+      "victim": "Comcast - Sample",
+      "normalized_name": "comcast sample",
+      "date": "2026-12-25T09:19:18.639918Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T15:04:24.650831+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T15:04:24.650831+00:00"
     }
   ]
 }
