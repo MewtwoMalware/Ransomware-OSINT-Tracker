@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-24T20:39:30.890279+00:00
+**Last updated:** 2026-12-25T00:49:10.609644+00:00
 
 ## Overview
 
-- **Total unique victims:** 3279
-- **Total recorded claims:** 3279
+- **Total unique victims:** 3282
+- **Total recorded claims:** 3282
 - **Groups represented:** 114
 
 ## Victims by Ransomware Group
@@ -14,7 +14,7 @@
 | ---: | --- | ---: |
 | 1 | n0n | 597 |
 | 2 | the gentlemen | 297 |
-| 3 | bavacai | 292 |
+| 3 | bavacai | 293 |
 | 4 | qilin | 172 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 109 |
@@ -40,9 +40,9 @@
 | 26 | whitearmor | 26 |
 | 27 | orova | 26 |
 | 28 | emperador | 25 |
-| 29 | hyflock | 25 |
-| 30 | interlock | 24 |
-| 31 | vexy | 24 |
+| 29 | vexy | 25 |
+| 30 | hyflock | 25 |
+| 31 | interlock | 24 |
 | 32 | climax | 24 |
 | 33 | genesis | 23 |
 | 34 | space bears | 22 |
@@ -67,10 +67,10 @@
 | 53 | netrunner | 13 |
 | 54 | shard | 13 |
 | 55 | everstake | 12 |
-| 56 | majinahanashi | 12 |
-| 57 | redwire | 12 |
-| 58 | tempest | 12 |
-| 59 | falcon | 11 |
+| 56 | falcon | 12 |
+| 57 | majinahanashi | 12 |
+| 58 | redwire | 12 |
+| 59 | tempest | 12 |
 | 60 | krybit | 11 |
 | 61 | endzone | 11 |
 | 62 | lamashtu | 11 |
@@ -131,19 +131,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3279 |
+| claimed | 3282 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3279 |
+| Unknown | 3282 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3279 |
+| Unknown | 3282 |
 
 ---
 

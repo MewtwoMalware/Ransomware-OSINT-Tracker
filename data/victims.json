@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T20:39:30.877022+00:00",
+  "last_updated": "2026-12-25T00:49:10.500476+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -72357,6 +72357,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-24T20:39:30.876756+00:00"
+    },
+    {
+      "id": "aa77301c3b94b952",
+      "group": "bavacai",
+      "victim": "bawauag",
+      "normalized_name": "bawauag",
+      "date": "2026-12-24T23:20:09.926899Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T00:49:10.500218+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T00:49:10.500218+00:00"
+    },
+    {
+      "id": "954f40dd69c1b344",
+      "group": "falcon",
+      "victim": "AAR CORP",
+      "normalized_name": "aar",
+      "date": "2026-12-25T00:19:48.675399Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T00:49:10.500245+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T00:49:10.500245+00:00"
+    },
+    {
+      "id": "155ec6649f60c7d3",
+      "group": "vexy",
+      "victim": "UniNet",
+      "normalized_name": "uninet",
+      "date": "2026-12-25T00:20:16.335938Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-25T00:49:10.500272+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-25T00:49:10.500272+00:00"
     }
   ]
 }
