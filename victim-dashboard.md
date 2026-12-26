@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-26T00:36:28.781930+00:00
+**Last updated:** 2026-12-26T06:42:52.227892+00:00
 
 ## Overview
 
-- **Total unique victims:** 3332
-- **Total recorded claims:** 3332
+- **Total unique victims:** 3334
+- **Total recorded claims:** 3334
 - **Groups represented:** 116
 
 ## Victims by Ransomware Group
@@ -26,7 +26,7 @@
 | 12 | akira | 50 |
 | 13 | booba team | 49 |
 | 14 | play | 47 |
-| 15 | everest | 41 |
+| 15 | everest | 42 |
 | 16 | soul | 37 |
 | 17 | alduin | 36 |
 | 18 | m3rx | 35 |
@@ -42,9 +42,9 @@
 | 28 | orova | 26 |
 | 29 | vexy | 25 |
 | 30 | hyflock | 25 |
-| 31 | memory hole | 25 |
-| 32 | interlock | 24 |
-| 33 | climax | 24 |
+| 31 | climax | 25 |
+| 32 | memory hole | 25 |
+| 33 | interlock | 24 |
 | 34 | genesis | 23 |
 | 35 | space bears | 22 |
 | 36 | dark project | 21 |
@@ -133,19 +133,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3332 |
+| claimed | 3334 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3332 |
+| Unknown | 3334 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3332 |
+| Unknown | 3334 |
 
 ---
 

@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T00:36:28.781930+00:00",
-  "total_unique_victims": 3332,
-  "total_recorded_claims": 3332,
+  "last_updated": "2026-12-26T06:42:52.227892+00:00",
+  "total_unique_victims": 3334,
+  "total_recorded_claims": 3334,
   "total_groups": 116,
   "victims_by_group": {
     "n0n": 598,
@@ -18,7 +18,7 @@
     "akira": 50,
     "booba team": 49,
     "play": 47,
-    "everest": 41,
+    "everest": 42,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
@@ -34,9 +34,9 @@
     "orova": 26,
     "vexy": 25,
     "hyflock": 25,
+    "climax": 25,
     "memory hole": 25,
     "interlock": 24,
-    "climax": 24,
     "genesis": 23,
     "space bears": 22,
     "dark project": 21,
@@ -122,12 +122,12 @@
     "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3332
+    "claimed": 3334
   },
   "victims_by_country": {
-    "Unknown": 3332
+    "Unknown": 3334
   },
   "victims_by_sector": {
-    "Unknown": 3332
+    "Unknown": 3334
   }
 }

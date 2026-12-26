@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T00:36:28.772576+00:00",
+  "last_updated": "2026-12-26T06:42:52.217884+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -73735,6 +73735,58 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-26T00:36:28.772378+00:00"
+    },
+    {
+      "id": "2668ea4116bd058a",
+      "group": "climax",
+      "victim": "Walconsultant",
+      "normalized_name": "walconsultant",
+      "date": "2026-12-26T01:18:32.923641Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T06:42:52.217612+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T06:42:52.217612+00:00"
+    },
+    {
+      "id": "91dbd5ff6245d769",
+      "group": "everest",
+      "victim": "Hamilton Insurance Group",
+      "normalized_name": "hamilton insurance group",
+      "date": "2026-12-26T02:20:35.911275Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T06:42:52.217634+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T06:42:52.217634+00:00"
     }
   ]
 }
