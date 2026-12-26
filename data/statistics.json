@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25T20:34:06.497803+00:00",
-  "total_unique_victims": 3331,
-  "total_recorded_claims": 3331,
+  "last_updated": "2026-12-26T00:36:28.781930+00:00",
+  "total_unique_victims": 3332,
+  "total_recorded_claims": 3332,
   "total_groups": 116,
   "victims_by_group": {
     "n0n": 598,
@@ -104,6 +104,7 @@
     "run some wares": 2,
     "money message": 2,
     "paradox": 2,
+    "ammit": 2,
     "rooklocker": 2,
     "dragonforce": 1,
     "destello": 1,
@@ -118,16 +119,15 @@
     "sub-rosa": 1,
     "takeover": 1,
     "ivy glimmer": 1,
-    "abyss-data": 1,
-    "ammit": 1
+    "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3331
+    "claimed": 3332
   },
   "victims_by_country": {
-    "Unknown": 3331
+    "Unknown": 3332
   },
   "victims_by_sector": {
-    "Unknown": 3331
+    "Unknown": 3332
   }
 }

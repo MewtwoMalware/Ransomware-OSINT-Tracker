@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-25T20:34:06.497803+00:00
+**Last updated:** 2026-12-26T00:36:28.781930+00:00
 
 ## Overview
 
-- **Total unique victims:** 3331
-- **Total recorded claims:** 3331
+- **Total unique victims:** 3332
+- **Total recorded claims:** 3332
 - **Groups represented:** 116
 
 ## Victims by Ransomware Group
@@ -112,40 +112,40 @@
 | 98 | run some wares | 2 |
 | 99 | money message | 2 |
 | 100 | paradox | 2 |
-| 101 | rooklocker | 2 |
-| 102 | dragonforce | 1 |
-| 103 | destello | 1 |
-| 104 | daixin | 1 |
-| 105 | crypto24 | 1 |
-| 106 | fulcrumsec | 1 |
-| 107 | secp0 | 1 |
-| 108 | eraleign (apt73) | 1 |
-| 109 | clop | 1 |
-| 110 | securotrop | 1 |
-| 111 | onslaught | 1 |
-| 112 | sub-rosa | 1 |
-| 113 | takeover | 1 |
-| 114 | ivy glimmer | 1 |
-| 115 | abyss-data | 1 |
-| 116 | ammit | 1 |
+| 101 | ammit | 2 |
+| 102 | rooklocker | 2 |
+| 103 | dragonforce | 1 |
+| 104 | destello | 1 |
+| 105 | daixin | 1 |
+| 106 | crypto24 | 1 |
+| 107 | fulcrumsec | 1 |
+| 108 | secp0 | 1 |
+| 109 | eraleign (apt73) | 1 |
+| 110 | clop | 1 |
+| 111 | securotrop | 1 |
+| 112 | onslaught | 1 |
+| 113 | sub-rosa | 1 |
+| 114 | takeover | 1 |
+| 115 | ivy glimmer | 1 |
+| 116 | abyss-data | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3331 |
+| claimed | 3332 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3331 |
+| Unknown | 3332 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3331 |
+| Unknown | 3332 |
 
 ---
 
