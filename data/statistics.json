@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T06:42:52.227892+00:00",
-  "total_unique_victims": 3334,
-  "total_recorded_claims": 3334,
+  "last_updated": "2026-12-26T13:46:49.462624+00:00",
+  "total_unique_victims": 3345,
+  "total_recorded_claims": 3345,
   "total_groups": 116,
   "victims_by_group": {
     "n0n": 598,
@@ -19,6 +19,7 @@
     "booba team": 49,
     "play": 47,
     "everest": 42,
+    "lockbit5": 37,
     "soul": 37,
     "alduin": 36,
     "m3rx": 35,
@@ -26,7 +27,6 @@
     "metaencryptor": 33,
     "pear": 32,
     "aoqin leaks": 32,
-    "lockbit5": 30,
     "safepay": 30,
     "inception": 28,
     "whitearmor": 27,
@@ -45,9 +45,9 @@
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
+    "sanguis": 17,
     "nightspire": 16,
     "curious worm": 16,
-    "sanguis": 16,
     "global secret group": 15,
     "iah647": 15,
     "payload": 14,
@@ -65,13 +65,13 @@
     "tempest": 12,
     "krybit": 11,
     "endzone": 11,
+    "takahashi": 11,
     "lamashtu": 11,
     "audit team": 10,
     "black x": 10,
     "gargona": 10,
     "deadlock": 9,
     "barracuda": 9,
-    "takahashi": 9,
     "kotik": 9,
     "bravox": 8,
     "silentvault": 8,
@@ -93,12 +93,12 @@
     "insomnia": 4,
     "kn0tt": 4,
     "chaos": 3,
+    "blackout": 3,
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
     "redact": 2,
     "beast": 2,
-    "blackout": 2,
     "black eris": 2,
     "black nevas": 2,
     "run some wares": 2,
@@ -122,12 +122,12 @@
     "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3334
+    "claimed": 3345
   },
   "victims_by_country": {
-    "Unknown": 3334
+    "Unknown": 3345
   },
   "victims_by_sector": {
-    "Unknown": 3334
+    "Unknown": 3345
   }
 }

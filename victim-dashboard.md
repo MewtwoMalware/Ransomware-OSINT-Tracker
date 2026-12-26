@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-26T06:42:52.227892+00:00
+**Last updated:** 2026-12-26T13:46:49.462624+00:00
 
 ## Overview
 
-- **Total unique victims:** 3334
-- **Total recorded claims:** 3334
+- **Total unique victims:** 3345
+- **Total recorded claims:** 3345
 - **Groups represented:** 116
 
 ## Victims by Ransomware Group
@@ -27,14 +27,14 @@
 | 13 | booba team | 49 |
 | 14 | play | 47 |
 | 15 | everest | 42 |
-| 16 | soul | 37 |
-| 17 | alduin | 36 |
-| 18 | m3rx | 35 |
-| 19 | aurora | 34 |
-| 20 | metaencryptor | 33 |
-| 21 | pear | 32 |
-| 22 | aoqin leaks | 32 |
-| 23 | lockbit5 | 30 |
+| 16 | lockbit5 | 37 |
+| 17 | soul | 37 |
+| 18 | alduin | 36 |
+| 19 | m3rx | 35 |
+| 20 | aurora | 34 |
+| 21 | metaencryptor | 33 |
+| 22 | pear | 32 |
+| 23 | aoqin leaks | 32 |
 | 24 | safepay | 30 |
 | 25 | inception | 28 |
 | 26 | whitearmor | 27 |
@@ -53,9 +53,9 @@
 | 39 | ven0m | 19 |
 | 40 | eclipse | 18 |
 | 41 | scarlettgroup | 18 |
-| 42 | nightspire | 16 |
-| 43 | curious worm | 16 |
-| 44 | sanguis | 16 |
+| 42 | sanguis | 17 |
+| 43 | nightspire | 16 |
+| 44 | curious worm | 16 |
 | 45 | global secret group | 15 |
 | 46 | iah647 | 15 |
 | 47 | payload | 14 |
@@ -73,13 +73,13 @@
 | 59 | tempest | 12 |
 | 60 | krybit | 11 |
 | 61 | endzone | 11 |
-| 62 | lamashtu | 11 |
-| 63 | audit team | 10 |
-| 64 | black x | 10 |
-| 65 | gargona | 10 |
-| 66 | deadlock | 9 |
-| 67 | barracuda | 9 |
-| 68 | takahashi | 9 |
+| 62 | takahashi | 11 |
+| 63 | lamashtu | 11 |
+| 64 | audit team | 10 |
+| 65 | black x | 10 |
+| 66 | gargona | 10 |
+| 67 | deadlock | 9 |
+| 68 | barracuda | 9 |
 | 69 | kotik | 9 |
 | 70 | bravox | 8 |
 | 71 | silentvault | 8 |
@@ -101,12 +101,12 @@
 | 87 | insomnia | 4 |
 | 88 | kn0tt | 4 |
 | 89 | chaos | 3 |
-| 90 | puppeteer | 3 |
-| 91 | termite | 3 |
-| 92 | ailock | 3 |
-| 93 | redact | 2 |
-| 94 | beast | 2 |
-| 95 | blackout | 2 |
+| 90 | blackout | 3 |
+| 91 | puppeteer | 3 |
+| 92 | termite | 3 |
+| 93 | ailock | 3 |
+| 94 | redact | 2 |
+| 95 | beast | 2 |
 | 96 | black eris | 2 |
 | 97 | black nevas | 2 |
 | 98 | run some wares | 2 |
@@ -133,19 +133,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3334 |
+| claimed | 3345 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3334 |
+| Unknown | 3345 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3334 |
+| Unknown | 3345 |
 
 ---
 
