@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T18:39:32.354779+00:00",
+  "last_updated": "2026-12-26T22:27:14.568875+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -75711,6 +75711,136 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-26T18:39:32.354532+00:00"
+    },
+    {
+      "id": "2fe6def18045f080",
+      "group": "obsoft",
+      "victim": "Yonsei University",
+      "normalized_name": "yonsei university",
+      "date": "2026-12-26T21:19:32.637663Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T22:27:14.568418+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T22:27:14.568418+00:00"
+    },
+    {
+      "id": "7e6417386ffcbb34",
+      "group": "redwire",
+      "victim": "Blue KC",
+      "normalized_name": "blue kc",
+      "date": "2026-12-26T21:19:35.968724Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T22:27:14.568456+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T22:27:14.568456+00:00"
+    },
+    {
+      "id": "01cc1fc05b0e6eac",
+      "group": "redwire",
+      "victim": "Eating Recovery Center",
+      "normalized_name": "eating recovery center",
+      "date": "2026-12-26T21:19:37.044315Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T22:27:14.568512+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T22:27:14.568512+00:00"
+    },
+    {
+      "id": "40681b01463da597",
+      "group": "redwire",
+      "victim": "Blue Cross Blue Shield of North Dakota",
+      "normalized_name": "blue cross blue shield of north dakota",
+      "date": "2026-12-26T21:19:38.184453Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T22:27:14.568553+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T22:27:14.568553+00:00"
+    },
+    {
+      "id": "771e9ac32a5582e5",
+      "group": "osiris2026",
+      "victim": "Dosher Memorial Hospital",
+      "normalized_name": "dosher memorial hospital",
+      "date": "2026-12-26T22:21:16.474898Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-26T22:27:14.568605+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-26T22:27:14.568605+00:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T18:39:32.368243+00:00",
-  "total_unique_victims": 3408,
-  "total_recorded_claims": 3408,
+  "last_updated": "2026-12-26T22:27:14.589218+00:00",
+  "total_unique_victims": 3413,
+  "total_recorded_claims": 3413,
   "total_groups": 118,
   "victims_by_group": {
     "n0n": 598,
@@ -34,11 +34,11 @@
     "emperador": 26,
     "hyflock": 26,
     "orova": 26,
+    "redwire": 26,
     "vexy": 25,
     "climax": 25,
     "memory hole": 25,
     "genesis": 23,
-    "redwire": 23,
     "space bears": 22,
     "dark project": 21,
     "ransomhouse": 20,
@@ -48,10 +48,10 @@
     "silentvault": 17,
     "sanguis": 17,
     "nightspire": 16,
+    "obsoft": 16,
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
-    "obsoft": 15,
     "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
@@ -76,11 +76,11 @@
     "barracuda": 9,
     "kotik": 9,
     "bravox": 8,
+    "osiris2026": 8,
     "h4x0r laab": 8,
     "direwolf": 7,
     "shiba": 7,
     "panzer": 7,
-    "osiris2026": 7,
     "the cabal": 7,
     "spirals": 7,
     "x corp": 7,
@@ -124,12 +124,12 @@
     "abyss-data": 1
   },
   "victims_by_status": {
-    "claimed": 3408
+    "claimed": 3413
   },
   "victims_by_country": {
-    "Unknown": 3408
+    "Unknown": 3413
   },
   "victims_by_sector": {
-    "Unknown": 3408
+    "Unknown": 3413
   }
 }

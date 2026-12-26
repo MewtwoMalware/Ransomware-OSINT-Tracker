@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-26T18:39:32.368243+00:00
+**Last updated:** 2026-12-26T22:27:14.589218+00:00
 
 ## Overview
 
-- **Total unique victims:** 3408
-- **Total recorded claims:** 3408
+- **Total unique victims:** 3413
+- **Total recorded claims:** 3413
 - **Groups represented:** 118
 
 ## Victims by Ransomware Group
@@ -42,11 +42,11 @@
 | 28 | emperador | 26 |
 | 29 | hyflock | 26 |
 | 30 | orova | 26 |
-| 31 | vexy | 25 |
-| 32 | climax | 25 |
-| 33 | memory hole | 25 |
-| 34 | genesis | 23 |
-| 35 | redwire | 23 |
+| 31 | redwire | 26 |
+| 32 | vexy | 25 |
+| 33 | climax | 25 |
+| 34 | memory hole | 25 |
+| 35 | genesis | 23 |
 | 36 | space bears | 22 |
 | 37 | dark project | 21 |
 | 38 | ransomhouse | 20 |
@@ -56,10 +56,10 @@
 | 42 | silentvault | 17 |
 | 43 | sanguis | 17 |
 | 44 | nightspire | 16 |
-| 45 | curious worm | 16 |
-| 46 | global secret group | 15 |
-| 47 | iah647 | 15 |
-| 48 | obsoft | 15 |
+| 45 | obsoft | 16 |
+| 46 | curious worm | 16 |
+| 47 | global secret group | 15 |
+| 48 | iah647 | 15 |
 | 49 | payload | 14 |
 | 50 | gorgona | 14 |
 | 51 | payoutsking | 13 |
@@ -84,11 +84,11 @@
 | 70 | barracuda | 9 |
 | 71 | kotik | 9 |
 | 72 | bravox | 8 |
-| 73 | h4x0r laab | 8 |
-| 74 | direwolf | 7 |
-| 75 | shiba | 7 |
-| 76 | panzer | 7 |
-| 77 | osiris2026 | 7 |
+| 73 | osiris2026 | 8 |
+| 74 | h4x0r laab | 8 |
+| 75 | direwolf | 7 |
+| 76 | shiba | 7 |
+| 77 | panzer | 7 |
 | 78 | the cabal | 7 |
 | 79 | spirals | 7 |
 | 80 | x corp | 7 |
@@ -135,19 +135,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3408 |
+| claimed | 3413 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3408 |
+| Unknown | 3413 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3408 |
+| Unknown | 3413 |
 
 ---
 
