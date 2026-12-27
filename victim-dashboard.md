@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-27T15:32:39.020147+00:00
+**Last updated:** 2026-12-27T20:04:51.834464+00:00
 
 ## Overview
 
-- **Total unique victims:** 3461
-- **Total recorded claims:** 3461
+- **Total unique victims:** 3463
+- **Total recorded claims:** 3463
 - **Groups represented:** 125
 
 ## Victims by Ransomware Group
@@ -18,7 +18,7 @@
 | 4 | qilin | 190 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 112 |
-| 7 | rhysida | 74 |
+| 7 | rhysida | 75 |
 | 8 | vortex | 68 |
 | 9 | brain cipher | 67 |
 | 10 | leakeddata | 54 |
@@ -82,9 +82,9 @@
 | 68 | gargona | 10 |
 | 69 | gunra | 10 |
 | 70 | deadlock | 9 |
-| 71 | barracuda | 9 |
-| 72 | kotik | 9 |
-| 73 | bravox | 8 |
+| 71 | bravox | 9 |
+| 72 | barracuda | 9 |
+| 73 | kotik | 9 |
 | 74 | osiris2026 | 8 |
 | 75 | h4x0r laab | 8 |
 | 76 | mimori | 8 |
@@ -142,19 +142,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3461 |
+| claimed | 3463 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3461 |
+| Unknown | 3463 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3461 |
+| Unknown | 3463 |
 
 ---
 

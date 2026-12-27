@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:32:38.999136+00:00",
+  "last_updated": "2026-12-27T20:04:51.820142+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -77089,6 +77089,58 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-27T15:32:38.998879+00:00"
+    },
+    {
+      "id": "7198bafe6bfaa299",
+      "group": "rhysida",
+      "victim": "Bedford Swan Hotel and Thermal Spa",
+      "normalized_name": "bedford swan hotel and thermal spa",
+      "date": "2026-12-27T17:15:07.905531Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-27T20:04:51.819909+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-27T20:04:51.819909+00:00"
+    },
+    {
+      "id": "2f19a0335b7e45fa",
+      "group": "bravox",
+      "victim": "All K Dental Group of Menifee 🇺🇸",
+      "normalized_name": "all k dental group of menifee ",
+      "date": "2026-12-27T19:14:59.598688Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-27T20:04:51.819945+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-27T20:04:51.819945+00:00"
     }
   ]
 }
