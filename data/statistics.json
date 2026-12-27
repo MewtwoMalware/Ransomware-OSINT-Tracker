@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26T22:27:14.589218+00:00",
-  "total_unique_victims": 3413,
-  "total_recorded_claims": 3413,
-  "total_groups": 118,
+  "last_updated": "2026-12-27T01:49:14.361628+00:00",
+  "total_unique_victims": 3446,
+  "total_recorded_claims": 3446,
+  "total_groups": 124,
   "victims_by_group": {
     "n0n": 598,
     "the gentlemen": 309,
@@ -29,8 +29,8 @@
     "pear": 32,
     "aoqin leaks": 32,
     "interlock": 28,
+    "whitearmor": 28,
     "inception": 28,
-    "whitearmor": 27,
     "emperador": 26,
     "hyflock": 26,
     "orova": 26,
@@ -45,6 +45,7 @@
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
+    "payload": 17,
     "silentvault": 17,
     "sanguis": 17,
     "nightspire": 16,
@@ -52,7 +53,6 @@
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
-    "payload": 14,
     "gorgona": 14,
     "payoutsking": 13,
     "wallstreet": 13,
@@ -60,6 +60,7 @@
     "anubis": 13,
     "netrunner": 13,
     "shard": 13,
+    "exodus": 13,
     "everstake": 12,
     "falcon": 12,
     "majinahanashi": 12,
@@ -84,6 +85,7 @@
     "the cabal": 7,
     "spirals": 7,
     "x corp": 7,
+    "vantacore": 7,
     "doommageddon": 6,
     "handsome boy hacking club": 5,
     "azur group": 5,
@@ -95,11 +97,13 @@
     "black nevas": 4,
     "kn0tt": 4,
     "nitrogen": 4,
+    "team13": 4,
     "chaos": 3,
     "blackout": 3,
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
+    "exfs team": 3,
     "redact": 2,
     "beast": 2,
     "black eris": 2,
@@ -121,15 +125,17 @@
     "onslaught": 1,
     "sub-rosa": 1,
     "ivy glimmer": 1,
-    "abyss-data": 1
+    "abyss-data": 1,
+    "rx00rx": 1,
+    "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3413
+    "claimed": 3446
   },
   "victims_by_country": {
-    "Unknown": 3413
+    "Unknown": 3446
   },
   "victims_by_sector": {
-    "Unknown": 3413
+    "Unknown": 3446
   }
 }
