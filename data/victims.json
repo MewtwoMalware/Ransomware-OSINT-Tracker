@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T23:55:25.939751+00:00",
+  "last_updated": "2026-12-28T05:13:49.087170+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -77141,6 +77141,552 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-27T20:04:51.819945+00:00"
+    },
+    {
+      "id": "7827ded1806303c6",
+      "group": "the gentlemen",
+      "victim": "AGB Ingeniería",
+      "normalized_name": "agb ingeniería",
+      "date": "2026-12-28T00:25:26.839316Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086325+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086325+00:00"
+    },
+    {
+      "id": "4606b522d329d7b5",
+      "group": "the gentlemen",
+      "victim": "Apunto Reformas",
+      "normalized_name": "apunto reformas",
+      "date": "2026-12-28T00:25:27.949877Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086354+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086354+00:00"
+    },
+    {
+      "id": "ac3e639214df5368",
+      "group": "the gentlemen",
+      "victim": "Abaco Systems",
+      "normalized_name": "abaco systems",
+      "date": "2026-12-28T00:25:28.975812Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086383+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086383+00:00"
+    },
+    {
+      "id": "ec57d952e6ec9195",
+      "group": "the gentlemen",
+      "victim": "Sagrada Família",
+      "normalized_name": "sagrada família",
+      "date": "2026-12-28T00:36:30.517652Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086412+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086412+00:00"
+    },
+    {
+      "id": "8d1294025080a415",
+      "group": "the gentlemen",
+      "victim": "Teadit North America",
+      "normalized_name": "teadit north america",
+      "date": "2026-12-28T00:36:31.554018Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086441+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086441+00:00"
+    },
+    {
+      "id": "eec2f5b3845e4a07",
+      "group": "inc ransom",
+      "victim": "GC Biopharma",
+      "normalized_name": "gc biopharma",
+      "date": "2026-12-28T02:15:27.482157Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086470+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086470+00:00"
+    },
+    {
+      "id": "b073d14d4dd1abab",
+      "group": "n0n",
+      "victim": "Alliant Health Plans",
+      "normalized_name": "alliant health plans",
+      "date": "2026-12-28T03:16:03.729123Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086498+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086498+00:00"
+    },
+    {
+      "id": "9b4e3cea21c1d29a",
+      "group": "n0n",
+      "victim": "AvMed",
+      "normalized_name": "avmed",
+      "date": "2026-12-28T03:16:04.801529Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086524+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086524+00:00"
+    },
+    {
+      "id": "4865b67c5aab8ff7",
+      "group": "n0n",
+      "victim": "Abbott Northwestern Hospital",
+      "normalized_name": "abbott northwestern hospital",
+      "date": "2026-12-28T03:16:05.844248Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086551+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086551+00:00"
+    },
+    {
+      "id": "c5ba52b358d031f9",
+      "group": "n0n",
+      "victim": "Antidote Health Plan of Arizona",
+      "normalized_name": "antidote health plan of arizona",
+      "date": "2026-12-28T03:16:06.960526Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086584+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086584+00:00"
+    },
+    {
+      "id": "7d7cf40a119602b4",
+      "group": "n0n",
+      "victim": "CentraState Healthcare System",
+      "normalized_name": "centrastate healthcare system",
+      "date": "2026-12-28T03:16:08.021040Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086613+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086613+00:00"
+    },
+    {
+      "id": "f55229c915476717",
+      "group": "n0n",
+      "victim": "Med Center Health",
+      "normalized_name": "med center health",
+      "date": "2026-12-28T03:16:09.040291Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086641+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086641+00:00"
+    },
+    {
+      "id": "7de24af9377e85ba",
+      "group": "n0n",
+      "victim": "St. Elizabeth Healthcare",
+      "normalized_name": "st elizabeth healthcare",
+      "date": "2026-12-28T03:16:10.062645Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086671+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086671+00:00"
+    },
+    {
+      "id": "ce00940e151635e4",
+      "group": "n0n",
+      "victim": "BIG direkt gesund (Actimonda BKK)",
+      "normalized_name": "big direkt gesund actimonda bkk",
+      "date": "2026-12-28T03:16:16.262622Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086701+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086701+00:00"
+    },
+    {
+      "id": "3439ca5d6642c8a9",
+      "group": "n0n",
+      "victim": "AG Insurance",
+      "normalized_name": "ag insurance",
+      "date": "2026-12-28T03:16:17.289809Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086731+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086731+00:00"
+    },
+    {
+      "id": "b0295198155d7504",
+      "group": "n0n",
+      "victim": "Geisinger",
+      "normalized_name": "geisinger",
+      "date": "2026-12-28T03:16:18.284559Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086757+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086757+00:00"
+    },
+    {
+      "id": "bd3c88db7e78d058",
+      "group": "n0n",
+      "victim": "Hospital Italiano de Buenos Aires",
+      "normalized_name": "hospital italiano de buenos aires",
+      "date": "2026-12-28T03:16:19.364174Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086784+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086784+00:00"
+    },
+    {
+      "id": "79bbb20adc7e06ad",
+      "group": "n0n",
+      "victim": "AAA Northeast",
+      "normalized_name": "aaa northeast",
+      "date": "2026-12-28T03:16:20.376929Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086812+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086812+00:00"
+    },
+    {
+      "id": "c73963ca38575719",
+      "group": "n0n",
+      "victim": "Addington Hospital",
+      "normalized_name": "addington hospital",
+      "date": "2026-12-28T03:16:21.477770Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086838+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086838+00:00"
+    },
+    {
+      "id": "7c02eecef3c3ffa2",
+      "group": "n0n",
+      "victim": "Hospital Adventista de Belém",
+      "normalized_name": "hospital adventista de belém",
+      "date": "2026-12-28T03:16:22.492118Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086869+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086869+00:00"
+    },
+    {
+      "id": "ed0e4acd1053df9b",
+      "group": "n0n",
+      "victim": "175 Hospital",
+      "normalized_name": "175 hospital",
+      "date": "2026-12-28T03:16:23.560557Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T05:13:49.086899+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T05:13:49.086899+00:00"
     }
   ]
 }
