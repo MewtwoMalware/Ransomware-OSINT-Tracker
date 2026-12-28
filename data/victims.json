@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T05:13:49.087170+00:00",
+  "last_updated": "2026-12-28T14:28:50.446685+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -77687,6 +77687,214 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-28T05:13:49.086899+00:00"
+    },
+    {
+      "id": "c2302ae25b1f18ba",
+      "group": "payload",
+      "victim": "QS Informatica",
+      "normalized_name": "qs informatica",
+      "date": "2026-12-28T12:15:23.898740Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446236+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446236+00:00"
+    },
+    {
+      "id": "47b90914f9c48f96",
+      "group": "redwire",
+      "victim": "CommonSpirit Health",
+      "normalized_name": "commonspirit health",
+      "date": "2026-12-28T12:15:26.708694Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446264+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446264+00:00"
+    },
+    {
+      "id": "d14d97003fc18bfc",
+      "group": "payload",
+      "victim": "REMASA",
+      "normalized_name": "remasa",
+      "date": "2026-12-28T13:15:38.621395Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446291+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446291+00:00"
+    },
+    {
+      "id": "f6843937fb9dab29",
+      "group": "payload",
+      "victim": "Silbersiepe Immobilien",
+      "normalized_name": "silbersiepe immobilien",
+      "date": "2026-12-28T13:15:39.674970Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446326+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446326+00:00"
+    },
+    {
+      "id": "358cdd72b26569f8",
+      "group": "payload",
+      "victim": "NIPAL",
+      "normalized_name": "nipal",
+      "date": "2026-12-28T13:15:40.665503Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446353+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446353+00:00"
+    },
+    {
+      "id": "5791b669dc6c463d",
+      "group": "payload",
+      "victim": "BMB Gesellschaft für Materialprüfung mbH",
+      "normalized_name": "bmb gesellschaft für materialprüfung mbh",
+      "date": "2026-12-28T13:15:41.657746Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446384+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446384+00:00"
+    },
+    {
+      "id": "7cf2b7fbbb3b1a9e",
+      "group": "osiris2026",
+      "victim": "Burns & Bynum",
+      "normalized_name": "burns bynum",
+      "date": "2026-12-28T14:19:22.812655Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446416+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446416+00:00"
+    },
+    {
+      "id": "2755ae96fe320e0a",
+      "group": "whitearmor",
+      "victim": "Klinikk Hausken",
+      "normalized_name": "klinikk hausken",
+      "date": "2026-12-28T14:19:28.051872Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-28T14:28:50.446445+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-28T14:28:50.446445+00:00"
     }
   ]
 }

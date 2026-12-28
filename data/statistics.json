@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28T05:13:49.101370+00:00",
-  "total_unique_victims": 3484,
-  "total_recorded_claims": 3484,
+  "last_updated": "2026-12-28T14:28:50.464268+00:00",
+  "total_unique_victims": 3492,
+  "total_recorded_claims": 3492,
   "total_groups": 125,
   "victims_by_group": {
     "n0n": 613,
@@ -28,24 +28,24 @@
     "metaencryptor": 33,
     "pear": 32,
     "aoqin leaks": 32,
+    "whitearmor": 29,
     "interlock": 28,
-    "whitearmor": 28,
     "inception": 28,
     "emperador": 27,
+    "redwire": 27,
     "hyflock": 26,
     "orova": 26,
-    "redwire": 26,
     "vexy": 25,
     "climax": 25,
     "memory hole": 25,
     "genesis": 23,
+    "payload": 22,
     "space bears": 22,
     "dark project": 21,
     "ransomhouse": 20,
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
-    "payload": 17,
     "silentvault": 17,
     "sanguis": 17,
     "nightspire": 16,
@@ -76,8 +76,8 @@
     "deadlock": 9,
     "bravox": 9,
     "barracuda": 9,
+    "osiris2026": 9,
     "kotik": 9,
-    "osiris2026": 8,
     "h4x0r laab": 8,
     "mimori": 8,
     "direwolf": 7,
@@ -131,12 +131,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3484
+    "claimed": 3492
   },
   "victims_by_country": {
-    "Unknown": 3484
+    "Unknown": 3492
   },
   "victims_by_sector": {
-    "Unknown": 3484
+    "Unknown": 3492
   }
 }

@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-28T05:13:49.101370+00:00
+**Last updated:** 2026-12-28T14:28:50.464268+00:00
 
 ## Overview
 
-- **Total unique victims:** 3484
-- **Total recorded claims:** 3484
+- **Total unique victims:** 3492
+- **Total recorded claims:** 3492
 - **Groups represented:** 125
 
 ## Victims by Ransomware Group
@@ -36,24 +36,24 @@
 | 22 | metaencryptor | 33 |
 | 23 | pear | 32 |
 | 24 | aoqin leaks | 32 |
-| 25 | interlock | 28 |
-| 26 | whitearmor | 28 |
+| 25 | whitearmor | 29 |
+| 26 | interlock | 28 |
 | 27 | inception | 28 |
 | 28 | emperador | 27 |
-| 29 | hyflock | 26 |
-| 30 | orova | 26 |
-| 31 | redwire | 26 |
+| 29 | redwire | 27 |
+| 30 | hyflock | 26 |
+| 31 | orova | 26 |
 | 32 | vexy | 25 |
 | 33 | climax | 25 |
 | 34 | memory hole | 25 |
 | 35 | genesis | 23 |
-| 36 | space bears | 22 |
-| 37 | dark project | 21 |
-| 38 | ransomhouse | 20 |
-| 39 | ven0m | 19 |
-| 40 | eclipse | 18 |
-| 41 | scarlettgroup | 18 |
-| 42 | payload | 17 |
+| 36 | payload | 22 |
+| 37 | space bears | 22 |
+| 38 | dark project | 21 |
+| 39 | ransomhouse | 20 |
+| 40 | ven0m | 19 |
+| 41 | eclipse | 18 |
+| 42 | scarlettgroup | 18 |
 | 43 | silentvault | 17 |
 | 44 | sanguis | 17 |
 | 45 | nightspire | 16 |
@@ -84,8 +84,8 @@
 | 70 | deadlock | 9 |
 | 71 | bravox | 9 |
 | 72 | barracuda | 9 |
-| 73 | kotik | 9 |
-| 74 | osiris2026 | 8 |
+| 73 | osiris2026 | 9 |
+| 74 | kotik | 9 |
 | 75 | h4x0r laab | 8 |
 | 76 | mimori | 8 |
 | 77 | direwolf | 7 |
@@ -142,19 +142,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3484 |
+| claimed | 3492 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3484 |
+| Unknown | 3492 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3484 |
+| Unknown | 3492 |
 
 ---
 
