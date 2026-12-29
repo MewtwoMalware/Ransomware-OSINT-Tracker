@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-29T06:32:03.771264+00:00",
-  "total_unique_victims": 3540,
-  "total_recorded_claims": 3540,
+  "last_updated": "2026-12-29T15:28:06.687030+00:00",
+  "total_unique_victims": 3556,
+  "total_recorded_claims": 3556,
   "total_groups": 127,
   "victims_by_group": {
-    "n0n": 620,
+    "n0n": 626,
     "the gentlemen": 322,
     "bavacai": 294,
-    "qilin": 191,
+    "qilin": 194,
     "2027 dataleaks": 146,
     "inc ransom": 113,
-    "rhysida": 75,
+    "rhysida": 76,
     "brain cipher": 68,
     "vortex": 68,
     "leakeddata": 54,
@@ -30,8 +30,8 @@
     "aoqin leaks": 32,
     "whitearmor": 29,
     "interlock": 28,
+    "emperador": 28,
     "inception": 28,
-    "emperador": 27,
     "hyflock": 27,
     "redwire": 27,
     "orova": 26,
@@ -39,27 +39,27 @@
     "climax": 25,
     "memory hole": 25,
     "genesis": 23,
+    "wasp": 23,
     "payload": 22,
     "space bears": 22,
     "dark project": 21,
-    "wasp": 21,
     "ransomhouse": 20,
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
+    "sanguis": 18,
     "silentvault": 17,
-    "sanguis": 17,
     "nightspire": 16,
     "obsoft": 16,
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
+    "falcon": 14,
     "gorgona": 14,
     "payoutsking": 13,
     "wallstreet": 13,
     "everstake": 13,
     "byod": 13,
-    "falcon": 13,
     "anubis": 13,
     "netrunner": 13,
     "shard": 13,
@@ -89,9 +89,9 @@
     "x corp": 7,
     "vantacore": 7,
     "doommageddon": 6,
+    "syntax": 6,
     "handsome boy hacking club": 5,
     "azur group": 5,
-    "syntax": 5,
     "leaknet": 4,
     "cloak": 4,
     "morpheus": 4,
@@ -133,12 +133,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3540
+    "claimed": 3556
   },
   "victims_by_country": {
-    "Unknown": 3540
+    "Unknown": 3556
   },
   "victims_by_sector": {
-    "Unknown": 3540
+    "Unknown": 3556
   }
 }

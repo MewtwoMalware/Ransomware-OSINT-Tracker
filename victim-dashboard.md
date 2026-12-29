@@ -1,24 +1,24 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-29T06:32:03.771264+00:00
+**Last updated:** 2026-12-29T15:28:06.687030+00:00
 
 ## Overview
 
-- **Total unique victims:** 3540
-- **Total recorded claims:** 3540
+- **Total unique victims:** 3556
+- **Total recorded claims:** 3556
 - **Groups represented:** 127
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 620 |
+| 1 | n0n | 626 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
-| 4 | qilin | 191 |
+| 4 | qilin | 194 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 113 |
-| 7 | rhysida | 75 |
+| 7 | rhysida | 76 |
 | 8 | brain cipher | 68 |
 | 9 | vortex | 68 |
 | 10 | leakeddata | 54 |
@@ -38,8 +38,8 @@
 | 24 | aoqin leaks | 32 |
 | 25 | whitearmor | 29 |
 | 26 | interlock | 28 |
-| 27 | inception | 28 |
-| 28 | emperador | 27 |
+| 27 | emperador | 28 |
+| 28 | inception | 28 |
 | 29 | hyflock | 27 |
 | 30 | redwire | 27 |
 | 31 | orova | 26 |
@@ -47,27 +47,27 @@
 | 33 | climax | 25 |
 | 34 | memory hole | 25 |
 | 35 | genesis | 23 |
-| 36 | payload | 22 |
-| 37 | space bears | 22 |
-| 38 | dark project | 21 |
-| 39 | wasp | 21 |
+| 36 | wasp | 23 |
+| 37 | payload | 22 |
+| 38 | space bears | 22 |
+| 39 | dark project | 21 |
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
 | 42 | eclipse | 18 |
 | 43 | scarlettgroup | 18 |
-| 44 | silentvault | 17 |
-| 45 | sanguis | 17 |
+| 44 | sanguis | 18 |
+| 45 | silentvault | 17 |
 | 46 | nightspire | 16 |
 | 47 | obsoft | 16 |
 | 48 | curious worm | 16 |
 | 49 | global secret group | 15 |
 | 50 | iah647 | 15 |
-| 51 | gorgona | 14 |
-| 52 | payoutsking | 13 |
-| 53 | wallstreet | 13 |
-| 54 | everstake | 13 |
-| 55 | byod | 13 |
-| 56 | falcon | 13 |
+| 51 | falcon | 14 |
+| 52 | gorgona | 14 |
+| 53 | payoutsking | 13 |
+| 54 | wallstreet | 13 |
+| 55 | everstake | 13 |
+| 56 | byod | 13 |
 | 57 | anubis | 13 |
 | 58 | netrunner | 13 |
 | 59 | shard | 13 |
@@ -97,9 +97,9 @@
 | 83 | x corp | 7 |
 | 84 | vantacore | 7 |
 | 85 | doommageddon | 6 |
-| 86 | handsome boy hacking club | 5 |
-| 87 | azur group | 5 |
-| 88 | syntax | 5 |
+| 86 | syntax | 6 |
+| 87 | handsome boy hacking club | 5 |
+| 88 | azur group | 5 |
 | 89 | leaknet | 4 |
 | 90 | cloak | 4 |
 | 91 | morpheus | 4 |
@@ -144,19 +144,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3540 |
+| claimed | 3556 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3540 |
+| Unknown | 3556 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3540 |
+| Unknown | 3556 |
 
 ---
 
