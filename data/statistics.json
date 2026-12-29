@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-29T15:28:06.687030+00:00",
-  "total_unique_victims": 3556,
-  "total_recorded_claims": 3556,
+  "last_updated": "2026-12-29T21:54:14.734210+00:00",
+  "total_unique_victims": 3569,
+  "total_recorded_claims": 3569,
   "total_groups": 127,
   "victims_by_group": {
     "n0n": 626,
     "the gentlemen": 322,
     "bavacai": 294,
-    "qilin": 194,
+    "qilin": 196,
     "2027 dataleaks": 146,
     "inc ransom": 113,
-    "rhysida": 76,
+    "rhysida": 78,
     "brain cipher": 68,
     "vortex": 68,
+    "booba team": 55,
     "leakeddata": 54,
     "play": 52,
     "pixelleaks": 52,
     "akira": 50,
     "safepay": 49,
-    "booba team": 49,
     "everest": 42,
     "lockbit5": 37,
     "soul": 37,
+    "alduin": 37,
     "m3rx": 36,
-    "alduin": 36,
     "aurora": 34,
     "metaencryptor": 33,
     "pear": 32,
@@ -48,9 +48,9 @@
     "eclipse": 18,
     "scarlettgroup": 18,
     "sanguis": 18,
+    "obsoft": 17,
     "silentvault": 17,
     "nightspire": 16,
-    "obsoft": 16,
     "curious worm": 16,
     "global secret group": 15,
     "iah647": 15,
@@ -79,10 +79,10 @@
     "barracuda": 9,
     "osiris2026": 9,
     "kotik": 9,
+    "shiba": 8,
     "h4x0r laab": 8,
     "mimori": 8,
     "direwolf": 7,
-    "shiba": 7,
     "panzer": 7,
     "the cabal": 7,
     "spirals": 7,
@@ -133,12 +133,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3556
+    "claimed": 3569
   },
   "victims_by_country": {
-    "Unknown": 3556
+    "Unknown": 3569
   },
   "victims_by_sector": {
-    "Unknown": 3556
+    "Unknown": 3569
   }
 }

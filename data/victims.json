@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T15:28:06.673008+00:00",
+  "last_updated": "2026-12-29T21:54:14.720176+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -79559,6 +79559,344 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-29T15:28:06.672776+00:00"
+    },
+    {
+      "id": "08a008e5ddcfa5df",
+      "group": "booba team",
+      "victim": "ELECTRONIC PROCESSING SERVICES LLC",
+      "normalized_name": "electronic processing services",
+      "date": "2026-12-29T16:15:04.519905Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719614+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719614+00:00"
+    },
+    {
+      "id": "612aa56592a8845d",
+      "group": "booba team",
+      "victim": "Galax Police Dept",
+      "normalized_name": "galax police dept",
+      "date": "2026-12-29T16:15:05.582381Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719644+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719644+00:00"
+    },
+    {
+      "id": "05a0720727808097",
+      "group": "booba team",
+      "victim": "Southwest Water Authority",
+      "normalized_name": "southwest water authority",
+      "date": "2026-12-29T16:15:06.684427Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719673+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719673+00:00"
+    },
+    {
+      "id": "cb77957405016fdd",
+      "group": "booba team",
+      "victim": "Greenwich House",
+      "normalized_name": "greenwich house",
+      "date": "2026-12-29T16:15:07.815692Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719700+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719700+00:00"
+    },
+    {
+      "id": "594b0378fd3b6e51",
+      "group": "booba team",
+      "victim": "Montview Boulevard Presbyterian Church",
+      "normalized_name": "montview boulevard presbyterian church",
+      "date": "2026-12-29T16:15:08.778581Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719728+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719728+00:00"
+    },
+    {
+      "id": "8dcb6e48fe2ac201",
+      "group": "shiba",
+      "victim": "Dalian BJB Infotech Co",
+      "normalized_name": "dalian bjb infotech",
+      "date": "2026-12-29T16:15:38.225361Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719762+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719762+00:00"
+    },
+    {
+      "id": "6c0ba2fa079a2869",
+      "group": "alduin",
+      "victim": "PLOMBIER.IN",
+      "normalized_name": "plombierin",
+      "date": "2026-12-29T17:15:40.114449Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719792+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719792+00:00"
+    },
+    {
+      "id": "53be1d6287c266f4",
+      "group": "booba team",
+      "victim": "Pinewood Inc",
+      "normalized_name": "pinewood",
+      "date": "2026-12-29T17:15:42.271821Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719818+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719818+00:00"
+    },
+    {
+      "id": "08b32c8b07c79fe2",
+      "group": "qilin",
+      "victim": "KENSTONE",
+      "normalized_name": "kenstone",
+      "date": "2026-12-29T18:20:07.380011Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719844+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719844+00:00"
+    },
+    {
+      "id": "e91940dd31f8028d",
+      "group": "rhysida",
+      "victim": "Quinault Indian Nation",
+      "normalized_name": "quinault indian nation",
+      "date": "2026-12-29T18:20:10.700458Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719870+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719870+00:00"
+    },
+    {
+      "id": "c1dae1e7a32a6130",
+      "group": "obsoft",
+      "victim": "Company #11www.**b*.com",
+      "normalized_name": "company 11wwwbcom",
+      "date": "2026-12-29T20:16:07.539661Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719898+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719898+00:00"
+    },
+    {
+      "id": "813871aaab36ecc5",
+      "group": "qilin",
+      "victim": "Vertex",
+      "normalized_name": "vertex",
+      "date": "2026-12-29T21:15:48.562476Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719926+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719926+00:00"
+    },
+    {
+      "id": "37f55e51708c3be3",
+      "group": "rhysida",
+      "victim": "Greater Miami Convention & Visitors Bureau",
+      "normalized_name": "greater miami convention visitors bureau",
+      "date": "2026-12-29T21:15:51.514313Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-29T21:54:14.719956+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-29T21:54:14.719956+00:00"
     }
   ]
 }

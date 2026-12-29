@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-29T15:28:06.687030+00:00
+**Last updated:** 2026-12-29T21:54:14.734210+00:00
 
 ## Overview
 
-- **Total unique victims:** 3556
-- **Total recorded claims:** 3556
+- **Total unique victims:** 3569
+- **Total recorded claims:** 3569
 - **Groups represented:** 127
 
 ## Victims by Ransomware Group
@@ -15,23 +15,23 @@
 | 1 | n0n | 626 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
-| 4 | qilin | 194 |
+| 4 | qilin | 196 |
 | 5 | 2027 dataleaks | 146 |
 | 6 | inc ransom | 113 |
-| 7 | rhysida | 76 |
+| 7 | rhysida | 78 |
 | 8 | brain cipher | 68 |
 | 9 | vortex | 68 |
-| 10 | leakeddata | 54 |
-| 11 | play | 52 |
-| 12 | pixelleaks | 52 |
-| 13 | akira | 50 |
-| 14 | safepay | 49 |
-| 15 | booba team | 49 |
+| 10 | booba team | 55 |
+| 11 | leakeddata | 54 |
+| 12 | play | 52 |
+| 13 | pixelleaks | 52 |
+| 14 | akira | 50 |
+| 15 | safepay | 49 |
 | 16 | everest | 42 |
 | 17 | lockbit5 | 37 |
 | 18 | soul | 37 |
-| 19 | m3rx | 36 |
-| 20 | alduin | 36 |
+| 19 | alduin | 37 |
+| 20 | m3rx | 36 |
 | 21 | aurora | 34 |
 | 22 | metaencryptor | 33 |
 | 23 | pear | 32 |
@@ -56,9 +56,9 @@
 | 42 | eclipse | 18 |
 | 43 | scarlettgroup | 18 |
 | 44 | sanguis | 18 |
-| 45 | silentvault | 17 |
-| 46 | nightspire | 16 |
-| 47 | obsoft | 16 |
+| 45 | obsoft | 17 |
+| 46 | silentvault | 17 |
+| 47 | nightspire | 16 |
 | 48 | curious worm | 16 |
 | 49 | global secret group | 15 |
 | 50 | iah647 | 15 |
@@ -87,10 +87,10 @@
 | 73 | barracuda | 9 |
 | 74 | osiris2026 | 9 |
 | 75 | kotik | 9 |
-| 76 | h4x0r laab | 8 |
-| 77 | mimori | 8 |
-| 78 | direwolf | 7 |
-| 79 | shiba | 7 |
+| 76 | shiba | 8 |
+| 77 | h4x0r laab | 8 |
+| 78 | mimori | 8 |
+| 79 | direwolf | 7 |
 | 80 | panzer | 7 |
 | 81 | the cabal | 7 |
 | 82 | spirals | 7 |
@@ -144,19 +144,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3556 |
+| claimed | 3569 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3556 |
+| Unknown | 3569 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3556 |
+| Unknown | 3569 |
 
 ---
 
