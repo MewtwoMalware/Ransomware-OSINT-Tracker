@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-28T23:56:13.724925+00:00",
-  "total_unique_victims": 3532,
-  "total_recorded_claims": 3532,
+  "last_updated": "2026-12-29T06:32:03.771264+00:00",
+  "total_unique_victims": 3540,
+  "total_recorded_claims": 3540,
   "total_groups": 127,
   "victims_by_group": {
-    "n0n": 613,
+    "n0n": 620,
     "the gentlemen": 322,
     "bavacai": 294,
     "qilin": 191,
@@ -42,8 +42,8 @@
     "payload": 22,
     "space bears": 22,
     "dark project": 21,
+    "wasp": 21,
     "ransomhouse": 20,
-    "wasp": 20,
     "ven0m": 19,
     "eclipse": 18,
     "scarlettgroup": 18,
@@ -133,12 +133,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3532
+    "claimed": 3540
   },
   "victims_by_country": {
-    "Unknown": 3532
+    "Unknown": 3540
   },
   "victims_by_sector": {
-    "Unknown": 3532
+    "Unknown": 3540
   }
 }

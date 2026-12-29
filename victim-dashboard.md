@@ -1,18 +1,18 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-28T23:56:13.724925+00:00
+**Last updated:** 2026-12-29T06:32:03.771264+00:00
 
 ## Overview
 
-- **Total unique victims:** 3532
-- **Total recorded claims:** 3532
+- **Total unique victims:** 3540
+- **Total recorded claims:** 3540
 - **Groups represented:** 127
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 613 |
+| 1 | n0n | 620 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
 | 4 | qilin | 191 |
@@ -50,8 +50,8 @@
 | 36 | payload | 22 |
 | 37 | space bears | 22 |
 | 38 | dark project | 21 |
-| 39 | ransomhouse | 20 |
-| 40 | wasp | 20 |
+| 39 | wasp | 21 |
+| 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
 | 42 | eclipse | 18 |
 | 43 | scarlettgroup | 18 |
@@ -144,19 +144,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3532 |
+| claimed | 3540 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3532 |
+| Unknown | 3540 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3532 |
+| Unknown | 3540 |
 
 ---
 
