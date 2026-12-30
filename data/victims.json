@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T20:12:03.850969+00:00",
+  "last_updated": "2026-12-30T22:54:30.245478+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -80833,6 +80833,58 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-30T20:12:03.850777+00:00"
+    },
+    {
+      "id": "90336aae141984f5",
+      "group": "rhysida",
+      "victim": "US Conec",
+      "normalized_name": "us conec",
+      "date": "2026-12-30T20:15:39.355835Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T22:54:30.245255+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T22:54:30.245255+00:00"
+    },
+    {
+      "id": "09591307fca59573",
+      "group": "brain cipher",
+      "victim": "arnamarketing.com",
+      "normalized_name": "arnamarketingcom",
+      "date": "2026-12-30T21:15:08.090787Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T22:54:30.245279+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T22:54:30.245279+00:00"
     }
   ]
 }

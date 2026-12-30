@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-30T20:12:03.872003+00:00
+**Last updated:** 2026-12-30T22:54:30.259832+00:00
 
 ## Overview
 
-- **Total unique victims:** 3605
-- **Total recorded claims:** 3605
+- **Total unique victims:** 3607
+- **Total recorded claims:** 3607
 - **Groups represented:** 129
 
 ## Victims by Ransomware Group
@@ -18,8 +18,8 @@
 | 4 | qilin | 201 |
 | 5 | 2027 dataleaks | 148 |
 | 6 | inc ransom | 113 |
-| 7 | rhysida | 79 |
-| 8 | brain cipher | 68 |
+| 7 | rhysida | 80 |
+| 8 | brain cipher | 69 |
 | 9 | vortex | 68 |
 | 10 | booba team | 55 |
 | 11 | leakeddata | 54 |
@@ -146,19 +146,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3605 |
+| claimed | 3607 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3605 |
+| Unknown | 3607 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3605 |
+| Unknown | 3607 |
 
 ---
 

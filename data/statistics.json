@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T20:12:03.872003+00:00",
-  "total_unique_victims": 3605,
-  "total_recorded_claims": 3605,
+  "last_updated": "2026-12-30T22:54:30.259832+00:00",
+  "total_unique_victims": 3607,
+  "total_recorded_claims": 3607,
   "total_groups": 129,
   "victims_by_group": {
     "n0n": 631,
@@ -10,8 +10,8 @@
     "qilin": 201,
     "2027 dataleaks": 148,
     "inc ransom": 113,
-    "rhysida": 79,
-    "brain cipher": 68,
+    "rhysida": 80,
+    "brain cipher": 69,
     "vortex": 68,
     "booba team": 55,
     "leakeddata": 54,
@@ -135,12 +135,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3605
+    "claimed": 3607
   },
   "victims_by_country": {
-    "Unknown": 3605
+    "Unknown": 3607
   },
   "victims_by_sector": {
-    "Unknown": 3605
+    "Unknown": 3607
   }
 }
