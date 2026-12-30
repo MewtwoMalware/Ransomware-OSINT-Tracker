@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-30T09:47:40.021018+00:00
+**Last updated:** 2026-12-30T20:12:03.872003+00:00
 
 ## Overview
 
-- **Total unique victims:** 3598
-- **Total recorded claims:** 3598
+- **Total unique victims:** 3605
+- **Total recorded claims:** 3605
 - **Groups represented:** 129
 
 ## Victims by Ransomware Group
@@ -15,10 +15,10 @@
 | 1 | n0n | 631 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
-| 4 | qilin | 196 |
+| 4 | qilin | 201 |
 | 5 | 2027 dataleaks | 148 |
 | 6 | inc ransom | 113 |
-| 7 | rhysida | 78 |
+| 7 | rhysida | 79 |
 | 8 | brain cipher | 68 |
 | 9 | vortex | 68 |
 | 10 | booba team | 55 |
@@ -82,12 +82,12 @@
 | 68 | black x | 10 |
 | 69 | gargona | 10 |
 | 70 | gunra | 10 |
-| 71 | deadlock | 9 |
-| 72 | bravox | 9 |
-| 73 | barracuda | 9 |
-| 74 | osiris2026 | 9 |
-| 75 | kotik | 9 |
-| 76 | red john | 9 |
+| 71 | red john | 10 |
+| 72 | deadlock | 9 |
+| 73 | bravox | 9 |
+| 74 | barracuda | 9 |
+| 75 | osiris2026 | 9 |
+| 76 | kotik | 9 |
 | 77 | shiba | 8 |
 | 78 | h4x0r laab | 8 |
 | 79 | mimori | 8 |
@@ -146,19 +146,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3598 |
+| claimed | 3605 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3598 |
+| Unknown | 3605 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3598 |
+| Unknown | 3605 |
 
 ---
 

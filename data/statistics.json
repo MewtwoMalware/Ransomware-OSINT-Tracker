@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-30T09:47:40.021018+00:00",
-  "total_unique_victims": 3598,
-  "total_recorded_claims": 3598,
+  "last_updated": "2026-12-30T20:12:03.872003+00:00",
+  "total_unique_victims": 3605,
+  "total_recorded_claims": 3605,
   "total_groups": 129,
   "victims_by_group": {
     "n0n": 631,
     "the gentlemen": 322,
     "bavacai": 294,
-    "qilin": 196,
+    "qilin": 201,
     "2027 dataleaks": 148,
     "inc ransom": 113,
-    "rhysida": 78,
+    "rhysida": 79,
     "brain cipher": 68,
     "vortex": 68,
     "booba team": 55,
@@ -74,12 +74,12 @@
     "black x": 10,
     "gargona": 10,
     "gunra": 10,
+    "red john": 10,
     "deadlock": 9,
     "bravox": 9,
     "barracuda": 9,
     "osiris2026": 9,
     "kotik": 9,
-    "red john": 9,
     "shiba": 8,
     "h4x0r laab": 8,
     "mimori": 8,
@@ -135,12 +135,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3598
+    "claimed": 3605
   },
   "victims_by_country": {
-    "Unknown": 3598
+    "Unknown": 3605
   },
   "victims_by_sector": {
-    "Unknown": 3598
+    "Unknown": 3605
   }
 }

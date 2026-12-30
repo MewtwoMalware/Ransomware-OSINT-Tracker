@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T09:47:40.002302+00:00",
+  "last_updated": "2026-12-30T20:12:03.850969+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -80651,6 +80651,188 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-30T09:47:40.002084+00:00"
+    },
+    {
+      "id": "77e805cafa9f8ed6",
+      "group": "qilin",
+      "victim": "Carmel Catholic High School",
+      "normalized_name": "carmel catholic high school",
+      "date": "2026-12-30T15:15:09.683435Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850599+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850599+00:00"
+    },
+    {
+      "id": "4e97ce6e4988bcf0",
+      "group": "rhysida",
+      "victim": "Waller County Sheriff Office",
+      "normalized_name": "waller county sheriff office",
+      "date": "2026-12-30T15:15:12.602440Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850628+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850628+00:00"
+    },
+    {
+      "id": "b05bd4e791afbeb0",
+      "group": "red john",
+      "victim": "RJ-016 Exodus",
+      "normalized_name": "rj016 exodus",
+      "date": "2026-12-30T17:14:58.391104Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850658+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850658+00:00"
+    },
+    {
+      "id": "80b57ca28023ed4b",
+      "group": "qilin",
+      "victim": "National Beverage",
+      "normalized_name": "national beverage",
+      "date": "2026-12-30T18:15:35.982775Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850686+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850686+00:00"
+    },
+    {
+      "id": "b1f24c7ab0c4b419",
+      "group": "qilin",
+      "victim": "Amerilodge Group",
+      "normalized_name": "amerilodge group",
+      "date": "2026-12-30T18:15:37.182192Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850716+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850716+00:00"
+    },
+    {
+      "id": "76145d3d6a8da6c3",
+      "group": "qilin",
+      "victim": "Berger Logistik",
+      "normalized_name": "berger logistik",
+      "date": "2026-12-30T18:15:38.186838Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850750+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850750+00:00"
+    },
+    {
+      "id": "dc3aa56a8301c780",
+      "group": "qilin",
+      "victim": "Inner Net",
+      "normalized_name": "inner net",
+      "date": "2026-12-30T18:15:39.259503Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-30T20:12:03.850777+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-30T20:12:03.850777+00:00"
     }
   ]
 }
