@@ -1,22 +1,22 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-29T21:54:14.734210+00:00
+**Last updated:** 2026-12-30T02:29:07.426315+00:00
 
 ## Overview
 
-- **Total unique victims:** 3569
-- **Total recorded claims:** 3569
+- **Total unique victims:** 3579
+- **Total recorded claims:** 3579
 - **Groups represented:** 127
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 626 |
+| 1 | n0n | 627 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
 | 4 | qilin | 196 |
-| 5 | 2027 dataleaks | 146 |
+| 5 | 2027 dataleaks | 148 |
 | 6 | inc ransom | 113 |
 | 7 | rhysida | 78 |
 | 8 | brain cipher | 68 |
@@ -28,10 +28,10 @@
 | 14 | akira | 50 |
 | 15 | safepay | 49 |
 | 16 | everest | 42 |
-| 17 | lockbit5 | 37 |
+| 17 | lockbit5 | 38 |
 | 18 | soul | 37 |
-| 19 | alduin | 37 |
-| 20 | m3rx | 36 |
+| 19 | m3rx | 37 |
+| 20 | alduin | 37 |
 | 21 | aurora | 34 |
 | 22 | metaencryptor | 33 |
 | 23 | pear | 32 |
@@ -43,14 +43,14 @@
 | 29 | hyflock | 27 |
 | 30 | redwire | 27 |
 | 31 | orova | 26 |
-| 32 | vexy | 25 |
-| 33 | climax | 25 |
+| 32 | climax | 26 |
+| 33 | vexy | 25 |
 | 34 | memory hole | 25 |
-| 35 | genesis | 23 |
-| 36 | wasp | 23 |
-| 37 | payload | 22 |
-| 38 | space bears | 22 |
-| 39 | dark project | 21 |
+| 35 | wasp | 24 |
+| 36 | genesis | 23 |
+| 37 | dark project | 23 |
+| 38 | payload | 22 |
+| 39 | space bears | 22 |
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
 | 42 | eclipse | 18 |
@@ -99,11 +99,11 @@
 | 85 | doommageddon | 6 |
 | 86 | syntax | 6 |
 | 87 | handsome boy hacking club | 5 |
-| 88 | azur group | 5 |
-| 89 | leaknet | 4 |
-| 90 | cloak | 4 |
-| 91 | morpheus | 4 |
-| 92 | insomnia | 4 |
+| 88 | insomnia | 5 |
+| 89 | azur group | 5 |
+| 90 | leaknet | 4 |
+| 91 | cloak | 4 |
+| 92 | morpheus | 4 |
 | 93 | black nevas | 4 |
 | 94 | kn0tt | 4 |
 | 95 | nitrogen | 4 |
@@ -144,19 +144,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3569 |
+| claimed | 3579 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3569 |
+| Unknown | 3579 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3569 |
+| Unknown | 3579 |
 
 ---
 
