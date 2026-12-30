@@ -1,18 +1,18 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-30T02:29:07.426315+00:00
+**Last updated:** 2026-12-30T09:47:40.021018+00:00
 
 ## Overview
 
-- **Total unique victims:** 3579
-- **Total recorded claims:** 3579
-- **Groups represented:** 127
+- **Total unique victims:** 3598
+- **Total recorded claims:** 3598
+- **Groups represented:** 129
 
 ## Victims by Ransomware Group
 
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
-| 1 | n0n | 627 |
+| 1 | n0n | 631 |
 | 2 | the gentlemen | 322 |
 | 3 | bavacai | 294 |
 | 4 | qilin | 196 |
@@ -54,9 +54,9 @@
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
 | 42 | eclipse | 18 |
-| 43 | scarlettgroup | 18 |
-| 44 | sanguis | 18 |
-| 45 | obsoft | 17 |
+| 43 | obsoft | 18 |
+| 44 | scarlettgroup | 18 |
+| 45 | sanguis | 18 |
 | 46 | silentvault | 17 |
 | 47 | nightspire | 16 |
 | 48 | curious worm | 16 |
@@ -64,15 +64,15 @@
 | 50 | iah647 | 15 |
 | 51 | falcon | 14 |
 | 52 | gorgona | 14 |
-| 53 | payoutsking | 13 |
-| 54 | wallstreet | 13 |
-| 55 | everstake | 13 |
-| 56 | byod | 13 |
-| 57 | anubis | 13 |
-| 58 | netrunner | 13 |
-| 59 | shard | 13 |
-| 60 | exodus | 13 |
-| 61 | majinahanashi | 12 |
+| 53 | exodus | 14 |
+| 54 | payoutsking | 13 |
+| 55 | wallstreet | 13 |
+| 56 | everstake | 13 |
+| 57 | byod | 13 |
+| 58 | majinahanashi | 13 |
+| 59 | anubis | 13 |
+| 60 | netrunner | 13 |
+| 61 | shard | 13 |
 | 62 | tempest | 12 |
 | 63 | krybit | 11 |
 | 64 | endzone | 11 |
@@ -87,76 +87,78 @@
 | 73 | barracuda | 9 |
 | 74 | osiris2026 | 9 |
 | 75 | kotik | 9 |
-| 76 | shiba | 8 |
-| 77 | h4x0r laab | 8 |
-| 78 | mimori | 8 |
-| 79 | direwolf | 7 |
-| 80 | panzer | 7 |
-| 81 | the cabal | 7 |
-| 82 | spirals | 7 |
-| 83 | x corp | 7 |
-| 84 | vantacore | 7 |
-| 85 | doommageddon | 6 |
-| 86 | syntax | 6 |
-| 87 | handsome boy hacking club | 5 |
-| 88 | insomnia | 5 |
-| 89 | azur group | 5 |
-| 90 | leaknet | 4 |
-| 91 | cloak | 4 |
-| 92 | morpheus | 4 |
-| 93 | black nevas | 4 |
-| 94 | kn0tt | 4 |
-| 95 | nitrogen | 4 |
-| 96 | team13 | 4 |
-| 97 | chaos | 3 |
-| 98 | blackout | 3 |
-| 99 | puppeteer | 3 |
-| 100 | termite | 3 |
-| 101 | ailock | 3 |
-| 102 | exfs team | 3 |
-| 103 | redact | 2 |
-| 104 | beast | 2 |
-| 105 | black eris | 2 |
-| 106 | run some wares | 2 |
-| 107 | takeover | 2 |
-| 108 | money message | 2 |
-| 109 | paradox | 2 |
-| 110 | ammit | 2 |
-| 111 | rooklocker | 2 |
-| 112 | atlas | 2 |
-| 113 | dragonforce | 1 |
-| 114 | destello | 1 |
-| 115 | daixin | 1 |
-| 116 | crypto24 | 1 |
-| 117 | fulcrumsec | 1 |
-| 118 | secp0 | 1 |
-| 119 | eraleign (apt73) | 1 |
-| 120 | clop | 1 |
-| 121 | securotrop | 1 |
-| 122 | onslaught | 1 |
-| 123 | sub-rosa | 1 |
-| 124 | ivy glimmer | 1 |
-| 125 | abyss-data | 1 |
-| 126 | rx00rx | 1 |
-| 127 | samurai | 1 |
+| 76 | red john | 9 |
+| 77 | shiba | 8 |
+| 78 | h4x0r laab | 8 |
+| 79 | mimori | 8 |
+| 80 | direwolf | 7 |
+| 81 | panzer | 7 |
+| 82 | the cabal | 7 |
+| 83 | spirals | 7 |
+| 84 | x corp | 7 |
+| 85 | vantacore | 7 |
+| 86 | doommageddon | 6 |
+| 87 | syntax | 6 |
+| 88 | handsome boy hacking club | 5 |
+| 89 | insomnia | 5 |
+| 90 | azur group | 5 |
+| 91 | leaknet | 4 |
+| 92 | cloak | 4 |
+| 93 | morpheus | 4 |
+| 94 | black nevas | 4 |
+| 95 | kn0tt | 4 |
+| 96 | nitrogen | 4 |
+| 97 | team13 | 4 |
+| 98 | chaos | 3 |
+| 99 | blackout | 3 |
+| 100 | puppeteer | 3 |
+| 101 | termite | 3 |
+| 102 | ailock | 3 |
+| 103 | exfs team | 3 |
+| 104 | kodot | 3 |
+| 105 | redact | 2 |
+| 106 | beast | 2 |
+| 107 | black eris | 2 |
+| 108 | run some wares | 2 |
+| 109 | takeover | 2 |
+| 110 | money message | 2 |
+| 111 | paradox | 2 |
+| 112 | ammit | 2 |
+| 113 | rooklocker | 2 |
+| 114 | atlas | 2 |
+| 115 | dragonforce | 1 |
+| 116 | destello | 1 |
+| 117 | daixin | 1 |
+| 118 | crypto24 | 1 |
+| 119 | fulcrumsec | 1 |
+| 120 | secp0 | 1 |
+| 121 | eraleign (apt73) | 1 |
+| 122 | clop | 1 |
+| 123 | securotrop | 1 |
+| 124 | onslaught | 1 |
+| 125 | sub-rosa | 1 |
+| 126 | ivy glimmer | 1 |
+| 127 | abyss-data | 1 |
+| 128 | rx00rx | 1 |
+| 129 | samurai | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3579 |
+| claimed | 3598 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3579 |
+| Unknown | 3598 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3579 |
+| Unknown | 3598 |
 
 ---
 

@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-30T02:29:07.426315+00:00",
-  "total_unique_victims": 3579,
-  "total_recorded_claims": 3579,
-  "total_groups": 127,
+  "last_updated": "2026-12-30T09:47:40.021018+00:00",
+  "total_unique_victims": 3598,
+  "total_recorded_claims": 3598,
+  "total_groups": 129,
   "victims_by_group": {
-    "n0n": 627,
+    "n0n": 631,
     "the gentlemen": 322,
     "bavacai": 294,
     "qilin": 196,
@@ -46,9 +46,9 @@
     "ransomhouse": 20,
     "ven0m": 19,
     "eclipse": 18,
+    "obsoft": 18,
     "scarlettgroup": 18,
     "sanguis": 18,
-    "obsoft": 17,
     "silentvault": 17,
     "nightspire": 16,
     "curious worm": 16,
@@ -56,15 +56,15 @@
     "iah647": 15,
     "falcon": 14,
     "gorgona": 14,
+    "exodus": 14,
     "payoutsking": 13,
     "wallstreet": 13,
     "everstake": 13,
     "byod": 13,
+    "majinahanashi": 13,
     "anubis": 13,
     "netrunner": 13,
     "shard": 13,
-    "exodus": 13,
-    "majinahanashi": 12,
     "tempest": 12,
     "krybit": 11,
     "endzone": 11,
@@ -79,6 +79,7 @@
     "barracuda": 9,
     "osiris2026": 9,
     "kotik": 9,
+    "red john": 9,
     "shiba": 8,
     "h4x0r laab": 8,
     "mimori": 8,
@@ -106,6 +107,7 @@
     "termite": 3,
     "ailock": 3,
     "exfs team": 3,
+    "kodot": 3,
     "redact": 2,
     "beast": 2,
     "black eris": 2,
@@ -133,12 +135,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3579
+    "claimed": 3598
   },
   "victims_by_country": {
-    "Unknown": 3579
+    "Unknown": 3598
   },
   "victims_by_sector": {
-    "Unknown": 3579
+    "Unknown": 3598
   }
 }
