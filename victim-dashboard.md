@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-30T22:54:30.259832+00:00
+**Last updated:** 2026-12-31T03:28:13.990242+00:00
 
 ## Overview
 
-- **Total unique victims:** 3607
-- **Total recorded claims:** 3607
-- **Groups represented:** 129
+- **Total unique victims:** 3614
+- **Total recorded claims:** 3614
+- **Groups represented:** 131
 
 ## Victims by Ransomware Group
 
@@ -46,10 +46,10 @@
 | 32 | climax | 26 |
 | 33 | vexy | 25 |
 | 34 | memory hole | 25 |
-| 35 | wasp | 24 |
-| 36 | genesis | 23 |
-| 37 | dark project | 23 |
-| 38 | payload | 22 |
+| 35 | payload | 24 |
+| 36 | wasp | 24 |
+| 37 | genesis | 23 |
+| 38 | dark project | 23 |
 | 39 | space bears | 22 |
 | 40 | ransomhouse | 20 |
 | 41 | ven0m | 19 |
@@ -116,49 +116,51 @@
 | 102 | ailock | 3 |
 | 103 | exfs team | 3 |
 | 104 | kodot | 3 |
-| 105 | redact | 2 |
-| 106 | beast | 2 |
-| 107 | black eris | 2 |
-| 108 | run some wares | 2 |
-| 109 | takeover | 2 |
-| 110 | money message | 2 |
-| 111 | paradox | 2 |
-| 112 | ammit | 2 |
-| 113 | rooklocker | 2 |
-| 114 | atlas | 2 |
-| 115 | dragonforce | 1 |
-| 116 | destello | 1 |
-| 117 | daixin | 1 |
-| 118 | crypto24 | 1 |
-| 119 | fulcrumsec | 1 |
-| 120 | secp0 | 1 |
-| 121 | eraleign (apt73) | 1 |
-| 122 | clop | 1 |
-| 123 | securotrop | 1 |
-| 124 | onslaught | 1 |
-| 125 | sub-rosa | 1 |
-| 126 | ivy glimmer | 1 |
-| 127 | abyss-data | 1 |
-| 128 | rx00rx | 1 |
-| 129 | samurai | 1 |
+| 105 | nullset | 3 |
+| 106 | redact | 2 |
+| 107 | beast | 2 |
+| 108 | black eris | 2 |
+| 109 | run some wares | 2 |
+| 110 | takeover | 2 |
+| 111 | money message | 2 |
+| 112 | paradox | 2 |
+| 113 | ammit | 2 |
+| 114 | rooklocker | 2 |
+| 115 | atlas | 2 |
+| 116 | cuckleaks | 2 |
+| 117 | dragonforce | 1 |
+| 118 | destello | 1 |
+| 119 | daixin | 1 |
+| 120 | crypto24 | 1 |
+| 121 | fulcrumsec | 1 |
+| 122 | secp0 | 1 |
+| 123 | eraleign (apt73) | 1 |
+| 124 | clop | 1 |
+| 125 | securotrop | 1 |
+| 126 | onslaught | 1 |
+| 127 | sub-rosa | 1 |
+| 128 | ivy glimmer | 1 |
+| 129 | abyss-data | 1 |
+| 130 | rx00rx | 1 |
+| 131 | samurai | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3607 |
+| claimed | 3614 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3607 |
+| Unknown | 3614 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3607 |
+| Unknown | 3614 |
 
 ---
 

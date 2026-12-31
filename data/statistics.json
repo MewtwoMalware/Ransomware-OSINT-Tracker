@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T22:54:30.259832+00:00",
-  "total_unique_victims": 3607,
-  "total_recorded_claims": 3607,
-  "total_groups": 129,
+  "last_updated": "2026-12-31T03:28:13.990242+00:00",
+  "total_unique_victims": 3614,
+  "total_recorded_claims": 3614,
+  "total_groups": 131,
   "victims_by_group": {
     "n0n": 631,
     "the gentlemen": 322,
@@ -38,10 +38,10 @@
     "climax": 26,
     "vexy": 25,
     "memory hole": 25,
+    "payload": 24,
     "wasp": 24,
     "genesis": 23,
     "dark project": 23,
-    "payload": 22,
     "space bears": 22,
     "ransomhouse": 20,
     "ven0m": 19,
@@ -108,6 +108,7 @@
     "ailock": 3,
     "exfs team": 3,
     "kodot": 3,
+    "nullset": 3,
     "redact": 2,
     "beast": 2,
     "black eris": 2,
@@ -118,6 +119,7 @@
     "ammit": 2,
     "rooklocker": 2,
     "atlas": 2,
+    "cuckleaks": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -135,12 +137,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3607
+    "claimed": 3614
   },
   "victims_by_country": {
-    "Unknown": 3607
+    "Unknown": 3614
   },
   "victims_by_sector": {
-    "Unknown": 3607
+    "Unknown": 3614
   }
 }
