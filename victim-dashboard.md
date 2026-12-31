@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-31T03:28:13.990242+00:00
+**Last updated:** 2026-12-31T11:28:41.510606+00:00
 
 ## Overview
 
-- **Total unique victims:** 3614
-- **Total recorded claims:** 3614
+- **Total unique victims:** 3619
+- **Total recorded claims:** 3619
 - **Groups represented:** 131
 
 ## Victims by Ransomware Group
@@ -19,7 +19,7 @@
 | 5 | 2027 dataleaks | 148 |
 | 6 | inc ransom | 113 |
 | 7 | rhysida | 80 |
-| 8 | brain cipher | 69 |
+| 8 | brain cipher | 70 |
 | 9 | vortex | 68 |
 | 10 | booba team | 55 |
 | 11 | leakeddata | 54 |
@@ -27,7 +27,7 @@
 | 13 | pixelleaks | 52 |
 | 14 | akira | 50 |
 | 15 | safepay | 49 |
-| 16 | everest | 42 |
+| 16 | everest | 44 |
 | 17 | lockbit5 | 38 |
 | 18 | soul | 37 |
 | 19 | m3rx | 37 |
@@ -46,8 +46,8 @@
 | 32 | climax | 26 |
 | 33 | vexy | 25 |
 | 34 | memory hole | 25 |
-| 35 | payload | 24 |
-| 36 | wasp | 24 |
+| 35 | wasp | 25 |
+| 36 | payload | 24 |
 | 37 | genesis | 23 |
 | 38 | dark project | 23 |
 | 39 | space bears | 22 |
@@ -120,25 +120,25 @@
 | 106 | redact | 2 |
 | 107 | beast | 2 |
 | 108 | black eris | 2 |
-| 109 | run some wares | 2 |
-| 110 | takeover | 2 |
-| 111 | money message | 2 |
-| 112 | paradox | 2 |
-| 113 | ammit | 2 |
-| 114 | rooklocker | 2 |
-| 115 | atlas | 2 |
-| 116 | cuckleaks | 2 |
-| 117 | dragonforce | 1 |
-| 118 | destello | 1 |
-| 119 | daixin | 1 |
-| 120 | crypto24 | 1 |
-| 121 | fulcrumsec | 1 |
-| 122 | secp0 | 1 |
-| 123 | eraleign (apt73) | 1 |
-| 124 | clop | 1 |
-| 125 | securotrop | 1 |
-| 126 | onslaught | 1 |
-| 127 | sub-rosa | 1 |
+| 109 | sub-rosa | 2 |
+| 110 | run some wares | 2 |
+| 111 | takeover | 2 |
+| 112 | money message | 2 |
+| 113 | paradox | 2 |
+| 114 | ammit | 2 |
+| 115 | rooklocker | 2 |
+| 116 | atlas | 2 |
+| 117 | cuckleaks | 2 |
+| 118 | dragonforce | 1 |
+| 119 | destello | 1 |
+| 120 | daixin | 1 |
+| 121 | crypto24 | 1 |
+| 122 | fulcrumsec | 1 |
+| 123 | secp0 | 1 |
+| 124 | eraleign (apt73) | 1 |
+| 125 | clop | 1 |
+| 126 | securotrop | 1 |
+| 127 | onslaught | 1 |
 | 128 | ivy glimmer | 1 |
 | 129 | abyss-data | 1 |
 | 130 | rx00rx | 1 |
@@ -148,19 +148,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3614 |
+| claimed | 3619 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3614 |
+| Unknown | 3619 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3614 |
+| Unknown | 3619 |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T03:28:13.975647+00:00",
+  "last_updated": "2026-12-31T11:28:41.499953+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -81067,6 +81067,136 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-31T03:28:13.975400+00:00"
+    },
+    {
+      "id": "6c6cd244570db2e5",
+      "group": "wasp",
+      "victim": "Palm Beach County",
+      "normalized_name": "palm beach county",
+      "date": "2026-12-31T03:40:28.561762Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T11:28:41.499623+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T11:28:41.499623+00:00"
+    },
+    {
+      "id": "dbc19153e23c9f8f",
+      "group": "everest",
+      "victim": "health and life AG",
+      "normalized_name": "health and life ag",
+      "date": "2026-12-31T04:15:18.676144Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T11:28:41.499645+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T11:28:41.499645+00:00"
+    },
+    {
+      "id": "8c9ca638687e3029",
+      "group": "everest",
+      "victim": "Mr.Hi Smart+",
+      "normalized_name": "mrhi smart",
+      "date": "2026-12-31T04:15:19.824414Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T11:28:41.499668+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T11:28:41.499668+00:00"
+    },
+    {
+      "id": "c338b3f9f61829e6",
+      "group": "sub-rosa",
+      "victim": "Wilshire Law Firm",
+      "normalized_name": "wilshire law firm",
+      "date": "2026-12-31T05:15:31.686609Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T11:28:41.499690+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T11:28:41.499690+00:00"
+    },
+    {
+      "id": "bc62360a7ed46f4a",
+      "group": "brain cipher",
+      "victim": "tdk.com",
+      "normalized_name": "tdkcom",
+      "date": "2026-12-31T09:15:03.887125Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T11:28:41.499712+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T11:28:41.499712+00:00"
     }
   ]
 }
