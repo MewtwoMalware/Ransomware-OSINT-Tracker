@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:28:41.499953+00:00",
+  "last_updated": "2026-12-31T18:57:42.489988+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -81197,6 +81197,110 @@
       "source_title": "",
       "notes": "",
       "added_at": "2026-12-31T11:28:41.499712+00:00"
+    },
+    {
+      "id": "af29e77c5ff0ef72",
+      "group": "m3rx",
+      "victim": "profileproducts.com.au",
+      "normalized_name": "profileproductscomau",
+      "date": "2026-12-31T13:16:03.736181Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T18:57:42.489597+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T18:57:42.489597+00:00"
+    },
+    {
+      "id": "72001750927f909c",
+      "group": "spirals",
+      "victim": "WorkWell",
+      "normalized_name": "workwell",
+      "date": "2026-12-31T13:16:10.486675Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T18:57:42.489634+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T18:57:42.489634+00:00"
+    },
+    {
+      "id": "27557c409f78da81",
+      "group": "whitearmor",
+      "victim": "Thrustmaster",
+      "normalized_name": "thrustmaster",
+      "date": "2026-12-31T16:15:31.878613Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T18:57:42.489670+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T18:57:42.489670+00:00"
+    },
+    {
+      "id": "60c0a665c2921b70",
+      "group": "kodot",
+      "victim": "medsimple.com",
+      "normalized_name": "medsimplecom",
+      "date": "2026-12-31T18:14:49.055331Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2026-12-31T18:57:42.489745+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2026-12-31T18:57:42.489745+00:00"
     }
   ]
 }

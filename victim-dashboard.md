@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2026-12-31T11:28:41.510606+00:00
+**Last updated:** 2026-12-31T18:57:42.508192+00:00
 
 ## Overview
 
-- **Total unique victims:** 3619
-- **Total recorded claims:** 3619
+- **Total unique victims:** 3623
+- **Total recorded claims:** 3623
 - **Groups represented:** 131
 
 ## Victims by Ransomware Group
@@ -29,14 +29,14 @@
 | 15 | safepay | 49 |
 | 16 | everest | 44 |
 | 17 | lockbit5 | 38 |
-| 18 | soul | 37 |
-| 19 | m3rx | 37 |
+| 18 | m3rx | 38 |
+| 19 | soul | 37 |
 | 20 | alduin | 37 |
 | 21 | aurora | 34 |
 | 22 | metaencryptor | 33 |
 | 23 | pear | 32 |
 | 24 | aoqin leaks | 32 |
-| 25 | whitearmor | 29 |
+| 25 | whitearmor | 30 |
 | 26 | interlock | 28 |
 | 27 | emperador | 28 |
 | 28 | inception | 28 |
@@ -89,12 +89,12 @@
 | 75 | osiris2026 | 9 |
 | 76 | kotik | 9 |
 | 77 | shiba | 8 |
-| 78 | h4x0r laab | 8 |
-| 79 | mimori | 8 |
-| 80 | direwolf | 7 |
-| 81 | panzer | 7 |
-| 82 | the cabal | 7 |
-| 83 | spirals | 7 |
+| 78 | spirals | 8 |
+| 79 | h4x0r laab | 8 |
+| 80 | mimori | 8 |
+| 81 | direwolf | 7 |
+| 82 | panzer | 7 |
+| 83 | the cabal | 7 |
 | 84 | x corp | 7 |
 | 85 | vantacore | 7 |
 | 86 | doommageddon | 6 |
@@ -109,13 +109,13 @@
 | 95 | kn0tt | 4 |
 | 96 | nitrogen | 4 |
 | 97 | team13 | 4 |
-| 98 | chaos | 3 |
-| 99 | blackout | 3 |
-| 100 | puppeteer | 3 |
-| 101 | termite | 3 |
-| 102 | ailock | 3 |
-| 103 | exfs team | 3 |
-| 104 | kodot | 3 |
+| 98 | kodot | 4 |
+| 99 | chaos | 3 |
+| 100 | blackout | 3 |
+| 101 | puppeteer | 3 |
+| 102 | termite | 3 |
+| 103 | ailock | 3 |
+| 104 | exfs team | 3 |
 | 105 | nullset | 3 |
 | 106 | redact | 2 |
 | 107 | beast | 2 |
@@ -148,19 +148,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3619 |
+| claimed | 3623 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3619 |
+| Unknown | 3623 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3619 |
+| Unknown | 3623 |
 
 ---
 

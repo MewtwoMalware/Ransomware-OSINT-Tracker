@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T11:28:41.510606+00:00",
-  "total_unique_victims": 3619,
-  "total_recorded_claims": 3619,
+  "last_updated": "2026-12-31T18:57:42.508192+00:00",
+  "total_unique_victims": 3623,
+  "total_recorded_claims": 3623,
   "total_groups": 131,
   "victims_by_group": {
     "n0n": 631,
@@ -21,14 +21,14 @@
     "safepay": 49,
     "everest": 44,
     "lockbit5": 38,
+    "m3rx": 38,
     "soul": 37,
-    "m3rx": 37,
     "alduin": 37,
     "aurora": 34,
     "metaencryptor": 33,
     "pear": 32,
     "aoqin leaks": 32,
-    "whitearmor": 29,
+    "whitearmor": 30,
     "interlock": 28,
     "emperador": 28,
     "inception": 28,
@@ -81,12 +81,12 @@
     "osiris2026": 9,
     "kotik": 9,
     "shiba": 8,
+    "spirals": 8,
     "h4x0r laab": 8,
     "mimori": 8,
     "direwolf": 7,
     "panzer": 7,
     "the cabal": 7,
-    "spirals": 7,
     "x corp": 7,
     "vantacore": 7,
     "doommageddon": 6,
@@ -101,13 +101,13 @@
     "kn0tt": 4,
     "nitrogen": 4,
     "team13": 4,
+    "kodot": 4,
     "chaos": 3,
     "blackout": 3,
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
     "exfs team": 3,
-    "kodot": 3,
     "nullset": 3,
     "redact": 2,
     "beast": 2,
@@ -137,12 +137,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3619
+    "claimed": 3623
   },
   "victims_by_country": {
-    "Unknown": 3619
+    "Unknown": 3623
   },
   "victims_by_sector": {
-    "Unknown": 3619
+    "Unknown": 3623
   }
 }
