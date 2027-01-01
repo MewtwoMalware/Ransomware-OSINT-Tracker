@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-01T15:50:24.675510+00:00
+**Last updated:** 2027-01-01T21:59:18.875392+00:00
 
 ## Overview
 
-- **Total unique victims:** 3675
-- **Total recorded claims:** 3675
+- **Total unique victims:** 3682
+- **Total recorded claims:** 3682
 - **Groups represented:** 134
 
 ## Victims by Ransomware Group
@@ -28,7 +28,7 @@
 | 14 | akira | 50 |
 | 15 | safepay | 49 |
 | 16 | everest | 44 |
-| 17 | lockbit5 | 38 |
+| 17 | lockbit5 | 42 |
 | 18 | m3rx | 38 |
 | 19 | soul | 37 |
 | 20 | alduin | 37 |
@@ -37,10 +37,10 @@
 | 23 | whitearmor | 32 |
 | 24 | pear | 32 |
 | 25 | aoqin leaks | 32 |
-| 26 | interlock | 28 |
-| 27 | emperador | 28 |
-| 28 | inception | 28 |
-| 29 | wasp | 28 |
+| 26 | wasp | 29 |
+| 27 | interlock | 28 |
+| 28 | emperador | 28 |
+| 29 | inception | 28 |
 | 30 | hyflock | 27 |
 | 31 | redwire | 27 |
 | 32 | orova | 26 |
@@ -102,17 +102,17 @@
 | 88 | vantacore | 7 |
 | 89 | doommageddon | 6 |
 | 90 | syntax | 6 |
-| 91 | insomnia | 5 |
-| 92 | azur group | 5 |
-| 93 | blackledger | 5 |
-| 94 | leaknet | 4 |
-| 95 | cloak | 4 |
-| 96 | morpheus | 4 |
-| 97 | black nevas | 4 |
-| 98 | kn0tt | 4 |
-| 99 | nitrogen | 4 |
-| 100 | team13 | 4 |
-| 101 | kodot | 4 |
+| 91 | kodot | 6 |
+| 92 | insomnia | 5 |
+| 93 | azur group | 5 |
+| 94 | blackledger | 5 |
+| 95 | leaknet | 4 |
+| 96 | cloak | 4 |
+| 97 | morpheus | 4 |
+| 98 | black nevas | 4 |
+| 99 | kn0tt | 4 |
+| 100 | nitrogen | 4 |
+| 101 | team13 | 4 |
 | 102 | chaos | 3 |
 | 103 | blackout | 3 |
 | 104 | puppeteer | 3 |
@@ -151,19 +151,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3675 |
+| claimed | 3682 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3675 |
+| Unknown | 3682 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3675 |
+| Unknown | 3682 |
 
 ---
 

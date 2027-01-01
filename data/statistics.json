@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T15:50:24.675510+00:00",
-  "total_unique_victims": 3675,
-  "total_recorded_claims": 3675,
+  "last_updated": "2027-01-01T21:59:18.875392+00:00",
+  "total_unique_victims": 3682,
+  "total_recorded_claims": 3682,
   "total_groups": 134,
   "victims_by_group": {
     "n0n": 631,
@@ -20,7 +20,7 @@
     "akira": 50,
     "safepay": 49,
     "everest": 44,
-    "lockbit5": 38,
+    "lockbit5": 42,
     "m3rx": 38,
     "soul": 37,
     "alduin": 37,
@@ -29,10 +29,10 @@
     "whitearmor": 32,
     "pear": 32,
     "aoqin leaks": 32,
+    "wasp": 29,
     "interlock": 28,
     "emperador": 28,
     "inception": 28,
-    "wasp": 28,
     "hyflock": 27,
     "redwire": 27,
     "orova": 26,
@@ -94,6 +94,7 @@
     "vantacore": 7,
     "doommageddon": 6,
     "syntax": 6,
+    "kodot": 6,
     "insomnia": 5,
     "azur group": 5,
     "blackledger": 5,
@@ -104,7 +105,6 @@
     "kn0tt": 4,
     "nitrogen": 4,
     "team13": 4,
-    "kodot": 4,
     "chaos": 3,
     "blackout": 3,
     "puppeteer": 3,
@@ -140,12 +140,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3675
+    "claimed": 3682
   },
   "victims_by_country": {
-    "Unknown": 3675
+    "Unknown": 3682
   },
   "victims_by_sector": {
-    "Unknown": 3675
+    "Unknown": 3682
   }
 }
