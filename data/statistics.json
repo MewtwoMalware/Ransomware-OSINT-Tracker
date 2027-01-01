@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T00:14:05.072066+00:00",
-  "total_unique_victims": 3646,
-  "total_recorded_claims": 3646,
+  "last_updated": "2027-01-01T07:11:00.645045+00:00",
+  "total_unique_victims": 3649,
+  "total_recorded_claims": 3649,
   "total_groups": 133,
   "victims_by_group": {
     "n0n": 631,
@@ -34,11 +34,11 @@
     "inception": 28,
     "hyflock": 27,
     "redwire": 27,
+    "wasp": 27,
     "orova": 26,
     "climax": 26,
     "vexy": 25,
     "memory hole": 25,
-    "wasp": 25,
     "payload": 24,
     "genesis": 23,
     "dark project": 23,
@@ -56,6 +56,7 @@
     "curious worm": 16,
     "global secret group": 15,
     "falcon": 14,
+    "anubis": 14,
     "gorgona": 14,
     "exodus": 14,
     "payoutsking": 13,
@@ -63,7 +64,6 @@
     "everstake": 13,
     "byod": 13,
     "majinahanashi": 13,
-    "anubis": 13,
     "netrunner": 13,
     "shard": 13,
     "tempest": 12,
@@ -139,12 +139,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3646
+    "claimed": 3649
   },
   "victims_by_country": {
-    "Unknown": 3646
+    "Unknown": 3649
   },
   "victims_by_sector": {
-    "Unknown": 3646
+    "Unknown": 3649
   }
 }

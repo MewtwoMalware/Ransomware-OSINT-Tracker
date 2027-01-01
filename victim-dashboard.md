@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-01T00:14:05.072066+00:00
+**Last updated:** 2027-01-01T07:11:00.645045+00:00
 
 ## Overview
 
-- **Total unique victims:** 3646
-- **Total recorded claims:** 3646
+- **Total unique victims:** 3649
+- **Total recorded claims:** 3649
 - **Groups represented:** 133
 
 ## Victims by Ransomware Group
@@ -42,11 +42,11 @@
 | 28 | inception | 28 |
 | 29 | hyflock | 27 |
 | 30 | redwire | 27 |
-| 31 | orova | 26 |
-| 32 | climax | 26 |
-| 33 | vexy | 25 |
-| 34 | memory hole | 25 |
-| 35 | wasp | 25 |
+| 31 | wasp | 27 |
+| 32 | orova | 26 |
+| 33 | climax | 26 |
+| 34 | vexy | 25 |
+| 35 | memory hole | 25 |
 | 36 | payload | 24 |
 | 37 | genesis | 23 |
 | 38 | dark project | 23 |
@@ -64,14 +64,14 @@
 | 50 | curious worm | 16 |
 | 51 | global secret group | 15 |
 | 52 | falcon | 14 |
-| 53 | gorgona | 14 |
-| 54 | exodus | 14 |
-| 55 | payoutsking | 13 |
-| 56 | wallstreet | 13 |
-| 57 | everstake | 13 |
-| 58 | byod | 13 |
-| 59 | majinahanashi | 13 |
-| 60 | anubis | 13 |
+| 53 | anubis | 14 |
+| 54 | gorgona | 14 |
+| 55 | exodus | 14 |
+| 56 | payoutsking | 13 |
+| 57 | wallstreet | 13 |
+| 58 | everstake | 13 |
+| 59 | byod | 13 |
+| 60 | majinahanashi | 13 |
 | 61 | netrunner | 13 |
 | 62 | shard | 13 |
 | 63 | tempest | 12 |
@@ -150,19 +150,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3646 |
+| claimed | 3649 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3646 |
+| Unknown | 3649 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3646 |
+| Unknown | 3649 |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T00:14:05.061745+00:00",
+  "last_updated": "2027-01-01T07:11:00.630473+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -81909,6 +81909,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2027-01-01T00:14:05.061572+00:00"
+    },
+    {
+      "id": "5a5ac3723a2feddf",
+      "group": "wasp",
+      "victim": "Cabrini Health",
+      "normalized_name": "cabrini health",
+      "date": "2027-01-01T01:40:13.423854Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T07:11:00.630219+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T07:11:00.630219+00:00"
+    },
+    {
+      "id": "bf0c28ef8cab3077",
+      "group": "wasp",
+      "victim": "Volvo Car Retail Solutions (TACDIS)",
+      "normalized_name": "volvo car retail solutions tacdis",
+      "date": "2027-01-01T01:40:16.657206Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T07:11:00.630245+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T07:11:00.630245+00:00"
+    },
+    {
+      "id": "7a446d622aa3ab01",
+      "group": "anubis",
+      "victim": "FPM Heat Treating",
+      "normalized_name": "fpm heat treating",
+      "date": "2027-01-01T06:20:36.065512Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-01T07:11:00.630272+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-01T07:11:00.630272+00:00"
     }
   ]
 }
