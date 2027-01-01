@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-01T07:11:00.645045+00:00",
-  "total_unique_victims": 3649,
-  "total_recorded_claims": 3649,
-  "total_groups": 133,
+  "last_updated": "2027-01-01T15:50:24.675510+00:00",
+  "total_unique_victims": 3675,
+  "total_recorded_claims": 3675,
+  "total_groups": 134,
   "victims_by_group": {
     "n0n": 631,
     "the gentlemen": 322,
     "bavacai": 294,
     "qilin": 201,
     "2027 dataleaks": 148,
-    "inc ransom": 113,
+    "inc ransom": 114,
     "rhysida": 80,
     "brain cipher": 70,
     "vortex": 69,
@@ -32,9 +32,9 @@
     "interlock": 28,
     "emperador": 28,
     "inception": 28,
+    "wasp": 28,
     "hyflock": 27,
     "redwire": 27,
-    "wasp": 27,
     "orova": 26,
     "climax": 26,
     "vexy": 25,
@@ -44,8 +44,8 @@
     "dark project": 23,
     "space bears": 22,
     "ransomhouse": 20,
+    "eclipse": 20,
     "ven0m": 19,
-    "eclipse": 18,
     "obsoft": 18,
     "scarlettgroup": 18,
     "sanguis": 18,
@@ -66,9 +66,11 @@
     "majinahanashi": 13,
     "netrunner": 13,
     "shard": 13,
+    "redpipe": 13,
     "tempest": 12,
     "krybit": 11,
     "endzone": 11,
+    "osiris2026": 11,
     "takahashi": 11,
     "lamashtu": 11,
     "audit team": 10,
@@ -78,8 +80,8 @@
     "red john": 10,
     "deadlock": 9,
     "bravox": 9,
+    "handsome boy hacking club": 9,
     "barracuda": 9,
-    "osiris2026": 9,
     "kotik": 9,
     "shiba": 8,
     "spirals": 8,
@@ -92,9 +94,9 @@
     "vantacore": 7,
     "doommageddon": 6,
     "syntax": 6,
-    "handsome boy hacking club": 5,
     "insomnia": 5,
     "azur group": 5,
+    "blackledger": 5,
     "leaknet": 4,
     "cloak": 4,
     "morpheus": 4,
@@ -122,7 +124,6 @@
     "rooklocker": 2,
     "atlas": 2,
     "cuckleaks": 2,
-    "blackledger": 2,
     "dragonforce": 1,
     "destello": 1,
     "daixin": 1,
@@ -139,12 +140,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3649
+    "claimed": 3675
   },
   "victims_by_country": {
-    "Unknown": 3649
+    "Unknown": 3675
   },
   "victims_by_sector": {
-    "Unknown": 3649
+    "Unknown": 3675
   }
 }

@@ -1,12 +1,12 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-01T07:11:00.645045+00:00
+**Last updated:** 2027-01-01T15:50:24.675510+00:00
 
 ## Overview
 
-- **Total unique victims:** 3649
-- **Total recorded claims:** 3649
-- **Groups represented:** 133
+- **Total unique victims:** 3675
+- **Total recorded claims:** 3675
+- **Groups represented:** 134
 
 ## Victims by Ransomware Group
 
@@ -17,7 +17,7 @@
 | 3 | bavacai | 294 |
 | 4 | qilin | 201 |
 | 5 | 2027 dataleaks | 148 |
-| 6 | inc ransom | 113 |
+| 6 | inc ransom | 114 |
 | 7 | rhysida | 80 |
 | 8 | brain cipher | 70 |
 | 9 | vortex | 69 |
@@ -40,9 +40,9 @@
 | 26 | interlock | 28 |
 | 27 | emperador | 28 |
 | 28 | inception | 28 |
-| 29 | hyflock | 27 |
-| 30 | redwire | 27 |
-| 31 | wasp | 27 |
+| 29 | wasp | 28 |
+| 30 | hyflock | 27 |
+| 31 | redwire | 27 |
 | 32 | orova | 26 |
 | 33 | climax | 26 |
 | 34 | vexy | 25 |
@@ -52,8 +52,8 @@
 | 38 | dark project | 23 |
 | 39 | space bears | 22 |
 | 40 | ransomhouse | 20 |
-| 41 | ven0m | 19 |
-| 42 | eclipse | 18 |
+| 41 | eclipse | 20 |
+| 42 | ven0m | 19 |
 | 43 | obsoft | 18 |
 | 44 | scarlettgroup | 18 |
 | 45 | sanguis | 18 |
@@ -74,95 +74,96 @@
 | 60 | majinahanashi | 13 |
 | 61 | netrunner | 13 |
 | 62 | shard | 13 |
-| 63 | tempest | 12 |
-| 64 | krybit | 11 |
-| 65 | endzone | 11 |
-| 66 | takahashi | 11 |
-| 67 | lamashtu | 11 |
-| 68 | audit team | 10 |
-| 69 | black x | 10 |
-| 70 | gargona | 10 |
-| 71 | gunra | 10 |
-| 72 | red john | 10 |
-| 73 | deadlock | 9 |
-| 74 | bravox | 9 |
-| 75 | barracuda | 9 |
-| 76 | osiris2026 | 9 |
-| 77 | kotik | 9 |
-| 78 | shiba | 8 |
-| 79 | spirals | 8 |
-| 80 | h4x0r laab | 8 |
-| 81 | mimori | 8 |
-| 82 | direwolf | 7 |
-| 83 | panzer | 7 |
-| 84 | the cabal | 7 |
-| 85 | x corp | 7 |
-| 86 | vantacore | 7 |
-| 87 | doommageddon | 6 |
-| 88 | syntax | 6 |
-| 89 | handsome boy hacking club | 5 |
-| 90 | insomnia | 5 |
-| 91 | azur group | 5 |
-| 92 | leaknet | 4 |
-| 93 | cloak | 4 |
-| 94 | morpheus | 4 |
-| 95 | black nevas | 4 |
-| 96 | kn0tt | 4 |
-| 97 | nitrogen | 4 |
-| 98 | team13 | 4 |
-| 99 | kodot | 4 |
-| 100 | chaos | 3 |
-| 101 | blackout | 3 |
-| 102 | puppeteer | 3 |
-| 103 | termite | 3 |
-| 104 | ailock | 3 |
-| 105 | exfs team | 3 |
-| 106 | nullset | 3 |
-| 107 | redact | 2 |
-| 108 | beast | 2 |
-| 109 | black eris | 2 |
-| 110 | sub-rosa | 2 |
-| 111 | run some wares | 2 |
-| 112 | takeover | 2 |
-| 113 | money message | 2 |
-| 114 | paradox | 2 |
-| 115 | ammit | 2 |
-| 116 | rooklocker | 2 |
-| 117 | atlas | 2 |
-| 118 | cuckleaks | 2 |
-| 119 | blackledger | 2 |
-| 120 | dragonforce | 1 |
-| 121 | destello | 1 |
-| 122 | daixin | 1 |
-| 123 | crypto24 | 1 |
-| 124 | fulcrumsec | 1 |
-| 125 | secp0 | 1 |
-| 126 | eraleign (apt73) | 1 |
-| 127 | clop | 1 |
-| 128 | securotrop | 1 |
-| 129 | onslaught | 1 |
-| 130 | ivy glimmer | 1 |
-| 131 | abyss-data | 1 |
-| 132 | rx00rx | 1 |
-| 133 | samurai | 1 |
+| 63 | redpipe | 13 |
+| 64 | tempest | 12 |
+| 65 | krybit | 11 |
+| 66 | endzone | 11 |
+| 67 | osiris2026 | 11 |
+| 68 | takahashi | 11 |
+| 69 | lamashtu | 11 |
+| 70 | audit team | 10 |
+| 71 | black x | 10 |
+| 72 | gargona | 10 |
+| 73 | gunra | 10 |
+| 74 | red john | 10 |
+| 75 | deadlock | 9 |
+| 76 | bravox | 9 |
+| 77 | handsome boy hacking club | 9 |
+| 78 | barracuda | 9 |
+| 79 | kotik | 9 |
+| 80 | shiba | 8 |
+| 81 | spirals | 8 |
+| 82 | h4x0r laab | 8 |
+| 83 | mimori | 8 |
+| 84 | direwolf | 7 |
+| 85 | panzer | 7 |
+| 86 | the cabal | 7 |
+| 87 | x corp | 7 |
+| 88 | vantacore | 7 |
+| 89 | doommageddon | 6 |
+| 90 | syntax | 6 |
+| 91 | insomnia | 5 |
+| 92 | azur group | 5 |
+| 93 | blackledger | 5 |
+| 94 | leaknet | 4 |
+| 95 | cloak | 4 |
+| 96 | morpheus | 4 |
+| 97 | black nevas | 4 |
+| 98 | kn0tt | 4 |
+| 99 | nitrogen | 4 |
+| 100 | team13 | 4 |
+| 101 | kodot | 4 |
+| 102 | chaos | 3 |
+| 103 | blackout | 3 |
+| 104 | puppeteer | 3 |
+| 105 | termite | 3 |
+| 106 | ailock | 3 |
+| 107 | exfs team | 3 |
+| 108 | nullset | 3 |
+| 109 | redact | 2 |
+| 110 | beast | 2 |
+| 111 | black eris | 2 |
+| 112 | sub-rosa | 2 |
+| 113 | run some wares | 2 |
+| 114 | takeover | 2 |
+| 115 | money message | 2 |
+| 116 | paradox | 2 |
+| 117 | ammit | 2 |
+| 118 | rooklocker | 2 |
+| 119 | atlas | 2 |
+| 120 | cuckleaks | 2 |
+| 121 | dragonforce | 1 |
+| 122 | destello | 1 |
+| 123 | daixin | 1 |
+| 124 | crypto24 | 1 |
+| 125 | fulcrumsec | 1 |
+| 126 | secp0 | 1 |
+| 127 | eraleign (apt73) | 1 |
+| 128 | clop | 1 |
+| 129 | securotrop | 1 |
+| 130 | onslaught | 1 |
+| 131 | ivy glimmer | 1 |
+| 132 | abyss-data | 1 |
+| 133 | rx00rx | 1 |
+| 134 | samurai | 1 |
 
 ## Victims by Status
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3649 |
+| claimed | 3675 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3649 |
+| Unknown | 3675 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3649 |
+| Unknown | 3675 |
 
 ---
 
