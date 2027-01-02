@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T02:36:07.240929+00:00",
+  "last_updated": "2027-01-02T09:37:02.658960+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -83079,6 +83079,84 @@
       "source_title": "",
       "notes": "",
       "added_at": "2027-01-02T02:36:07.240710+00:00"
+    },
+    {
+      "id": "3102bcc8044cbf4a",
+      "group": "cuckleaks",
+      "victim": "GreenFi",
+      "normalized_name": "greenfi",
+      "date": "2027-01-02T03:17:57.429110Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T09:37:02.658783+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T09:37:02.658783+00:00"
+    },
+    {
+      "id": "3a4fa7b47025414e",
+      "group": "whitearmor",
+      "victim": "Clayton Homes",
+      "normalized_name": "clayton homes",
+      "date": "2027-01-02T03:18:25.213353Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T09:37:02.658804+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T09:37:02.658804+00:00"
+    },
+    {
+      "id": "7836914579f5551f",
+      "group": "h4x0r laab",
+      "victim": "MarineMax.com & Boatyard.com | PII exposure",
+      "normalized_name": "marinemaxcom boatyardcom pii exposure",
+      "date": "2027-01-02T08:17:20.137610Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T09:37:02.658829+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T09:37:02.658829+00:00"
     }
   ]
 }

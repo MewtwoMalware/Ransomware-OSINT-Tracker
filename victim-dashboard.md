@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-02T02:36:07.259224+00:00
+**Last updated:** 2027-01-02T09:37:02.671250+00:00
 
 ## Overview
 
-- **Total unique victims:** 3691
-- **Total recorded claims:** 3691
+- **Total unique victims:** 3694
+- **Total recorded claims:** 3694
 - **Groups represented:** 134
 
 ## Victims by Ransomware Group
@@ -32,8 +32,8 @@
 | 18 | m3rx | 38 |
 | 19 | soul | 37 |
 | 20 | alduin | 37 |
-| 21 | aurora | 34 |
-| 22 | whitearmor | 33 |
+| 21 | whitearmor | 34 |
+| 22 | aurora | 34 |
 | 23 | metaencryptor | 33 |
 | 24 | pear | 32 |
 | 25 | aoqin leaks | 32 |
@@ -75,13 +75,13 @@
 | 61 | netrunner | 13 |
 | 62 | shard | 13 |
 | 63 | redpipe | 13 |
-| 64 | tempest | 12 |
-| 65 | krybit | 11 |
-| 66 | endzone | 11 |
-| 67 | osiris2026 | 11 |
-| 68 | takahashi | 11 |
-| 69 | lamashtu | 11 |
-| 70 | h4x0r laab | 11 |
+| 64 | h4x0r laab | 12 |
+| 65 | tempest | 12 |
+| 66 | krybit | 11 |
+| 67 | endzone | 11 |
+| 68 | osiris2026 | 11 |
+| 69 | takahashi | 11 |
+| 70 | lamashtu | 11 |
 | 71 | audit team | 10 |
 | 72 | black x | 10 |
 | 73 | gargona | 10 |
@@ -120,18 +120,18 @@
 | 106 | ailock | 3 |
 | 107 | paradox | 3 |
 | 108 | exfs team | 3 |
-| 109 | nullset | 3 |
-| 110 | redact | 2 |
-| 111 | beast | 2 |
-| 112 | black eris | 2 |
-| 113 | sub-rosa | 2 |
-| 114 | run some wares | 2 |
-| 115 | takeover | 2 |
-| 116 | money message | 2 |
-| 117 | ammit | 2 |
-| 118 | rooklocker | 2 |
-| 119 | atlas | 2 |
-| 120 | cuckleaks | 2 |
+| 109 | cuckleaks | 3 |
+| 110 | nullset | 3 |
+| 111 | redact | 2 |
+| 112 | beast | 2 |
+| 113 | black eris | 2 |
+| 114 | sub-rosa | 2 |
+| 115 | run some wares | 2 |
+| 116 | takeover | 2 |
+| 117 | money message | 2 |
+| 118 | ammit | 2 |
+| 119 | rooklocker | 2 |
+| 120 | atlas | 2 |
 | 121 | dragonforce | 1 |
 | 122 | destello | 1 |
 | 123 | daixin | 1 |
@@ -151,19 +151,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3691 |
+| claimed | 3694 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3691 |
+| Unknown | 3694 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3691 |
+| Unknown | 3694 |
 
 ---
 
