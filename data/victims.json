@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T21:59:18.857215+00:00",
+  "last_updated": "2027-01-02T02:36:07.240929+00:00",
   "victims": [
     {
       "id": "8d6f4cfe791d015a",
@@ -82845,6 +82845,240 @@
       "source_title": "",
       "notes": "",
       "added_at": "2027-01-01T21:59:18.857017+00:00"
+    },
+    {
+      "id": "ff895dcc421ab503",
+      "group": "paradox",
+      "victim": "Chartwell Law",
+      "normalized_name": "chartwell law",
+      "date": "2027-01-01T23:18:07.466289Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240376+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240376+00:00"
+    },
+    {
+      "id": "65b665ecc47e4bfd",
+      "group": "payload",
+      "victim": "Springer GmbH",
+      "normalized_name": "springer gmbh",
+      "date": "2027-01-01T23:18:08.614481Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240413+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240413+00:00"
+    },
+    {
+      "id": "2b97738a64603cad",
+      "group": "payload",
+      "victim": "RUMP STRAHLANLAGEN GmbH & Co. KG",
+      "normalized_name": "rump strahlanlagen gmbh co kg",
+      "date": "2027-01-01T23:18:09.590682Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240454+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240454+00:00"
+    },
+    {
+      "id": "f22de13fed3b1ecf",
+      "group": "payload",
+      "victim": "ISOGROUPE",
+      "normalized_name": "isogroupe",
+      "date": "2027-01-01T23:18:10.672264Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240494+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240494+00:00"
+    },
+    {
+      "id": "581f612972a6cea1",
+      "group": "h4x0r laab",
+      "victim": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+      "normalized_name": "sanlorenzoyachtcom appdealer customer records staff",
+      "date": "2027-01-02T00:17:59.940616Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240535+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240535+00:00"
+    },
+    {
+      "id": "41ccab5242d3eca6",
+      "group": "h4x0r laab",
+      "victim": "Y.CO (moodboard PII + gated inventory exposure)",
+      "normalized_name": "yco moodboard pii gated inventory exposure",
+      "date": "2027-01-02T00:18:00.978562Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240585+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240585+00:00"
+    },
+    {
+      "id": "b30b172c573e9ae3",
+      "group": "h4x0r laab",
+      "victim": "Burgess Yachts",
+      "normalized_name": "burgess yachts",
+      "date": "2027-01-02T00:18:02.099099Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240629+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240629+00:00"
+    },
+    {
+      "id": "fff2ad004b134706",
+      "group": "whitearmor",
+      "victim": "Sovos",
+      "normalized_name": "sovos",
+      "date": "2027-01-02T01:18:40.703626Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240666+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240666+00:00"
+    },
+    {
+      "id": "48efeef11fbfb59c",
+      "group": "the gentlemen",
+      "victim": "Movement Mortgage",
+      "normalized_name": "movement mortgage",
+      "date": "2027-01-02T02:00:49.780421Z",
+      "status": "claimed",
+      "confidence": "unverified",
+      "country": "Unknown",
+      "sector": "Unknown",
+      "source": "RansomLook",
+      "source_url": "",
+      "sources": [
+        {
+          "source_name": "RansomLook",
+          "source_url": "",
+          "source_type": "unknown",
+          "independence": "unknown",
+          "first_seen": "2027-01-02T02:36:07.240710+00:00",
+          "notes": ""
+        }
+      ],
+      "source_title": "",
+      "notes": "",
+      "added_at": "2027-01-02T02:36:07.240710+00:00"
     }
   ]
 }

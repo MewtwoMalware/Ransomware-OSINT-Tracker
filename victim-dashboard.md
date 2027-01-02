@@ -1,11 +1,11 @@
 # Ransomware Victim Tracker
 
-**Last updated:** 2027-01-01T21:59:18.875392+00:00
+**Last updated:** 2027-01-02T02:36:07.259224+00:00
 
 ## Overview
 
-- **Total unique victims:** 3682
-- **Total recorded claims:** 3682
+- **Total unique victims:** 3691
+- **Total recorded claims:** 3691
 - **Groups represented:** 134
 
 ## Victims by Ransomware Group
@@ -13,7 +13,7 @@
 | Rank | Ransomware Group | Victims |
 | ---: | --- | ---: |
 | 1 | n0n | 631 |
-| 2 | the gentlemen | 322 |
+| 2 | the gentlemen | 323 |
 | 3 | bavacai | 294 |
 | 4 | qilin | 201 |
 | 5 | 2027 dataleaks | 148 |
@@ -33,21 +33,21 @@
 | 19 | soul | 37 |
 | 20 | alduin | 37 |
 | 21 | aurora | 34 |
-| 22 | metaencryptor | 33 |
-| 23 | whitearmor | 32 |
+| 22 | whitearmor | 33 |
+| 23 | metaencryptor | 33 |
 | 24 | pear | 32 |
 | 25 | aoqin leaks | 32 |
 | 26 | wasp | 29 |
 | 27 | interlock | 28 |
 | 28 | emperador | 28 |
 | 29 | inception | 28 |
-| 30 | hyflock | 27 |
-| 31 | redwire | 27 |
-| 32 | orova | 26 |
-| 33 | climax | 26 |
-| 34 | vexy | 25 |
-| 35 | memory hole | 25 |
-| 36 | payload | 24 |
+| 30 | payload | 27 |
+| 31 | hyflock | 27 |
+| 32 | redwire | 27 |
+| 33 | orova | 26 |
+| 34 | climax | 26 |
+| 35 | vexy | 25 |
+| 36 | memory hole | 25 |
 | 37 | genesis | 23 |
 | 38 | dark project | 23 |
 | 39 | space bears | 22 |
@@ -81,19 +81,19 @@
 | 67 | osiris2026 | 11 |
 | 68 | takahashi | 11 |
 | 69 | lamashtu | 11 |
-| 70 | audit team | 10 |
-| 71 | black x | 10 |
-| 72 | gargona | 10 |
-| 73 | gunra | 10 |
-| 74 | red john | 10 |
-| 75 | deadlock | 9 |
-| 76 | bravox | 9 |
-| 77 | handsome boy hacking club | 9 |
-| 78 | barracuda | 9 |
-| 79 | kotik | 9 |
-| 80 | shiba | 8 |
-| 81 | spirals | 8 |
-| 82 | h4x0r laab | 8 |
+| 70 | h4x0r laab | 11 |
+| 71 | audit team | 10 |
+| 72 | black x | 10 |
+| 73 | gargona | 10 |
+| 74 | gunra | 10 |
+| 75 | red john | 10 |
+| 76 | deadlock | 9 |
+| 77 | bravox | 9 |
+| 78 | handsome boy hacking club | 9 |
+| 79 | barracuda | 9 |
+| 80 | kotik | 9 |
+| 81 | shiba | 8 |
+| 82 | spirals | 8 |
 | 83 | mimori | 8 |
 | 84 | direwolf | 7 |
 | 85 | panzer | 7 |
@@ -118,16 +118,16 @@
 | 104 | puppeteer | 3 |
 | 105 | termite | 3 |
 | 106 | ailock | 3 |
-| 107 | exfs team | 3 |
-| 108 | nullset | 3 |
-| 109 | redact | 2 |
-| 110 | beast | 2 |
-| 111 | black eris | 2 |
-| 112 | sub-rosa | 2 |
-| 113 | run some wares | 2 |
-| 114 | takeover | 2 |
-| 115 | money message | 2 |
-| 116 | paradox | 2 |
+| 107 | paradox | 3 |
+| 108 | exfs team | 3 |
+| 109 | nullset | 3 |
+| 110 | redact | 2 |
+| 111 | beast | 2 |
+| 112 | black eris | 2 |
+| 113 | sub-rosa | 2 |
+| 114 | run some wares | 2 |
+| 115 | takeover | 2 |
+| 116 | money message | 2 |
 | 117 | ammit | 2 |
 | 118 | rooklocker | 2 |
 | 119 | atlas | 2 |
@@ -151,19 +151,19 @@
 
 | Status | Victims |
 | --- | ---: |
-| claimed | 3682 |
+| claimed | 3691 |
 
 ## Victims by Country
 
 | Country | Victims |
 | --- | ---: |
-| Unknown | 3682 |
+| Unknown | 3691 |
 
 ## Victims by Sector
 
 | Sector | Victims |
 | --- | ---: |
-| Unknown | 3682 |
+| Unknown | 3691 |
 
 ---
 

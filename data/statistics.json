@@ -1,11 +1,11 @@
 {
-  "last_updated": "2027-01-01T21:59:18.875392+00:00",
-  "total_unique_victims": 3682,
-  "total_recorded_claims": 3682,
+  "last_updated": "2027-01-02T02:36:07.259224+00:00",
+  "total_unique_victims": 3691,
+  "total_recorded_claims": 3691,
   "total_groups": 134,
   "victims_by_group": {
     "n0n": 631,
-    "the gentlemen": 322,
+    "the gentlemen": 323,
     "bavacai": 294,
     "qilin": 201,
     "2027 dataleaks": 148,
@@ -25,21 +25,21 @@
     "soul": 37,
     "alduin": 37,
     "aurora": 34,
+    "whitearmor": 33,
     "metaencryptor": 33,
-    "whitearmor": 32,
     "pear": 32,
     "aoqin leaks": 32,
     "wasp": 29,
     "interlock": 28,
     "emperador": 28,
     "inception": 28,
+    "payload": 27,
     "hyflock": 27,
     "redwire": 27,
     "orova": 26,
     "climax": 26,
     "vexy": 25,
     "memory hole": 25,
-    "payload": 24,
     "genesis": 23,
     "dark project": 23,
     "space bears": 22,
@@ -73,6 +73,7 @@
     "osiris2026": 11,
     "takahashi": 11,
     "lamashtu": 11,
+    "h4x0r laab": 11,
     "audit team": 10,
     "black x": 10,
     "gargona": 10,
@@ -85,7 +86,6 @@
     "kotik": 9,
     "shiba": 8,
     "spirals": 8,
-    "h4x0r laab": 8,
     "mimori": 8,
     "direwolf": 7,
     "panzer": 7,
@@ -110,6 +110,7 @@
     "puppeteer": 3,
     "termite": 3,
     "ailock": 3,
+    "paradox": 3,
     "exfs team": 3,
     "nullset": 3,
     "redact": 2,
@@ -119,7 +120,6 @@
     "run some wares": 2,
     "takeover": 2,
     "money message": 2,
-    "paradox": 2,
     "ammit": 2,
     "rooklocker": 2,
     "atlas": 2,
@@ -140,12 +140,12 @@
     "samurai": 1
   },
   "victims_by_status": {
-    "claimed": 3682
+    "claimed": 3691
   },
   "victims_by_country": {
-    "Unknown": 3682
+    "Unknown": 3691
   },
   "victims_by_sector": {
-    "Unknown": 3682
+    "Unknown": 3691
   }
 }
